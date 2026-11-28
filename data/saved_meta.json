@@ -40,7 +40,7 @@
      "published": "2026-11-28T12:36:40Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:GS": {
    "news": [
@@ -52,9 +52,9 @@
     },
     {
      "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0p0Zjh5MlQwQnNvLUFlSlRwRDNDY0duaDlxWkhScmQtRTljb250b0p4ZFQtWWd6dXdqRFc2ZHp2Tk0zQ2VlWEtkblhFVDlGMzRYTWhTSURFY01aU2M2T09jYTdoWVQ4elRTU0RuQUl2NGpJXzlzVThaYkk0R0FyYU84MHpaMnlpb0Zfd2R6WlRoMnJuSjBWRmgxSUVMX2NkR1dSOGFzWUpIcVdvN1NxcGM4OXBMS0p2YWtBQkRzdm04TUZSQmRR?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-11-28T16:01:00Z"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamdvY3VveEZ5NkswYVdlcW9zWGJ1M1dqOEx1RVZRN05OSEVGazBjSlgyckI3ejNzZXJrRnhBd0djbDhiVl9TUXpKR0pfWUlJY0JCN0U2d1ZDREVvaDlMUGdMMzZoNG1FUTdCTkQ2Nm92cDdaSEFfSlJfczZfdzE1TWpMUzhZd2RTR183cFpDNHZjZE1HbnVJ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-28T16:01:48Z"
     },
     {
      "title": "Goldman Sachs Expects US Data Centre Expansion to Boost Electricity and Natural Gas Demand Through 2028",
@@ -81,10 +81,16 @@
      "published": "2026-11-28T14:34:37Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:MS": {
    "news": [
+    {
+     "title": "MS5568255 Seasonals Chart",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yTDlSaHpBa0xoOG9heTVvbDd2aDFabU15T21Ma1N2TWt5WnlMWlplSEREeWFWbUFZeU1qbXR6c1V5dWdqa3hYZUY3Z3JmdnJFbFRnM1E0VFZTR0phWGo3bXZWN253N25QcXdvSnVEWQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-11-28T16:14:59Z"
+    },
     {
      "title": "Morgan Stanley says the tech correction is nearly over, but Coinbase didn’t get the memo",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzZ5RVlfcmNmSG04RC1xYmdOZ1d6bW9HWkg1cGdXVjhnMVA5UV94d1FtUGgtdlM3YWN1ZlVoYXJBU0NvcHg1Sm1KaXNPMllkMlZQSEFrZktxWmNaSHdVM0tNVGxYVU53U3ZVN3J0Wmw5OVFQS05CN2hla1JlSzYzYW5R?oc=5",
@@ -104,25 +110,19 @@
      "published": "2026-11-28T13:30:36Z"
     },
     {
-     "title": "Are Goldman Sachs and Morgan Stanley “Over Earning” on the AI Boom? Both Fell 20%+ in 3 Months",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVdZamRDelFkODJEMzR6UGJwa1dKT1R3bGREX0FEVWh3VkVGeExDNXRxcEFtMUlKd050c3hSbG5wRWI0ZkFsZXJUSXlzelR2OGZOYkNESnBHUDZxUzNTdHVmcUdUOS1uOE04WlBtRk8ta28tcU1peGlYNmhGMml1cTd0cUwtVGRocXpzeFBYOExEQkxxVk5hYnlMUnNLVkphUlRuZGQ2VmRhc0xiX2F0RXRRWW81QQ?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-11-28T11:13:12Z"
+     "title": "Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVY3RWdLY082Q013ZXJCODVJdGV2NnpfZWlNT2hlZWsxR3Z5WktpNUkyN0lBd0pmNFd2dUxmTDAzQWNkMGY1RnBkT1JRcUkwQUQ0VHN2VjVIM21mTDBXVk9ha19obWRBSHdsX05NbnNWcEVxVXI0Y2ZfVHFLcm9sdDRtUFAyZkJGMXpLX0FRUUZrMUdrVmJONmdTMTF6UXNHcUQ0dDRxVVRmZlQyZkhmcmln?oc=5",
+     "source": "EnergyNow.com",
+     "published": "2026-11-28T12:39:05Z"
     },
     {
-     "title": "After working at Morgan Stanley and Amazon, Indian woman quits Rs 9 crore Meta job to start her own venture",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYTU2am1leV9tVzc4Q1FjQ0tnd290VHZsMjB1YWhnaFJZMjBaU1JQbmNCb3RHYUlnVmFNNjRENWZteUduLXZEdlNHWmZjQXRnNEF6WjhfT05Uc3JTZmd1U054X1R1TEo0QWppb3lUdkp2X0pKT09PaUFxSWY0aTExc1VCWV85c2FiOUllN0JOR3RNSHd3QXFCbkJwWk55WWVkNVltOHBEejhUTm5abE9yVC1vLURzMHh3UXVvZkoyNm5mZHVPbERrNDQzajNkS3Q1UkVSUlNIQVZIR09ycUtFdkZEWDBOMml6LTNzcnFMQzZRdjg?oc=5",
-     "source": "Moneycontrol.com",
-     "published": "2026-11-28T10:28:41Z"
-    },
-    {
-     "title": "Sempra stock: Morgan Stanley raises price target to USD 107",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHVOZXpUcENWUjF0TGFlZjhZYXRvUUV1SE9yNkhfS1NwQ1NRV2l5UWJZSzhpRU1TRWZNSmZQakoyQVNyMXNpT0Uyb2Q0RVQ1akJBUUdPRVdEcnhtbHJldnY4TWxaaW81bGhDd1dOa25ibjRWYk1ySWhRSkNpWHZlNndtS20zUk9PYU1LclEzT2JfVU16cFkwUW5MMlF1cEVWS3FZNFZQZGVuZFlQRmw3cVctQzVpT0p3YUFlS0FR?oc=5",
-     "source": "ad-hoc-news.de",
-     "published": "2026-11-28T10:25:33Z"
+     "title": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVctRUFVM1l4Z3VNRnhLZVN0dV9KMENjZW1wWWo4eXJycklOLTdJSkJNSm9qbTB4WDB5OUFsaktnUDc0V2JheDl0eUZoZk43bVpCMjhSTEFJeXNpeWhlc1FhZnhvOXN3Q3B4R0ppbkM3ZmJreFpEbUd3Y3A3WmxTY2Jla1RzSXUwekdNV1l4bnlZOEw3bG85TUt2S08wRm9FNkNlajRR?oc=5",
+     "source": "EnergyNow.com",
+     "published": "2026-11-28T12:31:12Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:RY": {
    "news": [
@@ -163,7 +163,7 @@
      "published": "2026-11-28T12:00:39Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:UBS": {
    "news": [
@@ -180,7 +180,7 @@
      "published": "2026-11-28T14:29:29Z"
     },
     {
-     "title": "LANXESS Aktiengesellschaft (LXS) Reports UBS Holdings Notification",
+     "title": "LANXESS Aktiengesellschaft (LXS) Reports UBS Major Holdings Notification",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGZ2UGFlRUtNYjF3QVZaT2JoR2pwNmxOSzg4VTlYVjVLUDNBdldnVTBEYmNPZ3F2dnpPSS1XcmwtV2VZeGp2M3JMRFJkZGkwSTVLRlBLU2RneUxRLXVQaVA3SmF1bndiSTNiRTdaQTFqZU5oX3RKZFhkYTZLOHZHVXhTcmZhb0lYMVRVbWlEdlRsUVJLckJtenRlakRGbVBia0ZreFBmLUNHX2hCSTYtR1JPRkhGUlZFQ2Ytb09yeTRyNFM4ZXdFSThaaHE?oc=5",
      "source": "TradingView",
      "published": "2026-11-28T13:56:01Z"
@@ -204,7 +204,7 @@
      "published": "2026-11-28T11:50:16Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:BAC": {
    "news": [
@@ -227,6 +227,12 @@
      "published": "2026-11-28T14:35:00Z"
     },
     {
+     "title": "Here is BofA’s 2027 outlook for the U.S. economy",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG4xSnltMmlwTmdKYllTbFFoUWNQZzhscE12N2RsUHhRT2N5R3M2ZUhBS05rdjdjdGY3MFFRQV9CNFQ5U2Fqb0NfZk1wN01Bb19GLWR1VXNELVc2blpvR1h5RGxnRzJBZ0pZZUdjVUNGVGFfeWs0U29GZnFHNVJYZXpWSGI4bW5ualZDSlpR?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-28T14:32:23Z"
+    },
+    {
      "title": "Cards offer bonuses with spending targets of $2,000 or less",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0JyeHFHVGZkdGU3R0lHT1BTZW9nMzllYXQ1UUgxcTMzUzdrMHIzSlBmR09fcWoxYkt0elZRNzRxUDR0ak40eEtyQzZiSFMwOElaOERkZnBSY0l4V0lRQWkzSmlMbElPQzdRQWFzMU1vU3dpX3hjSXJzaWNWUmNKTG9LQUh3TzJGZFlaeFRBTzBId2R5bGF0VQ?oc=5",
      "source": "www.insideflyer.com",
@@ -237,15 +243,9 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX01ZSGMwLVkzMWtZeTVFdHhrcERGeDR1Wlp4VUNJaDJaanBtUE5WUkRia1V5cEE2ZzRiaEtfUDRpVlE4SWNiVUxDajQ1SHBCaktqTTlTeDRVVmY5OWFGTExUTFg4cFFrYlhLMzYydG4xYW1PWE1SVWpRdVRHbFBJd0ZhUGxUM29qZFpzQXQzbXJ2ekZ0ZXIzT3RLaktEVDNRbG5nQm0ydThWUGVmMUoxMHBFelZ0UUJueVVlTUN5cnFGdjhOYzlib1NIUkQ1cDk2Smln?oc=5",
      "source": "MarketBeat",
      "published": "2026-11-28T12:49:54Z"
-    },
-    {
-     "title": "Bank of America Corporation $BAC Shares Sold by Worldquant Millennium Advisors LLC",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX0JpN1NUa01EeHJCM2NlUk5RMmZSSUlnRF9mQjNIbGd4M0ZISVBaV2JuMElIcnZLT3ZsVU1zSXZYbEVRb2lTY3I2V3lyNHkxRkF2N0g1TEhxRHZ6WXRGamp1eTQwY25QWklRLU41VGMxeldOX1pfZUF0WmhPbnVvNXF3NVNwU0FfN3dDRW1UUjFHOHg5cUVGSFRZaW5YZF8yekZwa3NXclEtd1M1RXFITWZfTzNudU1rSzU5OFAwY0Z5OFNPQ2ttMHZqWlBsNlFvSm5ZaEM2YWNoUQ?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-11-28T12:23:47Z"
     }
    ],
-   "news_at": "2026-11-28T19:38:05Z"
+   "news_at": "2026-11-28T22:28:00Z"
   },
   "NYSE:SCHW": {
    "news": [
