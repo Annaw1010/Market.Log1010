@@ -4,6 +4,12 @@
   "NYSE:JPM": {
    "news": [
     {
+     "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOU5WQm51UDJYWUI4Wnk2VWVtWnY5UjBQODE0bTNUMnZrbEdUZ1VtYXd1NkxtOGNvSldBTl8tZV9RT0xiNjUzbnFJLW1hX2NGRTI1UzhxbFFaN2tKd241TVVDWWpMQzhxTUtPYzRzUjRTa3k1MmhwM25XcUstRlRFajZtR2l1LW84eEoyWVNaZVVwcV9hVHl3a2p2S2ZXZENoVS1BX1M3NE9yd0IzbXN5V0RlYXZ4UE42UHdlc2owRDZ3NTNpZXhV?oc=5",
+     "source": "TradingView",
+     "published": "2026-11-29T00:05:00Z"
+    },
+    {
      "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2hxQk1zbDBGYi1zWnJ4aDlZRmRHdWFURUQ0aC1zTnNrMHljMy1sUktWWFhfa3BCR0xvaDZveUxZVkdDRUNES0dNczg2OXZzNnphb3BIYUdVS2JCeHFqV29IUVdVN2xTZkhBdXdFZDlGdzNiVWNwUS1YMnVmeUZJTk85R0pCTTFaUkppS2UwQUdnaDM0X0JyRUtjOHZTQ0o1THlFR2VUOA?oc=5",
      "source": "Barchart.com",
@@ -28,22 +34,34 @@
      "published": "2026-11-28T14:22:02Z"
     },
     {
-     "title": "JPMorgan Could Spend Up to $1 Billion Building Its Bitcoin Business, Scaramucci Says",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Sbk5lOENFZWU1aXhXUjdlUzZTd2VZNHhFU0l0dzdrOUczOWptM29COXBJeWl6VnFmNG1oaGlPWWNQSFROSVdCaDhLUFROcDNZbVlrUHhFQlgza1R4ZElIc0Y4MzRGXy05MVJuVWJNWHpkNk9PbHgyRy1OLXF1QVE?oc=5",
-     "source": "Hokanews",
-     "published": "2026-11-28T12:45:00Z"
-    },
-    {
      "title": "JPMorgan and Citi shop slices of their AI loan books to outside investors",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LOEdUVEJiSmtfbldBNHc3QTJ0YW96SnJCTURDNm5PODd5Z3g2QjdIZWVYeHJGUkhYR1FUSDNnQzFlVl8zZVVqem5DQ3ZiVnhvWHg0cU1jUm9CWFlzQVBDYzR6M3NiZUM5WFpVS1VpOA?oc=5",
      "source": "Crypto Briefing",
      "published": "2026-11-28T12:36:40Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "Goldman Sachs just flagged a worrying divide in the market",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3B4OU1ScmJMLVJwNHljWEQyZzBwcDF6a2ExeF9YaVRUajU4eF9vRlZzVUFOWmpTdndGNDE3SmtSQ1FOOHlkaVhDMy1rcU92Zmt3cmZqRXBDcU96TUZwVWItNG84X1U1ZmhTUzkxUnowOUFSVEhKblVGNjg5NDBzSmo4ckg5ZHo5bnFVdFNqQjNkbGZOTDk2TWpMZEpMN1l2OHc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-29T00:07:00Z"
+    },
+    {
+     "title": "Binance to reinvest dividends on SK hynix, Goldman Sachs and Zoom bStocks",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLVB5OUtSLTBlZjh2NHNWWklOdzQ1UVJpOUZVTndlMWdHRF9md3dKcU5QMXlicUhVRGNMYjVIcE5fUXZhNlQ0WVY1T2pjS2ZpVEE3YW5XanVIQUk4ZnVVWWZIa2FtNFRHVWcxX0JXYzVxZGo4ZkREZ1hDNHJ2WndDeF8xZkNQUUpHSFNlTmdiUnk1dW9YUlJRdXEycnQ2R1RrZEE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-28T23:21:22Z"
+    },
+    {
+     "title": "10 Must See Charts We're Watching: Finding Balance Around Peak Growth",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkRPVkZEb2FxMHRmR1NVWllpRmlidlAtLWh4RG1FYWNxa01tV1R6U0JmZ05QTWFJSENnZV9WUnJ1YUUxejNFZ1p3ZlAxOU9tbV9EM0ljd2I0R3R6WWwyUy1hM1dUdDRfcXc1alNwQkxvekI5TG8wdHJwTEZrNzRrcVRR?oc=5",
+     "source": "The Dark Side Of The Boom",
+     "published": "2026-11-28T23:00:57Z"
+    },
     {
      "title": "Everyone Loves Robots, but Wall Street Is Still Throwing Darts at the Valuation Board",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTFTU0Q2azY0RFdXUFdkVVAyQjVRdzlYMXZPQmFNUExsSTlfLUFmaWtyODVoeE1oRzdmUWtsLXZnQjZhQ3AweFBEMWtVZXRQVFNWV1ZUcTVPWUJxbDRRejJSUHZNSEN2eWpaVUtsY3VIc3dfUWY1eUtpZlB6endtQUwxc01yYWYw?oc=5",
@@ -61,35 +79,35 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWluQ2V5dVVBbkIzR1pEUjRZeGpQRGo0ODNZV0p5QXNzOGFCLVNKSUdiS1M1UExDdFRQT3VvQ0RNMll1YlVvQ1Q3aERTdFhQbVJEWWkxTmptaVpGRGRxbElsRFR5dzhiakVCVFdhczlCUXV6eVBJaVI5VmtpcTE1OEc0bEZqcUk1Vmoxd2RTdw?oc=5",
      "source": "Yahoo Finance",
      "published": "2026-11-28T15:45:00Z"
-    },
-    {
-     "title": "Goldman Sachs Sees AI Infrastructure Growth Supporting US Natural Gas Prices Between 2028 and 2030",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOU12X1Vwei1tNzgxYTBEay1Gc2x2MC1mVlZoS2NVT19KV3FBdFJ3eDhGRGFRYWlEWGxJWkY5eFZlT3BPUFBPbVN0WG1jN2dLcEZUU1BqVnA5NzlzTVpKemV0d2VQcWRjQ1Fxb0tWY2VnNVYyM3hBQlFhUENZWlpTUkxoM0xBRWt1S2s0UjJ3?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-11-28T15:44:00Z"
-    },
-    {
-     "title": "Goldman Sachs Mid Cap Value Fund VIT Q3 2026 Commentary (GSMSX)",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNzRzb3dwd3hXWTVoR296MmVWdkQtQUk3VG5RN2RKZ2wwUVJQaWhuUG1zOUhjSlNQeHM1TElnN21waWVvamlnUU83aTg5N1YxSW5jMFFjR256THdwemtOMEpWZjdyd0tpbWNsWTBkakdqWnRmdkx2OEFnZVdjZ0s0UmNncnNXQmcxOWI1NjMxR1VTZERKOWt4WThTYlk?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-11-28T15:00:00Z"
-    },
-    {
-     "title": "Goldman Sachs Sees 48% Overvaluation Risk in Unitree Shares",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtOUmhUTU1ucFZvSG83QlR3ZjR4SDdRbTA3YjR0SFd4Y01DSnRyV3dDeDZNUEVxQzNzSU1iODRydklzZ1lISl9LUmtRRy0xeDJoNHZaX2dUbW82MVg1MDVpelVLbFpEUTkyTTdCV0xxVTdkWmhqeDUtMGhnU21vZTNtUnVVQXZqWnc?oc=5",
-     "source": "ForkLog",
-     "published": "2026-11-28T14:34:37Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:MS": {
    "news": [
+    {
+     "title": "Morgan Stanley Emerging Markets Domestic Debt Fund, Inc. (NYSE:EDD) Stock Short Interest Drops 55.5%",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOREhXbmxEUXJPRy16NGFRSmdEMmdoTjJmLVJvM2w1M2pjQ0h6b0F4NmVnMkZnVzgzQTladkNGbW9qNlZDLUVKSm1VNEZ0Mm9VUGtfWGplMmV4ckFrZ0VDVUpfb2c3OTgyaHN3eWU1RjMzUzlBeFYzeXgtVHJrcjhVaHVWV3Y0YUd4M2U4bk9zVHRtaWd3ckpEemtUTHFlTW16MU1pMTZLc2R0NUg3SUpweTBTdkNHTWVwX2llVjduQ3J1bU5ORm5rbWVzTTF5TjR4YnVHcjg3MFpaS21MUV9ZVWdNZ2FhaVg3T2R1OQ?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-11-28T23:37:12Z"
+    },
+    {
+     "title": "Morgan Stanley Shares $1.96 Trillion Portfolio Update: Heavy Bitcoin Focus, XRP Exposure",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JV0g4MWhpNnJadm15WjFOeXhjTFQtVjRIR29TUDJjZk1jTHM1NXJzcDZQd3dSMnpGNExRVk9IbXBXNlp6enoxY0UtQ3BZVHZiR3o2Z1RBYWw?oc=5",
+     "source": "Cryptonews.net",
+     "published": "2026-11-28T22:58:55Z"
+    },
     {
      "title": "MS5568255 Seasonals Chart",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yTDlSaHpBa0xoOG9heTVvbDd2aDFabU15T21Ma1N2TWt5WnlMWlplSEREeWFWbUFZeU1qbXR6c1V5dWdqa3hYZUY3Z3JmdnJFbFRnM1E0VFZTR0phWGo3bXZWN253N25QcXdvSnVEWQ?oc=5",
      "source": "TradingView",
      "published": "2026-11-28T16:14:59Z"
+    },
+    {
+     "title": "Morgan Stanley Downgrades Coinbase to Underweight",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1FYdWx5SHh3S2ZSUUJLTlpiZ29DUy1tSmYxcUtrQTgtQkN4c3N3dE1fWTRwRHQwSTBlLWlYQ1lweDJydkkxUWtzLTljMDhaMU9VMEZXb3EtS3B0a3JkTHdJa09fZmg0OWxqZHRiNGtLbHBTcVRuRkZfYmdaSzRKaVpVaWFDMllNMGdIRDA3TURUQQ?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-11-28T15:13:17Z"
     },
     {
      "title": "Morgan Stanley says the tech correction is nearly over, but Coinbase didn’t get the memo",
@@ -102,27 +120,9 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEI3LXhndWhxVl9SZG1vUXlrYURnYS1wd3JWTXRYRUNDMHQ5bkIteG5ZSmNhXzhEUklhRHUxdnFxTFAtWlRpTVQ4ME1hc3VoemdJMVBaVjVqSzJWSE9vWmdJWFBmTXBBWTlIb3QzSlEzcnFvQnVhczRDbVozbEFITDByYlpHNXBDdlkta2s2MDZRQ0lRN3RyTw?oc=5",
      "source": "The Motley Fool",
      "published": "2026-11-28T14:42:00Z"
-    },
-    {
-     "title": "Angsuman Dutta — starting a new position as Executive Director at Morgan Stanley!",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEdnNnJLRzBFVEx0aEotcXR5aDYyY3NjZkVuMFpFemh4MnpxWVBpY2tHQ0RUVXBhWjFNZXVlT1Y2S2R1MEZvYjFCb19wWW5ubjNJWDZPT21CZEN0MXAzbHhsWjhtNWlQc1U5a0lKOXIwVGNBQnNnQWR4N1NnSXhWODhKX1FSZ3ByejN1WENLTjdyNUdEaG9rUjEzWjYtRXM?oc=5",
-     "source": "https://hrtoday.in/",
-     "published": "2026-11-28T13:30:36Z"
-    },
-    {
-     "title": "Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVY3RWdLY082Q013ZXJCODVJdGV2NnpfZWlNT2hlZWsxR3Z5WktpNUkyN0lBd0pmNFd2dUxmTDAzQWNkMGY1RnBkT1JRcUkwQUQ0VHN2VjVIM21mTDBXVk9ha19obWRBSHdsX05NbnNWcEVxVXI0Y2ZfVHFLcm9sdDRtUFAyZkJGMXpLX0FRUUZrMUdrVmJONmdTMTF6UXNHcUQ0dDRxVVRmZlQyZkhmcmln?oc=5",
-     "source": "EnergyNow.com",
-     "published": "2026-11-28T12:39:05Z"
-    },
-    {
-     "title": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVctRUFVM1l4Z3VNRnhLZVN0dV9KMENjZW1wWWo4eXJycklOLTdJSkJNSm9qbTB4WDB5OUFsaktnUDc0V2JheDl0eUZoZk43bVpCMjhSTEFJeXNpeWhlc1FhZnhvOXN3Q3B4R0ppbkM3ZmJreFpEbUd3Y3A3WmxTY2Jla1RzSXUwekdNV1l4bnlZOEw3bG85TUt2S08wRm9FNkNlajRR?oc=5",
-     "source": "EnergyNow.com",
-     "published": "2026-11-28T12:31:12Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:RY": {
    "news": [
@@ -163,10 +163,22 @@
      "published": "2026-11-28T12:00:39Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:UBS": {
    "news": [
+    {
+     "title": "China Shenhua Energy Co (CUAEF) Gets a Hold from UBS",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdkQ4SC01alppZF96S3RfYnBTQ0htLXJJdEVLLXQ4WmNsQzVqbHNZWWpybHQtc0VzOHhPdGp4b3o2LVZIWEdFVkI0ZnBnRVUtZ0lyS0cyUHE2RHBuU2J1Tm1mdnZvdkNobDA0eVowT3BKc0s5a1Zva3FBcnc2LXBDdUVpZWZ3d25iX2x1dXplRm1JLXZSMVRuZHhqUWl3R2l1RTZsbjZwdjBPZHdqZEh3czdqVHh2SDM2b3M4Zy1UczNSTEMxT21TbmxSSQ?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-11-29T00:38:39Z"
+    },
+    {
+     "title": "UBS Reaffirms Their Buy Rating on Sigenergy Technology Co., Ltd. Class H (6656)",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRUhkYWJMTGFpYl9PM2pXTEVPZVRrbEx5LWRWVTA5QnhGdy12TWhuWlkzNzhnVVhaZU9qVE5SUTlEOHpyNmplVXFsd2RYbUo3ZExKT2lqNlZHaGo3ckdmY3ljZFJQUkFRQ0xLbVNqRmJwQnh1cUtlQUR1aWF3NjlIRTJWOXpSS3NxVjZOaWdiV3RRamFMU3ZKT2tUamRhSjVDcEJubWJEbHAwNVRmWFNwN1o1bjROTzYwUG00eWJFc1JtdFVqTlh0elNmWXN0cS01Q1lTdms1RmhsX0ZoY05SY0FnRVNHYVlBZnhZ?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-11-29T00:37:40Z"
+    },
     {
      "title": "UBS Keeps Their Buy Rating on WEB Travel Group (WEBJF)",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWcyaFh2TUp5QUV5V2pwb21iZG9CcTZBcTlueUFKOFp1dFoxMVEwQTdBNXF3NFhuay1JZkNYNUVMU1VJRWRoT1doakx5WVppcTJicVhFUjBScjE4OFBsWW00YXhUdkRza21MN0VJcW5SbnAySWVReERuc3BGdTgxOUk2SndkWVdRU0IyMVBUZ0c2NGRfU0lwT0lvdk54cG5XWHJ2c3B0RGpVRnVMNzcwSi1LSk1HejJXMjdHZS11a0FZMGxLZnlmel9OYnNqdw?oc=5",
@@ -190,24 +202,24 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrbzJsa3NLZUlLSHhxbWRHQ0FiMHoxN1lDdm1MNVl5RVNoZGhvQ0ZldGh0dDNuNzB5RS13bjU4d1RKQk8yV3RhTkswUkdoYUZnSkhnR0NXSDlSQ0xaWGxoczlzb1NwNGdfOFBXWGVPaUdaZXlRWHc?oc=5",
      "source": "BigGo Finance",
      "published": "2026-11-28T12:55:00Z"
-    },
-    {
-     "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWEdTOVVWdE4wcWhKOUljMjJIUVFsYUtYMzlPd1E1Mm1NNmpOYUlETW51eFdZM2dqbDNIaElub0oxbTk1T2poUEdIazlfMmwxVWQ1VHJPOG5MdnVvVjVsajZNUTJtRFlRcHBTM2hFREFJVFRFSG1rODNVcUdLNi1kRFVYV1ZkZDJMeFh2NDNRcHhkVXlDNE5DTmgyWWFxbnhjajFqZXBkRno5SVI4Z0xUVzlhTGVuR01zWjQ5LW1YVVJqNVM0OVc1ag?oc=5",
-     "source": "Investing.com Australia",
-     "published": "2026-11-28T12:32:22Z"
-    },
-    {
-     "title": "UBS Remains a Buy on Technip Energies NV (TE)",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0xTS0hCUWRHYkxsQ0pheVJiLWhXRDNTc2V6X1hCMm9ETG1RWkZ5Z1Bnc3BUTVkydmN5cWE2dENnVm1rSklPbzU5TVAzX3RqSVlXTmFSUTU3c29vZzBDQk52WG9fdDJ2M2d5Si1WQ2U0U0lrc0lOLW1pdnNrN2syWDZyWmRaTzJYWHVnTGJ4UnBIeWtwYkswb29NS1g4QkMya1VwS0Rpd04waVJjbUEtaGF6N3c5bmxDUWs4UGtxVWtBQQ?oc=5",
-     "source": "The Globe and Mail",
-     "published": "2026-11-28T11:50:16Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:BAC": {
    "news": [
+    {
+     "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzMtMldzN2FLWGhGVnl4Q3FzMjZQNWtjVWRWbS01eHJCd3B0RGtOam9aNGVJSEpmM05VcjRQaU1RM2JMb3Z0Ml9iSmpuS0tXNFdTOW1XWDJOX0otNVZIX2k5ZDZsVVQ3NUNxTTNlUm5iZXdzWW9CWDFueTBRMUtRM0lPalg5dmZGRUN5VVFnYzRpTlM0M2ZJMDRFTWFrRDZSekdnY2YzSVk4Zw?oc=5",
+     "source": "TheStreet",
+     "published": "2026-11-29T00:33:00Z"
+    },
+    {
+     "title": "Banks in Arkansas, elsewhere using human interaction as fail-safe for AI interfaces",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDVDMXgxeS1zRkw5eDhRT3JrUHdEdGI0d2EyMkdYOTBYWEVXV0h3NmNkWGpYZk1XbmZRNHlzdExzeE04VzdYaWVmMVdrSnhNcmtNUm9Ma2phRlNCVEV4YmRUQ2xLVUpUQjBKOUFJY0d2dUNpYlUzLUY2VUp6LUR5dWU4N01kWTB1M1lBVm1vU2JtQ21hVUE?oc=5",
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "published": "2026-11-29T00:00:00Z"
+    },
     {
      "title": "BofA Slaps Underperform on Stadler Rail While a CHF 36 Billion Backlog Waits for Execution",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV0U5dEdlTzBQQXg3UkZGdzFxOUY0VExGUno1eTJnVTNCcmZTRTJsVHA4M0x2TU80Vkc3XzY1b1JSTVF1TmRmMExDeVp3eEl6VGt6cm5QNXc3MjRvUTNaZVJTT1A3SkRfejNXbHpMdGNnaWxIZ1lWQ0hlWGdJOTNleW83QW1qcWlZYUJ1bmItcGFKcUZ0UktaeEZHd3Fhc09hVmpwMWZBd2E5ZzdjV2JVVE1ENV8xNnBRTHhHTERnREE4aExGU2EzZnROT1h0YWpIMHZJd0FzQnpZc1prQ2J5Z2pZRDFfcWxXMDFYa28tWGdTTTZS?oc=5",
@@ -221,31 +233,19 @@
      "published": "2026-11-28T16:20:21Z"
     },
     {
+     "title": "Here is BofA’s 2027 outlook for the U.S. economy",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzZhYllzT29qOVZSOUlKaWJ2RVY3MndXNzNuM2c5Z19PQ1pJQmZ1MHBiTWVFT3N6eUJwS19DQW1TMWltckpvT3h0MEJCbmZ5VmhRam9sa2I4MEtTaDFrUmZ5QWJ1T3ZRdklFYmU4T0xfNVhyaUpkMTRjaUotVlF3bGl3?oc=5",
+     "source": "Yahoo Finance UK",
+     "published": "2026-11-28T14:42:09Z"
+    },
+    {
      "title": "BofA Sees 2.2% U.S. Growth in 2027 as AI Spending Cuts Both Ways",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nVTMzV0sxRGlDamY2NXUzMnVLdWtxTVZpSkpUMlNFTWVqVGVaRzRMT0VUQUEwRUh1NjRMYWM2RVZzZ3pLUTlfZWdIaV93MFFSaFBSMEItSHJteVlnS1dDVVN2anl3R0JPeGozRlFHYzY4THJEWnc?oc=5",
      "source": "BigGo Finance",
      "published": "2026-11-28T14:35:00Z"
-    },
-    {
-     "title": "Here is BofA’s 2027 outlook for the U.S. economy",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG4xSnltMmlwTmdKYllTbFFoUWNQZzhscE12N2RsUHhRT2N5R3M2ZUhBS05rdjdjdGY3MFFRQV9CNFQ5U2Fqb0NfZk1wN01Bb19GLWR1VXNELVc2blpvR1h5RGxnRzJBZ0pZZUdjVUNGVGFfeWs0U29GZnFHNVJYZXpWSGI4bW5ualZDSlpR?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-11-28T14:32:23Z"
-    },
-    {
-     "title": "Cards offer bonuses with spending targets of $2,000 or less",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0JyeHFHVGZkdGU3R0lHT1BTZW9nMzllYXQ1UUgxcTMzUzdrMHIzSlBmR09fcWoxYkt0elZRNzRxUDR0ak40eEtyQzZiSFMwOElaOERkZnBSY0l4V0lRQWkzSmlMbElPQzdRQWFzMU1vU3dpX3hjSXJzaWNWUmNKTG9LQUh3TzJGZFlaeFRBTzBId2R5bGF0VQ?oc=5",
-     "source": "www.insideflyer.com",
-     "published": "2026-11-28T14:00:46Z"
-    },
-    {
-     "title": "Bank of America Corporation $BAC Stake Trimmed by Socorro Asset Management LP",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX01ZSGMwLVkzMWtZeTVFdHhrcERGeDR1Wlp4VUNJaDJaanBtUE5WUkRia1V5cEE2ZzRiaEtfUDRpVlE4SWNiVUxDajQ1SHBCaktqTTlTeDRVVmY5OWFGTExUTFg4cFFrYlhLMzYydG4xYW1PWE1SVWpRdVRHbFBJd0ZhUGxUM29qZFpzQXQzbXJ2ekZ0ZXIzT3RLaktEVDNRbG5nQm0ydThWUGVmMUoxMHBFelZ0UUJueVVlTUN5cnFGdjhOYzlib1NIUkQ1cDk2Smln?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-11-28T12:49:54Z"
     }
    ],
-   "news_at": "2026-11-28T22:28:00Z"
+   "news_at": "2026-11-29T01:48:30Z"
   },
   "NYSE:SCHW": {
    "news": [
