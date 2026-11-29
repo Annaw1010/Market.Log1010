@@ -250,9 +250,21 @@
   "NYSE:SCHW": {
    "news": [
     {
+     "title": "Schwab CEO Flags Thin Volume and Wider Spreads in Overnight Trading",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdEpBX1Y5LTE3MVpsZk8wRFNLd1RMWUpYOGlqYTdOUjhPVjYxa0N4RmNsMkIyQWc3bXBXeFA1RDdnS0pwN3dQMWYzbjRCNlI3UzlpaERlcEJkdw?oc=5",
+     "source": "www.tokenpost.com",
+     "published": "2026-11-29T19:44:00Z"
+    },
+    {
+     "title": "Charles Schwab CEO warns of low volume and wide spreads in overnight trading",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoTHpaZ2tTemI0bkE2UF91Z21ORVlQbklkVkFRb05TNUZuTFB2M3I2SmFncGFvSVllVVNEYzNTc2JrVDM5R2FGU3ZhMHhZeDRrNkRpREZxXzlTY0N3THB2UXFDRUROcWd6ckNfN0ZETW5yVzRsUzI4Y1liNmk?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-11-29T19:37:38Z"
+    },
+    {
      "title": "Michael Brennan named replacement for Hero World Challenge",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nNDU3SW15WmlpcmJBbzZwN2toclQxMV9FRG1jSU8tUnJCZzczQVhYOWcwWjhMR005U0J3UXZ6R0pDQ1pIS1hYQWdHQUhyeGZXUmhCVU5XUjU2eDVQRVpzNmxkTndhaHQ4MmJQMzJR?oc=5",
-     "source": "Miami Herald",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sTGlRbDFOSDJUZ0ZtdlpRUktKS3IyUzVxczFRWk1DVVZ0azJPWEFBOEg2Z1VnX3JQNDN3MGxvTlVEdGpQLVlCYS12NEI4RFNhVUEtQ1VYQ1JkQ0lwdjRab2pTXzJDLXZCazB2SElObFJyUQ?oc=5",
+     "source": "Tacoma News Tribune",
      "published": "2026-11-29T16:43:06Z"
     },
     {
@@ -268,25 +280,13 @@
      "published": "2026-11-29T13:00:00Z"
     },
     {
-     "title": "The Charles Schwab Corporation $SCHW Shares Newly Acquired by Prana Capital Management LP",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU045NHNpcElJeHRlZWJvVXdNMEtuak1pUGMwSUwzN2tZeVRiX2xoVU1WQUZUZHo4OXNxZVlNdHIzTWsxMVpMWXljcmNGS1BoN05VVFh1UlB3Z3pyem01ZmYxQmRWVFVaOEgwenY4TUI1Zkt3aFR2ZG5GbHlZUUhnOHd1VklGdTFqdU1ZQXFrMDhyTXNFU3ZBMVhyeGg5S3F2Z29rNFpJY2s0WUx6YkhtYl8tYTlEUEMzdEZ5YXNWWEZQVkNnLTkwTVdEeFQ1LTQ0bldMMEM2cmRBNGpYd1ZJQUF6aw?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-11-29T11:19:47Z"
-    },
-    {
-     "title": "Price to sales forward of The Charles Schwab Corporation Depositary Shares each representing 1/40th interest in a share of 5.95% Non-Cumulative Perpetual Preferred Stock, Series D – NYSE:SCHW/PD",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDRKRGVtbmlWYVJDeFhSSG80YVQ1SHdYTE14REdubWJzek9kY1AxYnZWSktSdVRxNWRjS1ZBclpBSklkOHY4cDMtTzl0Q3ppWjFDRjFlVVRWcTQtdTRzMWFLcElQdEVIdG52cjFfZlVxZEg1Q0xqaXJVOGVMZlFvYzJwc2lHM1BndV9UN1hEWVhuTzljR2JLVmVzZ3Z4MWc?oc=5",
-     "source": "TradingView",
-     "published": "2026-11-29T07:54:41Z"
-    },
-    {
-     "title": "Vanguard breaks down 401(k) tax change; Schwab, Fidelity flag paycheck hit",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHVrcHFWNWJuVGdPZUpLc2lhUVFiN0x3TjlkZFNzdUlwQXd2cjZUTFZBRG8xVnhWTzdVV2x3Wk1MbUJWN0ctV2M1RjdRX0J3UmNwMUZHaW5PWnRfNllINkNCbnNMektUQ1R1ZlFIVjB5UWg3cXVnU3FMcjYzR2Q1NlNGeGg4cmpfOC1ON1F3ZXNLVkh4ZklBSTdSU1A4aGI4SWRJWU1YN3NCRnM?oc=5",
-     "source": "TheStreet",
-     "published": "2026-11-28T16:06:01Z"
+     "title": "Do you agree with this 'magic number' for retirement in Colorado?",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rRHhuZzR1YUJ2SkVSbnZETlpKaXZxY1NZRXVpbTRkSmlTR0h6Z2R6SmlUSGtCWVpSQzJ0b011cjYxa3hJXzdQOW5COG9iaF80bTFaaTN2Q1pqNTN6QUJ5ZWlJd0FhNjY1aFUyN25ZRWtUYVpJUjF2ZTI4OA?oc=5",
+     "source": "Wichita Eagle",
+     "published": "2026-11-29T12:01:00Z"
     }
    ],
-   "news_at": "2026-11-29T17:51:10Z"
+   "news_at": "2026-11-29T19:59:04Z"
   }
  }
 }
