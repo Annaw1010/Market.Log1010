@@ -250,6 +250,12 @@
   "NYSE:SCHW": {
    "news": [
     {
+     "title": "Michael Brennan named replacement for Hero World Challenge",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nNDU3SW15WmlpcmJBbzZwN2toclQxMV9FRG1jSU8tUnJCZzczQVhYOWcwWjhMR005U0J3UXZ6R0pDQ1pIS1hYQWdHQUhyeGZXUmhCVU5XUjU2eDVQRVpzNmxkTndhaHQ4MmJQMzJR?oc=5",
+     "source": "Miami Herald",
+     "published": "2026-11-29T16:43:06Z"
+    },
+    {
      "title": "Is The Charles Schwab Corporation (SCHW) A Bargain?",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHVTVU1HOExMRWxIVUZ0OXlRNVBSLThRTjFaRGN5S0R5Vkc5RENuV2hXUTZxb1h4SGlkZkNUOWVOdTJ0RXVuQ2lWRDk2SXphQVRsXzlwNDFIa3VBbXpZRVFaY3JnUzc2U2w3RGZuS09FZXFPem1FMWo4cjBVVU1iX3RXNVA2dm9SdE9xM0NPTC1ZdjUwNVRuT1Y2T1Uzel9WbzZ5WmNxZw?oc=5",
      "source": "Yahoo Finance",
@@ -260,12 +266,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPek1DZFV0RmdSejE1YUlxdUpzeV9fN0lDbDNXTHZwbkdhS3FjY1NXUHhudV91ZnJ0dDJLeGlfNWVwVU0yVWl6YV9wSU9STFoxZlJqWmYxbklremV3T0c0a3ppOEI0eDlTRWxTS1AtT2dzdEpCWGpWNVc4U216MHdQVVVSdV8?oc=5",
      "source": "The Spokesman-Review",
      "published": "2026-11-29T13:00:00Z"
-    },
-    {
-     "title": "Do you agree with this 'magic number' for retirement in Colorado?",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rRHhuZzR1YUJ2SkVSbnZETlpKaXZxY1NZRXVpbTRkSmlTR0h6Z2R6SmlUSGtCWVpSQzJ0b011cjYxa3hJXzdQOW5COG9iaF80bTFaaTN2Q1pqNTN6QUJ5ZWlJd0FhNjY1aFUyN25ZRWtUYVpJUjF2ZTI4OA?oc=5",
-     "source": "Wichita Eagle",
-     "published": "2026-11-29T12:01:00Z"
     },
     {
      "title": "The Charles Schwab Corporation $SCHW Shares Newly Acquired by Prana Capital Management LP",
@@ -280,13 +280,13 @@
      "published": "2026-11-29T07:54:41Z"
     },
     {
-     "title": "(SCHW) Movement Within Algorithmic Entry Frameworks",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXNhclZvYmkyTkpXUm1ZZkVPVU9GaW9WV1lqYkwtaGhmaDNQNHlQZXVuLWhxbGFob19Dak1yVVRnbHpkUTRWSGF2MkVSa2ZTUVozS1JDOHY1bnVJTUpkTjBIbzdrS1g1MGthYU8xelRUSXNIelVWYzRoTG9fbEZXUWNlaG5PU200emhvTER1dnhtWjJ4ZHdOZnI3SjRidE1UcHg3QzlFTDRSYkFvdWpHRm1kMjZtak1QaHY1MHRyNlZwOURUVVgtR29R?oc=5",
-     "source": "Stock Traders Daily",
-     "published": "2026-11-29T07:42:02Z"
+     "title": "Vanguard breaks down 401(k) tax change; Schwab, Fidelity flag paycheck hit",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHVrcHFWNWJuVGdPZUpLc2lhUVFiN0x3TjlkZFNzdUlwQXd2cjZUTFZBRG8xVnhWTzdVV2x3Wk1MbUJWN0ctV2M1RjdRX0J3UmNwMUZHaW5PWnRfNllINkNCbnNMektUQ1R1ZlFIVjB5UWg3cXVnU3FMcjYzR2Q1NlNGeGg4cmpfOC1ON1F3ZXNLVkh4ZklBSTdSU1A4aGI4SWRJWU1YN3NCRnM?oc=5",
+     "source": "TheStreet",
+     "published": "2026-11-28T16:06:01Z"
     }
    ],
-   "news_at": "2026-11-29T14:54:37Z"
+   "news_at": "2026-11-29T17:51:10Z"
   }
  }
 }
