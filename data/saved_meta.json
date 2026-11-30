@@ -250,6 +250,24 @@
   "NYSE:SCHW": {
    "news": [
     {
+     "title": "Schwab Names Martha King Head of Retirement Plan Services",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT3FPOUNSY2ZNeWxkLWNrT0dDR1VZa2F0ampXUEJIRW85SWhub1d5Mmp4VmtrNExmUTh2eC0wUEd6MUZmaldULUttZm1kSHpERTJpT0U0eUdxSXhFbWZidl9rbGp2ZVhzUndnMkc0WGhOSG1jTnZxRlVodGUydTZiNlQ4Nlo0c2lFc1N3UFNUd0NNZw?oc=5",
+     "source": "401k Specialist",
+     "published": "2026-11-30T18:39:49Z"
+    },
+    {
+     "title": "Charles Schwab flags hidden 401(k) risk; Fidelity, Vanguard warn on rules",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2Vnb3d1XzJ3ODJTRXNUQXpjVWlCemJuTTQyWUVvSlFsOFowN2xGUVlwVUIwY0o0NmFzYnA4LXljbTJOMWdXOWcxR3BfeHQ5Q0J3aUFsbG5oNUxIMTN4RkItNEhQRmdQWlpIYllkai1tbnNqQ0YzelpzSEJPMjlGNGpaaGU5TkFDVWNPck9HckVnTEV0TjlNUkFfZ3FJeW84Vlg2UDVQMUNOZw?oc=5",
+     "source": "TheStreet",
+     "published": "2026-11-30T17:32:28Z"
+    },
+    {
+     "title": "InnSuites Officer Wirth Files to Sell 70,000 Shares",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemN4amtSb2E3cERqT2pWek4xdU1SdTZ3ekF3SU1IaUFjY2x6Z3BzMUprTGRTa1d3YkdIajRWZHNJSHhrNUV4REUzOVJUNUdndm9fX1Bhczh1QkFYelRlWlU3Z3ZZOVN2Z2RoZFYwLWt4WXNtRzJDUW5OSjNyNlNsZU1FS25kOVQtdDgyenRWT2xRNUE?oc=5",
+     "source": "kalkine.com",
+     "published": "2026-11-30T15:36:41Z"
+    },
+    {
      "title": "Charles Schwab stock: Truist cuts target to USD 110",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkVjX0tMZnFUZzIwcXI0QlJkM01hUy03aHdsc3pLTVN0VWtTMjlNdzZzcFNLYmJpTEtPQTA2MGZYWUh0WkJaa2hyWTd5NFZKcmE0OFNlOXM1ZjJpZnRmcVBDT0kyN014SDBBdWp5RVhYR09ObUhuYk9UV1V5TE1rdkRqb2txTmRKbVRVTjdkeTJiVDdLTUVvZUNLaUtteXZsWmx2X2xWMzJGcWU0bW5oMlIxTQ?oc=5",
      "source": "ad-hoc-news.de",
@@ -266,27 +284,9 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQjduNzZzb0tVQWZSbzdqaG1WN0FocGRYV1NUS1hPYXpTVTZDMlJ6LVV0TjdUWjN6QkR2bllKTkdOZnp5czlxSnZRRDU2ZldteDZySnowSWlQSkNXZFpQMF9ROWw3MVlUOWFoYU5tVk1hY2dSOUwyRVBiN0JmcFNoR2tqQnk3d0l1NWw2WW9kalV0d1RlclRkVEdoWHRiY05xbGZteDdFMWhUb1J6LTl5a05vbVRIZGJxS1FkM0ktLUlZRlJ2WlVPR3ZTaVNYS0ZpYV9j?oc=5",
      "source": "24/7 Wall St.",
      "published": "2026-11-30T13:19:00Z"
-    },
-    {
-     "title": "Robinhood Stock Near 52-Week Low: Should You Buy the Dip?",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXdqaUwwNl9oaUlRNFRiQ19OZ3c2ZkFDSURQRVZlUXFlSmVmZkVvWXU0SWVaM0FVelFIMmFsdENWZzlxeXZyZmxGc3Vad0hudUZGSzF6Vl9jSTBrWVA4elVoekhhbEhSNHVCX2p3MDNIcnZ6SEp5cWtkS1dUZnljV1ZDWGpYaENzZ3VrUlBXSzczNnRIMDhvQVB5d1RsYW9GeG0wZnc4azJCMnlwRjVUdQ?oc=5",
-     "source": "TradingView",
-     "published": "2026-11-30T12:20:00Z"
-    },
-    {
-     "title": "The Charles Schwab Corporation $SCHW Stock Purchased by Regal Partners Ltd",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMzM2QmRJZmRDVkJqWlE3eXdWcHliTzkzOHpHXzZ2UE5rQVEzNFRSdVJCWDMzR0F6V0gwTnpuUjVMLUNLTE5iUzZQa2M1emotMk5xV3VTcVZEd0N6dzRxUkJQSnVNM0hfYzN3ZE0ySXQ1N1pZMHBTaE5seEZvbU0ySDBnMU9EWkNuRXNZSFcxQVd6Q2dVQVB2UkZ1a1dQT0RzOU0xTlNiRGhhYzRobXk3S2w2M3gzNElfTmxQUkJFTHlJQWwzdWkyaG50akNxWW8?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-11-30T11:09:22Z"
-    },
-    {
-     "title": "South Africa's MJ Daffue reveals brain tumor diagnosis",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWRoTjVESVJNamVDZTVQVnM3V2pnczN3enZvWDZWWEVHbTZ0SWxTM0F4SUtDSDFVRGY2WXFzRG9DLVFyb2dFa2ZTZkJId25Fc1dQU1duUGVRZXVZZjgyNkRBMTNNVDBrWE9nb1dYRWE3d1RCUXJhN05WS0VjdjRfSGtIUUIxRkZpS21vMUVxWTdPMEsxeElqbEh1a3FBSzBReDl4QU1aNjJfZw?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-30T10:45:55Z"
     }
    ],
-   "news_at": "2026-11-30T16:43:54Z"
+   "news_at": "2026-11-30T19:12:41Z"
   }
  }
 }
