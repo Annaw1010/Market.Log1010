@@ -4,6 +4,18 @@
   "NYSE:JPM": {
    "news": [
     {
+     "title": "Who is Jamie Dimon? The JPMorgan Chase CEO who called Warren Buffett 'the best of America'",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0EyNm96ZUI0Smh2OUk5MmFfSExzX3g2MmtHWkVydktGZDZpMmN6eXA0SVJvT2VTcTBHbC1WUXlrX2E5UzZ1SEpwMjBjWVNIMXJGMVl6a1JKYmRpc1RGQ0RIaTVDZndfQzlPdFVsTFZad3BFMnZSLUhXZG9yeFNGSklFczZFZEF4dTNfdUhqcFhONk9qcDBv?oc=5",
+     "source": "Nacionale",
+     "published": "2026-12-02T03:01:23Z"
+    },
+    {
+     "title": "JPMorgan's Dimon: Buffett represented best of US capitalism",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDRYeGhNa2lSNTZEaGlUd0tZdVVsX2dLSkFvMXc4bHVYZkhSYXFvNVdfcFBrV0ppMVlSOXM4Xy1VcHZrdWpZd05lTDRHNGNKSHlsdGZwclBwMkZESTVlR2R4ZlRDZXVEdlFQTzliX2YyVWdEZnQtYk5wMlVLVDVGRnA1b3d1bjdwNlBiRFFrdkt2Mll4dEwxU3BDeDVXdEp5djhOM2RoQQ?oc=5",
+     "source": "Breakingthenews.net",
+     "published": "2026-12-02T01:48:00Z"
+    },
+    {
      "title": "JPMorgan Chase CEO Jamie Dimon comments on death of billionaire investor Warren Buffett",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRmI2QjNwaHIzMDQzSmlKOGQ2cklKOW5PWk5BN0ViRkJWeEl1MDdDRFJPTWlOODN5WVlZdGRqNUZlRVJtMjYyX0FsTmJ2WjlsY0FyMEh1Z2dBdU9fQmRGeEJvQTNnZ202ZTdaSFZOX2laZ2dITWVVbGhqdWNiSTVtVWtzTkt5bGk0SHZGc2VNRUd1d2s3QkhVbEpMSGNWMFpIYXJnTTFOOFV1OVJPNU5fSkg0dzFzc0FPejZPY3NsWlNwbWJESkdOenVn?oc=5",
      "source": "CNBC",
@@ -26,24 +38,30 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWxfLWVLMjNaa0dXTVpxc3RqUU5wOWhPcDd6bVk3cEdHS3Z6N1ZtNW9UbngwbWw4UmVJSFg4UmFZWXVyUm1tX2k0Uk1iNUNLeUkydUJhZ3pNZU5YcGhxVmhmOElVSlVFdWFWZG5SSnUwWFBZVzJCREViX3NjUlZOTU9XanlZSmlJdjVoU1d5T0xUd2xyRm40Qnln?oc=5",
      "source": "Yahoo Finance",
      "published": "2026-12-01T21:49:40Z"
-    },
-    {
-     "title": "From the desk of Daniel Rudnicki Schlumberger: Five policy moves to finance Europe’s energy security",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU041Z3VHVVEyd09iYjBrZ0k4TkVTX1IzWF9tRUVFYV9VZVdyazJRWlF3em5tNF9lYVJ5RVJOUnR4eTJxaDQ1RHJoMTFaeF9PazVnRGhZczZSaHhwQ0NTREN0aEpqZU02RHlvQUl5U2dXLWR3RlFjNXd1bjJ6RldzVVIwdU4?oc=5",
-     "source": "JPMorganChase",
-     "published": "2026-12-01T21:35:56Z"
-    },
-    {
-     "title": "Michael Burry says he is shorting Apple, Coca-Cola, JPMorgan and Costco",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXRkZEdWMTZaUXVqeVNXXzRCeFJXVVdYOUlaV05YVzJfSVVfeXB4bVJTZUdpQ01kVEZnSkl4SkdxR3ZTWHY0bkQtZm0xMk1CV3lycmFjOTRkUHNXc3JVZmljUjZPWld6cjdOUko1RUFtVFlSVVlwYkwwem9INkZtTDA2bGZxRWROeElUY1AzLXF4Z0ln?oc=5",
-     "source": "MLQ.ai",
-     "published": "2026-12-01T21:27:59Z"
     }
    ],
-   "news_at": "2026-12-02T01:06:59Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "Goldman Sachs Adjusts HSBC's Price Target to HK$187",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVW8zLXJJa0JJZ1BCNVdCdlVzbGtHUFR5eEV3cUtlZ0lPU3ktd3BOTW4xcExiSkZTWGYxSlBnLXd3NFkzZlZJVGFHSFBGdHB5aGxLQWVxOXBwV0h5ai1KTnVEMlQwZm1sY1Y0cmFnc2pJMTBoMmxXVTlOTmI1a1FKYUdidEU2RjQ3YzRhay1SdVQycGF2MjFEbU1Bdw?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-02T02:02:10Z"
+    },
+    {
+     "title": "Affecting everything! In a weekend conference call, Goldman Sachs noted that the growth in \"token spending\" has \"stalled\" over the past six weeks, raising market concerns about capital expenditure.",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMExhMS1CVGlQTUFjZldMTU9fUTFNS2thM3d6WTh6MmVkNHQ3a2VrXzc1aGFYTzE2U0tRRlpzUE1CbmxkOUFHMUxhVU9BTHRLcllLeTI0dGtxUWRtVHRBbXZxRGhrQ05DRE5ucGdVVm05azRBWFNpSndZRFNuQXFheDA1TExRc3RhM3F1RlF5UzQtLUR5VGxTVC1nT24zYTFzUlBvc0d2M1AwRFdFZy1falVn?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-02T01:39:37Z"
+    },
+    {
+     "title": "Lloyd Blankfein's Story on Buffett and His $5 Billion Goldman Sachs Investment -- WSJ",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXNOdkJ5bW1oTTFyYlEwSlFsaWUtempUWTdncmt0bGdOMzQydUNvUWpsQ0QxSld0TDEydEpIeGJ6MTBWREx6VEdMb1BHbHU4RGxuVGNORzhFbnRNMVRnbXQyZmhmV3cydHQydE5yb0JONFlsaF9hUlllYUlab2RiQlEwLXhkSG9nMnk1QmlyeWl1Ym1KRmhnNWNIcFU?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-02T01:14:49Z"
+    },
     {
      "title": "Three Goldman Sachs funds to list on Texas Stock Exchange",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZHZSRUs2NFVLcVd6X2s1aFZPSmFjYnA4WGJlRjN4WkxCUGM5VW5ZOFNpRUtid1ZLcFdiX2h5UUV3bkx0S1dRQVRfTzNacUl6VlNJQU5wYVhVMmtVX0NGSDlreGNHZkRiYldlVlhTNE9kbldDenpYd2V2MnJ4VGFaamdUb0kwMjNpVVhEa2tfcWR1VFp5TEh4UG1TdGhVV1lkZVVmVzU2RUFqaGlQM2VOemlyRndtS29pWDBMeG0xeGFTNVFlWVRXOER5ZU1JdTk5cXltc3A4Z3FMaHNZc3Voa0stVGFzV3VDbTd3RWFoWElBdw?oc=5",
@@ -58,44 +76,32 @@
     },
     {
      "title": "Texas Stock Exchange gains momentum with Goldman Sachs funds debut",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWxQM3p1OERPcGdZU2p4NFBpTkJQeEdKUFY5a3VDbHVzRzVyNHhwTFpXR3MtUnFTUy1Fc2xKbFRPSnNGcjd5bU82blNLOFZwcUNKMVdaZG4tVEczQjJXNTJjakJEdklaSzdmRTFvOWtxVGFSZEdCaFgtQXFjbTF3cTNxODRQSzdMSWJQXzBiYUgyS1Y2dno1WGNwVXhiVktOS1U1U2NLbXNENlZVR2E3eXBhbEY?oc=5",
-     "source": "cbs19.tv",
-     "published": "2026-12-02T00:13:51Z"
-    },
-    {
-     "title": "Warren Buffett's key milestones from his historic business career -- from Coca-Cola to Goldman Sachs",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1Bla0Q5bmhUcElQU2VvWF9XSmVuNXNodC01aHZLdTY0aVpGdWNiRUNUQ0prLTFkczZwdHB3VjN5Z0VReVdLV18wazZ6aVJWRWdwZzZaM0dSZ3NnSmFJcUZabHZYZEVKX2NRZXNSSU9xZUVhaGItd0tydGVsb1gyaWVTV1RxVHJMcl84bmtTbERyc2d3Z3BURGJzUG9lX283TlZsLW5Fb014QUpJV1l3S0FibEpNX2kyMi0wcTFMUktDYUdQdi1nRWhpendRbEdidFE?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-01T23:54:00Z"
-    },
-    {
-     "title": "Goldman adds bank bet to its key global stock picks, as analysts see 272% upside for an alt-energy name",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWUzTU9BaVZIRmhEeGZRcXdsZXJvSlNmTU9GWUF2aVN1YU41eWJDa1VJbUllQ2hJODJWam1IbjNtQ0lZRWNIcTlNXzNDVVJONnprRlpaOHRzLXBLaU5TS0NNVF9kdlpySy1xUTh6dlgtN19YMG1zZWhfMWMwODVJWQ?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-01T23:00:02Z"
-    },
-    {
-     "title": "Traders Buy High Volume of The Goldman Sachs Group Call Options (NYSE:GS)",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0xwVG11bHMzNk1sRUk4WTZLek5jMWpUUnpRUHJEcmNxalExemZlSkpJdU80c0VnWEczY1F0dWl0S0NDVEozMWRGUHZDVUpESVpqM2ZHek8xR1g2TEJib3JZQnlLc1F2RHdFUWZrM2EtaHlIbXVXekMtajZHNHBNZkh5QkZoWGdIVXQxMGE5bDlGa0I5R25VRFpNX2t4LWc5c2VqS3lmN3ZuZ2FSZ2NCSlZBdXhwREtCV2ItRW43dWNRZS1qRU05TWNpN2xndw?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-01T22:45:50Z"
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MNTk4bElheklJZDBuM1BjQXUxVVVBdkhETldxRUVDbFZOaEplcE1GeW5HOVV2RVNNcGhZS1NkTy0zWjM3QnF2OFppVUdna1hnY0lIb25adjdPVWljSVBrLVZsZk5pb1RZcGIySzJVVkxacjFfX1FV?oc=5",
+     "source": "Bryan College Station Eagle",
+     "published": "2026-12-02T00:13:00Z"
     }
    ],
-   "news_at": "2026-12-02T01:06:59Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:MS": {
    "news": [
+    {
+     "title": "Black Rock Coffee at Morgan Stanley conference: growth stays disciplined By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQNm5wTll2UXNpaHRiVklCTjAwMHlTenBjamNtY25hNUZtUmhuS2lyNVBvVjc5NlByclRQRFVUei1nODl6RThrY01Nd1BveDJJdUdrX1phNkpPb2ZkdHFQbldDd1JvN3R3Z0d2dXFTV1lmYi1NWF9QSXFDYlJ3ZTdEekV6SnR6ZHVXSFNRSDBFSUhJSkU2dXlHUWdtOUZ4NktDSVpLTE05NFpMbXd6c3BfTW9hTDZtekFUTmx5QzBkTGJSWXkwR21ndWdnalNITHQ0M2JDcFNsTHBjcW1fRktJRGV1QTJLTDNHM0JQWmVIODlYY2ZuZE1yTXhrLWZLYk1YTjBiMWd5ZFlVWVRHejRmcXN5N29xeV9xSzlONQ?oc=5",
+     "source": "Investing.com South Africa",
+     "published": "2026-12-02T01:06:55Z"
+    },
+    {
+     "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUTlFZ2VFNk1SbWp2akhGTFRCN3NpcTFfZGFaSmhVdHB5TGdSRVRDRFVhZ0RfVjZ0VzVYUlg3X2NnUno0WXhwVXduRzJ4OFplU1RBOTdNSkZRN3h3WVVjeDhSNkF0bWhiS3NqUGRlQjVteDlFb25YeEpxV0IxMTJxZDl2RVh2UXRQakxQZzlPV3ZCZ1hkS3BpSVVNUFl3cl9FRksyNzdyWWoyTk0zMGZZa1h2TmtzX3JRU2E0aGMzdHV6cVV4d2kxc3dJejdiYVZEVXlWWFExcw?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-02T00:38:24Z"
+    },
     {
      "title": "SEC Censures Morgan Stanley Units Over Swap Reporting Failures, Imposes No Fine",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalBMNTBUbmhhbEVVZG9iRG8xbzFYa0ZNY0hnZG9QcjlBYm9RS1RWb3JhdFlzUVFHUDhPS0xfdlFzYjRIUkhxdEdGakNaM0N5OFpSc2M0VTlKMncxRVAwSHBPRHRGSlhoX3RDZlBNT0d4ZVJfS05TWlhrRWNhUmtpcDN6di1SeXZqRjdPWXZzaGs1c3BjSk9DUVU1Y0xHVnk2YXVBTHlpb3lMNHRsMjBQbmpaV2s?oc=5",
      "source": "Quiver Quantitative",
      "published": "2026-12-02T00:00:00Z"
-    },
-    {
-     "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWt3aHZFNTBTWTFJN3FTQlVzUXBVal9NTDVEeXRacnJOa0pwR3o0LVBvZF9GcEdNZnBCSXpaWnR5cnpoNThVMVFpeVNaUkdZQVdnTXJUUFZEUERDc3lGX3JRWVJpMHBMRnFRdXZFbWF5MmNicWRQY3JsNmlRbFVISEhKSlcyYlI4N3hqYjVDcTl6MlZVX1RMWEl3V2NlVkpKS0dIQm9kYW9KT3N4NnR2cnZnR1N5UmpJeGl5c0tCbmlINHBOLWdLSzl2YW5SN1RWX214VEtoQ0xNWWhvQnpDVHdIbHlIdHIwQ21yWHNmV1QxN21WRDJvUkRselA?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-01T23:55:28Z"
     },
     {
      "title": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse",
@@ -114,18 +120,30 @@
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0JXd0tTaEdid0I0UmlaRWFQSXJ0MkVIYWJVdDhwYTBpSEZmV1NuUTdCRndJRzVfTllKQ2QtOHl4cVV2Wk5jdE8xdXNITnE5ZmJzV1FtSnVHdEFTeTRMT0QtTE1OYmd5QlladWpLbFFaMXBoY0RPNnFrd2VFblJ4akE2UDE5X09vYWUtNjE0amU0Z3VDQmh0UFRCNHRYODNaTlI5N1FJNDNpdEMtY0owb0JiRVNOekJBbHowWjZNUGRiTmNTaVE5Wi16MXp0MHNOc2RYNA?oc=5",
      "source": "marketscreener.com",
      "published": "2026-12-01T22:59:12Z"
-    },
-    {
-     "title": "Morgan Stanley sets a timeline for the next bull run",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHZuQXpqeE5KalU4X2s2ZjkxdDdUMFRWclZKUl9La3ctMGQ0U0JaaXdhbjMtTFd4TWd2SUgxVnlGVGZuQU51OXR3dUhYam42YkpXNXhRZ1VtSjdSaDMtZlEyRjJmWjlsQnMtRVFtcElpZTgtcDRlQTJIYnRyT3lyVjVJZTgzT2M5cmJSdk9KTE9FRDlpYXkwSFc0WnR3TGM?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-01T22:47:00Z"
     }
    ],
-   "news_at": "2026-12-02T01:06:59Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:RY": {
    "news": [
+    {
+     "title": "RBC Considers Leaving Its Gold Towers for Greener Pastures",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3hFcjE4NG4zSklBZDJIYTNsZVI0MlRrTzVocDE1d1FiVUJOSWdpZGdDbGJ0Tkhpc2Z5TF9QVmU1VDctV2RRbnJoS3BWM21qUEJHUVBNbzktbkFPOUdmN1M3V090a0ZtTFl2Z3c0MGtoaGR4dGo1eHFxRThHTXp0ckJVZzY5cDdNS2JOQXRzLU5DLVdtWk5NSHZmVUQyNGFYMi1UYW1sQmRDbGVrQTZPVl9fQ29lVFNNS29QSV92N0M?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-02T03:21:00Z"
+    },
+    {
+     "title": "RBC Bank is considering relocating its headquarters in Toronto as lease contracts near expiration",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0hCRW5xWjlLT1g1N1k4dGprdWxIRlFLYTNUWHdpOUF3RmJhMnNvMExtN1lnLU1USGlvM05PTGlfLVVnOThPaS1XRnlVRGNOdzgtTGhyVUp1WHhRM0lmazB0cDFDbVF2c3dkTXpLUWllUDJaUnBfOE5vX3ZhSVgzZXM0VFZkU0g2NWdTQnhveU1FSFJfYWV5UkRXSnBveVk0RjdzY3hGeXRwLU5fME9UWWhNVEI4a09ZS0RjR3VDQUdKRXo3WDRGV2J4ejJmLTg?oc=5",
+     "source": "arabcanadanews.ca",
+     "published": "2026-12-01T23:58:31Z"
+    },
+    {
+     "title": "Royal Bank of Canada weighs Toronto headquarters move as lease expiry approaches",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN01EZldmUVF3bEMzSHNmTXFTTUpVQUxyWV9CaWo4ZHE0M2FDMjVXZmplUTN4R0M1RV94bE5rZFFoTlUzTkRVenpGVDNtTzhSSG5mOGNGVFNSU01nM3F0VjFwOTkxLVRHODE1VVlkWEVxaHdjYjFMS1phc2ZkdGpxWm1qVWZiU1Z1WTdZRldieHBpaHFKZWxKajVB?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-01T21:39:42Z"
+    },
     {
      "title": "Top Scams of 2026: What to Watch for in 2027",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOWdheGFSdmM1cm1TbU5QX2x0eGNYWkE5ekg1SHJFUm0zb001d0JmMWV4Zm1iSnlpYmdLUHFWUXpDSThLUmhaRDUwcEQ0MkdPR2RyT1VKMU9BYlpld2FOVTQ4Vm9XZmFYQmowTXplRHhDUUw2N3FiYTBsbW1MM3hDSkFYeXhhUTR1TzViWVRGem1QRFlyUG9GNF85dEtNYzZqbmE2MFdLcGg5QjVLMW9NLWJ4U2lfRG1ZN2pVMFRmZWdxQWZ2dGdleUxQdWxQTTdrZnlZdnRxNEw3STBhT1ZDdUs1LWFTbHBoV3c?oc=5",
@@ -143,30 +161,24 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1AzUWNWUWJQbVdPSzJza2MtMXV4aGZiNnhVenlFa1ZmeUlNX2s4MHNQU1RIZ1A0RmstblR6R0JMNWNHYWZVbUxRMkw0T1U1QXNqbHpmRDhNRlAxYlU5ZlZCcEpyNW5uTmJpZW5zUkRpQ3JRTGgtRE8yNWxhSXNIQ3JaMWRtbkh2QmdaM2xobVBJY3lzVldTZFhQei1JSnVLRHRWWmdRUXRUVzNheWc?oc=5",
      "source": "Human Resources Director",
      "published": "2026-12-01T14:33:34Z"
-    },
-    {
-     "title": "Canada’s big banks expected to wrap year on soft note amid trade uncertainty, rate challenges",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbFRhYlhGOElxbXIwWnUtX183VERGcFljYWhVZjVSOFVmQV96ZVhIV0ROSGpmQ1RMZVZjOGotSGlXWFBYYWlWVWcyazRCYnNpeHlTdklEeFZ6NDFCV0RFbEJnMG5veTExZGI3VkdtcUNiNWRGcWxwSl94U0tDdHJiTjRnMWpQOWYycHJEVGp0Ym94MTIxcjI1YjdwTC03YlZCQ1dPdmdFemFfb0xOeGk3aEt0LXZBTlFsS2prd0hLM1J3VFlpa244Mk9Ic0N1MGxQYVFoSjFpTmw?oc=5",
-     "source": "BNN Bloomberg",
-     "published": "2026-12-01T13:01:57Z"
-    },
-    {
-     "title": "Over 24,000 RBC employees volunteered more than 368,000 hours last year. The charity day spans 27 offices.",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSktXVDlkVU9fNEN4MWZ5T1JCRUticTJSdFVaa0x0bmZ0U2QyVnNpZkRlcUx0RzhtZlVpT1pGdkxQUHRXZnJyUThjY2ZjbnFTUTFudXVqTjVOQ0ZTX3FZYkZHbDdGRndyUEYxRkhWd254dVREQmdMX3pLUnZfSlFEd2lxZE1odlB3X1dfcGw5bURJV1p5VlhUTTR5UlBMVFFUVm84QlV0LWViMGVXdzZ1NHQ0RDNWLUFlZTNtU05R?oc=5",
-     "source": "Stock Titan",
-     "published": "2026-12-01T12:01:00Z"
-    },
-    {
-     "title": "Royal Bank Of Canada (RY): RBC sets 15% buffer, 21%+ cap on S&P 500 notes due 2028",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0NpaU9jYWpjaFlFN2NNQ20tcDlGSGFjYWhjSjJzQU9CN01UQ3VXRkZXSUNPdVdWSEVPS0N6a0lkcEVOVml6Umw2c1Z3b180bDR4TEdrVVA2NkVFUHpOWkR6NWVBSVFaUG5jUXl4bjlvdEh1M3FGSTVWUk83QVp5MEt3NjV0VHE3ekc1Zl9n?oc=5",
-     "source": "Quantisnow",
-     "published": "2026-12-01T11:06:43Z"
     }
    ],
-   "news_at": "2026-12-01T21:26:38Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:UBS": {
    "news": [
+    {
+     "title": "Bank of Singapore hires from UBS for Asean market head",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2NTNmllNUc3ZFgyVks1YWh4bE5JTVFtZWVmYTZVa3lLRXBNVXM0Z0JPR3JmMC16YU03OTRSUmlCSGhrY3dRd1g3WmpWTEtKejZjRUpjMXp3ZkVNZVdwUnZLUHZsMVJSWDR5VGRVWV9UMGdwalFIOHdSTU1GRXNjUHZpUmk1Ync3V2JTVkRkZHRhclBJRlB3U3JB?oc=5",
+     "source": "Citywire",
+     "published": "2026-12-02T02:34:10Z"
+    },
+    {
+     "title": "UBS Group Cuts Gold Price Target Again, Calling It a \"Disappointing Year\"",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY0NYWXVRWHFqQ1lwX0txTGxaR1BVZzRnZUlqWmdVNTBGWGZOdk5fR1NmeVZNYUZZdllZbFhVRkRfWGFpSmFKX1lMdVI1ZmFsVFE4aHRLVklfaUE2YzhvN0QyaXYyV2pWNFNnUFpucHJ3RHotemxUQ3FMYm5mU1JBcDZ1Nk00UF9yYU56cnlOWWtYak5Rd3l2LUVB?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-02T01:04:00Z"
+    },
     {
      "title": "UBS tips gold to hit US$5,000 an ounce as sell-off creates buying opportunity",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnVITkJmbmpWMF9yN1hVdGpLRkw1TFl4ZG45MEdpVDJRQlEzdnBtNEx3bm9lS1B6S2htZ0h3STZHbEI5MERQRS1heTBFMVMtQUVQbXBjaFJzT01VN0M3QzJKV3VoYmw0cUVNajJkR21fcUlPTVl0dlZsN1NydFU2cTQzbHFqVXZHVXNnb1JJeHFDNDFfZ192TUFtTjE2dzZ6UVRGQ0xtNXdiMUtLcUczOGNZSXU2b0xXMGJoMmZHQXJ2N1NkVWVKR09XY1JhT1kxTHVCclBfT2Jub0IzTHhNQ3pR?oc=5",
@@ -190,62 +202,50 @@
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnlBMXE1WGZSUUJwT2h1QmluMUt0VHB6VmJ0Ung3OXZNMEZocmhZOVVSS3ZDdEhwWjdXSnQyMVk1eXdIZ3gyUGM3NnVHMXoxVjRZTUptOGRFcGZNcVh5VVYyZzA4WmZ1QTNiaFpfdXpCTnNCX3N5emFSUmpKRTBSUDdZZjllV3lKVXJhQlRxdjAzRmQyaFV4aDVlNGNqUlBEUXJVQlFocWxDRjE3TkRnRXpWbVdtNk9lcG12VVJSXy1mVnlrLXc?oc=5",
      "source": "Investing.com UK",
      "published": "2026-12-02T00:04:00Z"
-    },
-    {
-     "title": "WEX at UBS tech and AI conference: growth, pricing and AI push By Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUlVdXlUa1pENmMtT1EwWDRKOGpMN081eUhCd0dDQW5jZ19WcUZDbGE3ZzY3ek5zdUpaZGt6bFRZU0hLQTZ5VWNyTlR1eGhpd1NBSE1VU0Zrc0dTZDR3ampQb3hHb0s1VWw0RnZZcW9KT21jUGRkSGc0MXk5YUt1WDduWEV2SG5mVEQyaGVfbG9qR3pjNzBGYlBPVEJpajdmQW1NalRMU2pDalJoZ1FYTGxUUVpDZWU4aUJlRTVR?oc=5",
-     "source": "Investing.com UK",
-     "published": "2026-12-02T00:02:00Z"
-    },
-    {
-     "title": "Everpure at UBS Global Technology and AI Conference: growth broadens",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa25QY0YxRE51dTIzWmNWMWFTYUZGRlJSZ3NYZGl6d2o5RlZacFhWaUd0TE03T1RRWVBKZmhrTWtlMUZ5aDZrdVdZa19QMU1nTzZydm45SUdSRVRHQ0FVZlFZNVFzUXR5NjdpakFQR2owd2ltNEpUQjBQazFNelBERFBrOFAzeFBqdnJKcHpBVEdVY1RYUloyaWZDeWl0aGpKY3ZwU01pZkE0aE10ME5XQ1JfRTR3TjBacnd1ZXpfRjQ?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-01T23:56:24Z"
     }
    ],
-   "news_at": "2026-12-02T01:06:59Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:BAC": {
    "news": [
     {
-     "title": "Allied Credit Establishes ABS Trust 2026-2P Series 1 with Bank of America and Merrill Lynch",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVGUycGtNVmp5NGZ0dGtRdjZLSlB3VGMxWllPZDQ0ZXZseDB2NVNoVEx0MTBmNmZ3ODZSNU5rcnFMbWdER0tvUi1zWTZ6VjZDYWxST2k0clVpeC1qSmV0VHFDU242N3BPZXVpVlVuZnNaZFlKb3lXTVRoTWgxU3RpOUdUNXBRak1EdHpIQlF0ZlIyZGFJLXdIdHRjbTJQQlV3dVdDT3NDN2ZTeGl4eksxVV9pbE5rdjFEOHpqcFhzT0lRNXRFR3VQX1dNYklkUQ?oc=5",
-     "source": "Kalkine",
-     "published": "2026-12-02T00:01:23Z"
+     "title": "Bank of America® Customized Cash Rewards credit card vs. Citi Double Cash® Card: Which Card Is Better?",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSEk5QUlRM0V6aUdLcXZ6Q1JNYVlKVWswcTN4WDF0Q2QtaTdBbzQ4ZzBCWEhuamE1ZE5pYTBhc0FtRHBNazRZSHhTRnk5N3dJbjNkZzZxZ19ZQVVpVWpXMmhsaGFIb0pTZGFfMEVheEwwTFRIa2h0V2lUSkJ1N1NTMVU4Z1o4UWhzY1duR24zQ0lyajJCS3ZnRzlsdE1mcXZ4ZWxxdTlmR3REOTYtZHp5aHkyMmNVNnFWa2pLVzh3?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-02T03:16:20Z"
     },
     {
-     "title": "Pomerantz says a class action was filed against...",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVk9HVWdRbXUzb2ZtZjhmNzJRNURLV1hlMnh0alNLcE9reG95RTdPeEdNdW11YV9JVGJRMU8xNDJKYnNlQVZwWm12ME5KV2JoV002bUFYdmRiZVU2S2Y2MWFDQ2E1bWtiUm5wRWdNV0ppY1FCY1RWUmY4V1V2YkxxUmVpVVBhYm01elZWQWhWZ2hMQXc?oc=5",
+     "title": "Burbank, Illinois Bank of America teller tells Dunkin', PNC Bank, Chase Bank robbery suspect Sean Davis 'not today,' FBI says",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdGpxZzhWVWRZQnc4WXE2WTZBZ3RnYVR2S2lRMjdKa0l3QWRfMmJtNzdfWnFPa2o1UWFrOXJkSmp0NVluNUd2eGVtdTdTczkzclRxOF9rZkF1d2dYWGJyTzl5Z2hfc1JaekMyOVZEWmVqM3JpSzNsU3FhZk9fLXZGcTd1M3ZRd0xWR2JMM3AwUzhCMXlUNWx6a3Q1MEE3WWNQWlB5MUxGaEJuNXNxczEyRU9nM256cVdYRDYwc3hfLXNyeTBqb2sxTmZZWmZMaGRoc0dscVpaVkFvZjFO0gHiAUFVX3lxTE9Ybm5qWlRUTGw4M0FReVVhZmt3X1lkVlR1UW9tQ09PbVZuOE9aNUYtNGUzR2dKMnllUWNlX1lkVTZPS2RRR09SUlZIV0dxbVRxOWU4REI5aU05LXpSTmZLaDl5N3JHNnJJbXQzbWQ0MVNEcXpiaDNwNVpjZTJMZzZzNHAwM2pKd01SbkJnaDROc19lWVB2MVEtb3UxVXc4MUpOM2psdHlKTld4cFRVSFZEcktodFY3M1FQYm42WThyT3NuQkV5aGlJU1hkb1RkMmhCajBnVWpKREhFZGpoMU9WZ0E?oc=5",
+     "source": "ABC7 Chicago",
+     "published": "2026-12-02T02:55:04Z"
+    },
+    {
+     "title": "JPMorgan Tops FSB's G-SIB List: What Does It Mean for Investors?",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHBiYVRqanllaVNrUDBhZ2tKVk5TLUM4NHM3V3lsb01pZzBzUmtvcm1reXdBMFdRR29ZSXp2WnBsN2JKREpES0ItMm56bFZTTV81VGlSbk5QZE9ia2ZSQnZYTjg0bi11WHhwbEkwNWVmSFlTRmZhcWpOeFItZmt4b3FSc0JMLTlhLUpQZmNoNW5maHRDd2xyTEFSdEg2MUpILThjZktOTDB4U0VqWW10NEtOLWpnZ3pfdlVPblk5Sjh0VndGWUE4LWNUQ0FNb25teHA3aDBBemlPaGVyT0hWWFl3?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-02T01:43:32Z"
+    },
+    {
+     "title": "Mastercard may be more resilient than Bank of A...",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSW5TQnUyVlpURkFDOHlnYWZ6cFBCR3d2dDg4SXJjVnlZMXR5YlhFN0JVaXlfZ3diak9BWEpTYkZIYTBYWTBvbVpCMDhOSGFOTU5UTmJWRnhxT2hTbVh0c2NBRTRSSkF1cktzejAtSGlZc0QzOUE2cHNLeDFjOWxBN0xGTXo2S1JEV1RB?oc=5",
      "source": "Pluang",
-     "published": "2026-12-01T23:05:18Z"
+     "published": "2026-12-02T01:34:39Z"
     },
     {
-     "title": "Top CD rates from major banks Dec. 1, 2026: Chase CDs, Bank of America CDs, Citibank CDs, and more",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42UVpwUVhUTXpXSFRZSmxYUzVydG9FNklqZFBwU0FPY1RmNDZyVWx5cDVaOXo4S3FVbzFGOFMwR0RQTFFkTGEwQkM0T3ppX0dxZk55SHAzdHZ4bjREeDl5ZXpmb2ZNaE1CV1lz?oc=5",
-     "source": "Fortune",
-     "published": "2026-12-01T22:58:15Z"
+     "title": "Bank of America Favors Yen for 2027, Forecasts 147 per Dollar",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb2RQeGlWQ1F6alRCQTRaVnExU05BaDFqSzdKUnpHRzhubW52ZVJxZ3lTSVlYUlFKcWtjMFVZSmNpYVBqazVvb0lsNUVMcTc1anlUQ1hvUFR2aTdnaW14VDNVVVRmZncwUjZHc1BHSmxHcnNHZEotQjdwaU1uRFo2S0VjYXY4N2FDdjR0eE50Z0hDRWtGOU1lOGlheGtGTXRrUnB2dWVMU285ODJIQm1oNTIxd20xNjdhdUVqUklvR3A?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-02T01:21:11Z"
     },
     {
-     "title": "Cimpress at the BofA Securities Leveraged Finance Conference: growth, deleveraging",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVBmaU5nZHpkMVY2NWNEYmQzR1JkSmpndjRRaUtVbEtrZ0Z4WTJycXAxUlBYNU94MzY1MGVuemgtMDRBaC0yTDZwdXhRaTFjMnlXUXljblJmV1plVUh0SENfVFpjU3diclN2a3JGR0FJcExlbEJnd2dTdDFxZ2Z2cHh2R1djdGRBLU8wUllpb2hZYkdWWEs2dnBzVXdRTnlqRjIyQlhMNU1wbnJ4Y3JnSHBrWkZiWnRGYVQtQTY3ZXlCc3JJM0V3WTMzNG1kYzNSa1E?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-01T22:42:43Z"
-    },
-    {
-     "title": "Markets & Stocks",
-     "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPU3NNNlRqM1lHcDl5ZkJMWUdwODYyWHZzVHg1c09FTXQ1QVptdk5ZSGNIZ2hHMS1OSVpGRC1tdWpvZXo3RFFNUFFZUm90UUs1SVZ2MmhsWUhQa2RIUTNoclV6SThHNEhTUHF6eTRGNW1Sem1Gb1VWQ1lBQ2dIQ3dmUW1oMjB5RzJwb1FFQ3FLdGNSMlo3OF9TWDJmcl94RzZzQ3NZV3VkNHdyQW1JN21jM1pSMHlTWks2TE5MeklIOVRQQ0pJR19PZUZLRWpmV3pWSExFS2ZFaVlYWVpBempza1RxTXRYZFU4RWZ4VF9SOHo0T0hMYzctV1YxZExSWkxjcmxzS0Vfay1ieXdLRFBpY2xXMWEwaXZIeDVya0RmZDZ2cFhRZ2pmaUwtY2xTZFVQS2tRUmZCNTB4ak1UdFFkT0xHYTVtQzdqU21zT0twZXU?oc=5",
-     "source": "FinancialContent",
-     "published": "2026-12-01T22:41:00Z"
-    },
-    {
-     "title": "Bank of America Resolves Suit by Alleged Ponzi Scheme Victims",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUQwXzdFamgtbEdLbGoyRnZIRThuMFNPX21vWVlsTEFCR0N6ellYcVI3SEJINnY4bFlEbDZMTnZIT1pwWEt2VG5aQlNyVHk4cnFlS0g2cXBYbTBKcGFkSWk4aHlFQnpTTmJSbTVJMXZEUU9vY3BydldzS0NIeEpLaWhVMFdhS0ItM2syNmJTZDRSZGhCUGU0U0lWZkdSY2FoUURGb1hya1RTQQ?oc=5",
-     "source": "Bloomberg Law News",
-     "published": "2026-12-01T22:12:00Z"
+     "title": "Mastercard vs. Bank of America: Which Business Model Holds Up Better in a Recession?",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUtYaktEV1RoeTY4ZDZyNExTNjBDN0Voa2NSOG1jakdsQnFNaW5uUzZNdHM0ZmlXWGtmejJpNW5Yczhud0FZVnlIN3ZteFRRc05vdF9iejlnWXUzMHhqWkpkcWVlNU5zbDAxNWQ3TURTS29LRlBpbl9LTmVaelAzTUxqeUdHeElTRmpYQ3FkUGlGQWFRN0g1Y1BDNEJLSjQ4MlFhZVR5V2VrYThRMm5aS1hheWpBOWRrazV3aWFTQTctdw?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-02T01:15:00Z"
     }
    ],
-   "news_at": "2026-12-02T01:06:59Z"
+   "news_at": "2026-12-02T03:29:07Z"
   },
   "NYSE:SCHW": {
    "news": [
