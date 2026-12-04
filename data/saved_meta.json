@@ -4,10 +4,22 @@
   "NYSE:JPM": {
    "news": [
     {
+     "title": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxhZXJRaGxJZ0VCdnQwSUtkenk4Rkd2MWd1VnBMeEluTDR2VG9PZGhkS1lkaG9zZE5mT184eDNLOGdZTV9tSWRXSV9fd09Dd0s0SXBMeHpCd0F2UndHbUxGS0hQempJZ0Etbm1kcUdNNDk2WU53N1RqMHBJZ1lxY3VjVUtaXzNvRHpJbzNjeUhPdm5sR2JlYnRsaDdLNEZ2WDJ6RTFUcHlXYmFES1R0UDFR?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-04T07:00:00Z"
+    },
+    {
      "title": "[Exclusive] JPMorgan Chase Urged a Higher Allocation to Korean Stocks During the KOSPI’s Range-Bound Period ... “Also Considering Unlisted Stocks”",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04SENhdjFyQmJYUHdzTjVUUFpwY3Z0WF9XVXNKTzRSdVd4X2lxV0VmN18ySW1ISWNHaWtnY09SLW1palY4V3F4LWozby1zdE0?oc=5",
      "source": "매일경제",
      "published": "2026-12-04T00:04:15Z"
+    },
+    {
+     "title": "JPMorgan Chase (NYSE:JPM) Draws Fresh Attention As A Transition Nears",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEVIaWNFdjNHdk8yRTlnWE1SSG1DTW9YdERXcExOWnctdktZRnRsWWpUaFRRX2RNY0VzMERodzF1dG0zN1ZMUEhGaVktczhLOFRlUTF6Y2Z5VVlRWE9MZ29lZGkwX1F6WjBuWFYwdFU4cUV3X3ZtdkQxR2dCSFI0bldSSXhubk1DLXozWW9HT2JBaXcwc3lwd3RDSTR5TDBLVGtnR0ZqeE5VT19zRFlvZA?oc=5",
+     "source": "Kalkine Media",
+     "published": "2026-12-03T22:29:00Z"
     },
     {
      "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
@@ -22,80 +34,80 @@
      "published": "2026-12-03T21:36:40Z"
     },
     {
-     "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVlMcVlrRVEyOEx1QUc1cE8wanFrZGMxLWRrSjBrdTdhaTdGVHc3czBJUXlHVTg1MHFtSTdaZC1wR0l5WVlkU05BY1dCOHJVQ1BqWjRqaXd0U1FXOFRlZVNQTl9Oa2hOX3VuVHZ3TkltYTBEVlZ2ODBfTXc4eF8xZ21jUGhUdGFNWnpoSHhWS1hTTHhuaHd2SGFVbw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-03T21:30:29Z"
-    },
-    {
      "title": "Guarantor: JPMorgan Chase & Co.",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTBTblplcjBIUFRZNGI3dzBFeE9JTUhtOF9vVWl1VFBxRnc4b1gyUGFyWU1oOXNWTy1YNEloVHRwcEwtUEJ5STQ2UjVsQ1k0WUhKZ0Rhd21Na29Vczg1aGg3MlV4cU1oMHRraUVES2hZVkcyaVNIMFhCVk9pWEZYYXdRNkRIQkp4YVhPQm1xeUxLX2YyQzc2R1F3?oc=5",
      "source": "StreetInsider",
      "published": "2026-12-03T21:21:45Z"
-    },
-    {
-     "title": "How JPMorgan is trying to keep agentic payments on point",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjBLYkxUQ3I4SjhKWmhHVWdNTERqOU0xanh5ejlfc2ZrUmZSNWhURXVmeVlzWUJwUmtHMDFQOEt3VHBEY1NLeW02WWJydWUwc1FPN3dKcTJWQ0ZwaXJETjZPa0FudVozbDNsbzM1cDdZM3FyMWVNakZZZThjZl9QTGs5Z19TTlJHNXdaOUZoeHRPYldEbjRqajYtMllDLTVCb21z?oc=5",
-     "source": "American Banker",
-     "published": "2026-12-03T21:21:07Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "SQM stock rating upgraded to Buy by Goldman Sachs on lithium price dip",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVk9LLTNpVGZYcXdiYlB4WVgwSFNsWlJ6TFpGZndHZWdOWTdhVjNOTEd0aU9PU0hvOFBybXVkeVFBWlRIV21hOUdSU2dXZEt2TEJJenk1eDc3a0ZTcXZfQWN5MnNqRG1SNGFxS2ZpS1RkeS1abjR0ZXJmRnZ0NHRCTWlEcjd5SHpJRHMzSmRYVVRrSC1DeEMzUzduRHZMd2l1aVVaaXh3QkhUcUVud0s1Tkd0bThXVmhUdlFYaXpKZWsybTIybTFDMDRR?oc=5",
+     "source": "Investing.com",
+     "published": "2026-12-04T07:34:51Z"
+    },
+    {
+     "title": "Goldman Sachs Upgrades Micron Technology(MU.US) to Buy Rating, Cuts Target Price to $1,100",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjVFZzVoZDR6cVFGZy1QeVNxVktzX21meDhkTE1lLXY4aktYSXRpOUxrcGtyR2ljNUJLS1UwMklrUVdGQ2hjaTZ5dUNnLWkyZWNta052ZEJ0Q2lwX3h6b09LeHNkMm1IdVpxOEY4dkxOeFowUjlpV09tTHlldFZYU2tOTEV2TGZSeXBzX0lLS3hpV3hpS2hpengtODF4dzJSUk40dHNQM2dldnpx?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-04T06:55:12Z"
+    },
+    {
+     "title": "Gold Options Flash a Signal Not Seen in a Decade: Puts Cost More Than Calls, Goldman Says Rally Hinges on Short Covering",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNQ2dSSm1qRmNNN1hUSmlvMjcxdXRMbzNpZTFJR21leTJZdUR4NkpIV21PcVYyT3lxVWhJYkQxbnZ1VlNVTGhtWGs1dTluQ21ZZlVZcVY5RGZXc2UwWXd0RTNWSWhlWUJCNDF2cHNFdDJpNVZJckE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-04T05:35:00Z"
+    },
+    {
+     "title": "Goldman Sachs Research: Maintains Amazon \"Buy\" Rating and $370 Price Target, Expects AWS Growth to Exceed 40% from 2027 to 2028",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkJLak5VdXFyN2xuUGdxUDJsQkpSVndFSTdHZEtYZGpOcjZMSnR1Ym55aDFCdldrWVVxUU14bTRJX2NQUElTZ3dtcnpIRHhETkVTNkxMd3dnR0pHTnpkdzBseGtGVVhzQjBJVDBwLWd4SXFSYmQxWXEtWUIzRm56YnF6UWdoREhocTBVbGExNlA1RWtEYm81WVBDZ0xYWFFHYnJpOE5SV2g?oc=5",
+     "source": "深潮TechFlow",
+     "published": "2026-12-04T05:18:30Z"
+    },
+    {
+     "title": "[Major Banks] Goldman Sachs Upgrades Micron (MU.US) to “Buy,” Downgrades Seagate (STX.US) to “Neutral”",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkY0ODUyamp4U3hiVzdjd3p3UkRGbWhCUzNqdHNYSmpRN0NlaVNaRE9PMzJDVEZ3MzdxTVVoejVuM0ZBVU85ajFTRGtVMkNYT3FKM2k3TWxKRTlkUmJSWnJ4cEt0Tm5oc0hsNzVtMHF0bDNqcjlMUFZydHJoV29fSFdEWmh1NHBfUl9vRUhBbmotbFRhaUl5WmhsY3NnN2FOOTA3SEpYTERSQWc?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-04T05:06:43Z"
+    },
     {
      "title": "What Does Goldman Sachs Group (GS) $6.2 Billion AI Fund Mean For Investors?",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeGlMZFJBRGg1dmI0bkpJRmlPVWVsM3VWWkNFX0NlTEZzRHZoaGRNYWVzTTJ0WnprWHp5WGk2SkRUSjVnTS1iMmFnS0tIUTdsbjFILTIzUWYzZmNhU0ctU3VvNVZCY0UyM3NXQWJZLXgxM0VXNlVYN3Vfa09jVDduUm1oX05QUFFsbHRVNmI0Z0M2S3M4SnZuS0M1YUJHWFlwTVdYNGc0aFdieUxPVGdpWTM4UTYyX3g2ZUFUZUd0YmpjVGhOa2tTY184aVJWeTlrTG5UWXZUZmRaZ3VnV3paX3h3?oc=5",
      "source": "Simply Wall St",
      "published": "2026-12-04T04:33:03Z"
-    },
-    {
-     "title": "The Bank Models Say the Machines Are Done Selling. So Who's Still Hitting the Bid?",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUdmeVdzWkliWm9BcVZlVnM1Nk5BTGNmZDhMS0daODM5bmk5U1B4cENWdnJHVk1acmEydHBlbkZNRjdrcENFX3dOaWlQUmgzQzlXVEREc1ZLQ2JjdHFCSVFzbWxWdTlRZ1VqVVdSZmRWQl9RTkFqNGo4NXg4akl1elpn?oc=5",
-     "source": "The Dark Side Of The Boom",
-     "published": "2026-12-04T04:30:40Z"
-    },
-    {
-     "title": "Wall Street Banks Bullish on 2027 U.S. Treasuries; Goldman Sachs Sees 10-Year Yield Falling to 4.6%",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZzAyVlZwV2Fmanlwd2o4WTVpZmNGY0VQZ29kS3NmMjdPRGF5cHF3RXRack1LRzc3SUtKLUdXRXVlSFhXZ2dHWkdiVGljdjBFOHU0UldNU1ZnWmdmTjZQUlRFR1kwNWQzS1p0N01XS3pZWjMycUE?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-04T04:05:00Z"
-    },
-    {
-     "title": "Goldman Sachs Trading Desk: Gold put options are more expensive than call options for the first time in a decade; this rally is driven by short covering.",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEcwNXJBTWNrZUFzbzVHOWhGQ1RuUVcySFQwMDR6Mi02enBuSVh1RlBmUVVaUVNwVXVvcjdwbHFDTEdZcUFQY1NOd2VaOWdhaTJ6aVZ0TGp2Z2drdDZiUjJTaF9uMTV4VlVxMmFjTEtRclp4MDBNYmUzSGtoY3lwTmxhTEMxZVdLWlBhdWxOSEhSaXpGTGwxRlllcmpRbmRiMUJQQnBRdGQ?oc=5",
-     "source": "富途牛牛",
-     "published": "2026-12-04T03:55:00Z"
-    },
-    {
-     "title": "Goldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGFnMk96d3JjUVFodTdLYjJaUE5NS1VwOHdvYTRmNTdULXA2WU9DaGJBdXlSa1VWanNLaElpcXZFamU4bkdFTmFwY09nZ0pOQTRab2Q2Zm9tbTFqTUE3aEN6cVJyNHdCQnpMODZTbDhvX3NNeGptS2Jrc29EaFZDdmNmbkJCRUVITVBzUjJwZnlCRGNqVzJIUGhiMjBxUzVs?oc=5",
-     "source": "Pulse 2.0",
-     "published": "2026-12-04T03:32:32Z"
-    },
-    {
-     "title": "Goldman Sachs links 208,000 job cuts to AI since 2023, including 1,200 in October",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFp1R2FZRC01aVJRLVMwM0xXRjhjbzQySzVYbEdXVnpWdGFhWGY3NlRtOFdYb0JJS3g2Vms1a1RxOVYzUWtZYmZndUxqUzJhV2YzbjMzellPRmtHZldUd2h1SE5NNWF0Qy1XOGlUR05QNjNPbGtDZTVTbi01QTNabkFTR3FnUXZGYVZfTHhTQXd2SGdoRXNUaEZOVXptWVNpa3FNbzZEazlpZHVlYXQxVjJqeWFsS19kd18wTWVBci0xaDJsR2VZbDJhLW8xZ3dEdl9fRnFPbnoxU3doVEZZ?oc=5",
-     "source": "People Matters Global",
-     "published": "2026-12-04T03:11:22Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:MS": {
    "news": [
     {
-     "title": "Morgan Stanley forecasts 20% NSE surge following strong November recovery",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnhPTlNVUUtLU1QwRm43WW9lVFJHWDRyYUJacnZlUDNQQTZOcjdJMHJKQVdPMlZidS1qT3VYeVV1QV81S2lzRUNwdVJybVNQdnpiT1BWemZaRGN3Zm16Vnlvc2lLT1FIQ1V4bGtwSVI5S0MxaUJvUlpwQUxUVjg5OE9VTHFyRXYwbUhpSTg5TkpHcndpX1BiOWthSUN3eXRO?oc=5",
-     "source": "FlipItMoney",
-     "published": "2026-12-04T05:00:33Z"
+     "title": "Reliance Industries set for breakout in returns after a decade, Morgan Stanley says projecting 28% upside - CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZnMzg4SEZXc1BHRlkzWU0tTFJtdjJIS293SUtJMURZS1RSU1NYemlOUTBTeDZCN0VZc29TQkE5RGY3dU1CeEpTc0tjcG1pMFJhNHBZWUJWVTVHc1o1VHQ0TU5ZNzJiT1dueDZOOXhhMHg1XzBaZmJwbjFQZ1BLOW11c0ZLc3FSUll1ZGE3ZmFxekhRQkt3bkNiZW96MHY4N2I2LU1QQWpaQ3ZTR251SVdxMkV5VnpwSC0wRGp4Yw?oc=5",
+     "source": "LinkedIn",
+     "published": "2026-12-04T06:16:52Z"
     },
     {
-     "title": "Jio Platforms shares get fresh Buy calls from Jefferies, Morgan Stanley. Here’s why analysts are bullish",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYmF4RllxNWE3RTFUVVBnNkVxZ2U4aDEwTHplR0UtMWFiYU5MWGgwQVo3c1NyOFM1bkpOUVNibFNaSEZ6ZVByYzNkc0h1dFVmTHhQT21lV2hfWU4tbXk5ZVo4eXBNSFdjQXFvQnZFakJFa1pkbDgtVmVCVWVKc1ZwOW8xcm5LSmt1TzNHc1Z4T25KSlowTUh1dy1xdnU5UWJMOHBzYVJjc0hwWnVwY0tGN2cxdEpQdUZwM1QxRmFzNjAxYU5UNDZqM2Eta0R5UVpYMFZPVkxwN1NfNEQxSzFMVUlFclh6by10cDZFV1Yxc29xMFlZcEFlcFAtbkhhYTVReFFQbnln0gGLAkFVX3lxTE5IWDNTRllTY2VuanZDWFpUQUJweXlyMy1aV1hQdWlNbUVveHZrQXN2eWxWOXJCMktzUmF4MHNpZkVoeDRlMi1aQkdpVlNMdy1ZODl4TjNraTh0UWlqYThwZ1l1ME5Fa1EtVm5pcENIYnpVQUE5R2VlZW5xSFpJdUExVDlkejV5NVgwNXZ5UFlXd2R3STNaYy03UFFpNFZfczlZTl9JVV9yNm9TZkkySHBWWHlZQnVSdDBhbE00ajFCMjl4ZkIyMGRwWWdtWGlFaVRVMmxaYW15MmpWdzU2cHhTNFk5WWFFWkszYWNMWTE2WmlYeUxucWEyV3F1NUVjdUREejY0TGNDSlNvTQ?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-04T03:42:14Z"
+     "title": "Morgan Stanley Backs NIO with HK$59.5 Target, Says ONVO Recovery Is Key to 15% Gross Margin by 2027",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0eWpyd2pnVmt3LVUzUjBBa205NGo4dXduWElEcW1VUTdiVFR2NzVXajZtdU9vZE9HZjlxam13Y2IzaFRzMzN0RXZOeGFSc3VUZ3l1X2t1XzQ5bUljVVBIT1k0MVZubVFiWEdDa1laeWM4eFNfR3c?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-04T05:55:00Z"
+    },
+    {
+     "title": "Morgan Stanley Ceases to Be a Substantial Holder in Reliance Worldwide Corporation as of 1 December 2026",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjNqLTA0bUkxWTNBSHBrakpiZXo4cmU2QzIweGNpQ01SSXJYVW1BV2ZsTTJhc1BEeDlmQVhPQThuZG42TThMWmRQSkdPTC0tY2JjeXk1VjF5bFVEMUJpQ1F0N1RzelhtYy12bUtzY3l5c3NCWFZZY3NiU0JSOTBoSTdTZ1hDWG14dWlOXzY0OFBOeFlwOW5xSmpEbFY1UlpFc3NEdzA2bUVVbDB3aGRzNHE4UE1heTNGd1pHLVdMZl9pYXhPSG9jYzZ4VGVnLU9VUm9HQW45ZE9ieEV0YzQw?oc=5",
+     "source": "Kalkine",
+     "published": "2026-12-04T05:48:33Z"
+    },
+    {
+     "title": "Major Banks | Morgan Stanley: Quantum Encryption Warning Triggers Sharp Bitcoin Decline; Views Robinhood (HOOD.US) Sell-off as Attractive Entry Point",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFlNNHpzSWNwdHMwQ0c5WmFoUHlrV1ZJSlFYaEVXU2xIMGpRakc1ZWtmWUp4UzBRZDJaQVpCNkM2R0xTa0tvQ3ZBM2hIdTlFOEkzOUhPOUtocDRUbGJtamRzR2RXeGZXX1N3WDFGMHFxR1RVLWFkR2htNEZ0Q0stUjJiUDlLRzZJN0FXMzZPLXV5Zk5MeHpZVWdhc0JQMDVzbllGVEp0cGFWQ1lnNWVGd2pTQ3hBYlQ0V2ZV?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-04T04:47:36Z"
     },
     {
      "title": "Morgan Stanley Remains a Hold on Global One Real Estate Investment Corporation (8958)",
@@ -108,21 +120,9 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RNFY2ZDRuTUhEWk83djU4YUt0MmNUTFdmVVJwZ1pJMm5QakdaaGhkRDZrbVJVR0RZOVlhX2NIWE5XZ2VXbkVGZHpvdlY3YnE3ZnZIeUl5RkkwRnNTa3RPeHZfcGdmV3BtWlVRNGtISUR4X1VpOEE?oc=5",
      "source": "BigGo Finance",
      "published": "2026-12-04T03:25:00Z"
-    },
-    {
-     "title": "Morgan Stanley Sees Robinhood Buying Opportunity in Crypto Selloff",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVNOOGs1OE10Ty0wV19uOWhZQXd6dkdOMDZoenJzWjZoYVIzdkxuaHBYMFFmUFdQYk5FRHVTcUFmZTZ6NWVoZjA0UkdRaXJwTjNrdkJxR3lVX2x1V0NGVjdnb0wtMnRoZXRCa0pkeVJMTUxrSm9pQXlmQzVPY0poTFRpLXMtUlZzVjZzUExNOV95UHUtenR6bFBVRmppNVF2Sksw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T01:22:00Z"
-    },
-    {
-     "title": "Morgan Stanley bets on NSE recovery; Macquarie sees long-term upside in BSE",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkdhdDFQYzV1VE5oSTlVSnhwaEtMYmtiMHN5VVJyajhpbG96S0RvdlFIQmM3WEFlaFJqTzRwMF92ZG1JZlpoVFg1Q2ZTMnBkbE5tNkpmYzlCWDhWQ1FNWWlOczVrZFl4eHNzUHRCNlpwbElaOHpHaXgwQ2NFSTlWZFpIX3NJOWdaU19pc1owU3VjbTRRZXpJRXJnYVVUNVFhVFBxbWYxcE90SVBjVFh6OGFGU0NIQ3lVdkZsVnBxOGFFTlRnOG5kNU1waGlrNlpid1hrSk9CU092ZEhxeWZR0gHkAUFVX3lxTE1uTzU3RWFFX0FRM2xvTjdJakxUSXJybEE0c25CR2pPTDRWWlVxWEhsWjBHMXBtTnh6OS03UlM1eHZvQVVvSnJHdTZVdXg1Z05PSlJiUFFiUkNDYmxXTV9nLVIyTU1GLW5xY2RSbUVscl9jMzFzTlZCT2xPaF9qNzNlRlJBUjQ4Zko1bmdnX011cHJOV2Rjd0xiMHN4dXpuUW5seHA2MXh2dEY5ZjExNHZNeTZ2MllueUgzTWZlamVHdENxTzBMRVJiNVBKM3lyajJkN1k2dk4yMzJvRDVVQXY5ek9PMg?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-04T01:19:11Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:RY": {
    "news": [
@@ -163,7 +163,7 @@
      "published": "2026-12-03T17:25:15Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:UBS": {
    "news": [
@@ -204,10 +204,16 @@
      "published": "2026-12-03T22:17:08Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:BAC": {
    "news": [
+    {
+     "title": "What Is Bank Of America (BAC) Planning With Its 2027 Fee Increases?",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeEc2VlMxdlV4MER0bDhwWFBWY3RHWDVWX2RmMjJNZHZ4Q1ExWVJ0dDlLVjJXR3VsYlBvVnFZY3c2LTVuUnM5c0VfMFdsTzVEaXIxcjlFdU1Nek4xVGNzUmJSRHJpVlY2dmVOdDlIQ1JXZVljV3NHRmY4am1hZl85VmtlU28weENFd3NVakF2SW95THF2ZFNXcGhXQkR3UnQ4TlpBZlk0cjRpbVBvMUtGc3J4S1N0d3ZRa0tQYTRJVjMwalg4cy0w0gHMAUFVX3lxTE00eEFzMjl1dW5mR1kxbkVTXzZtUk5PZjBDMjJVNVprZ1Ayb1pXS1NfVjQ3My1hM0c2djdXNndOWE1HNmZwUGxTMDg2V0RzWl9GOWU4OXQ5U05ScmlxdDhVVWs2VG95YjN2Zmp3eGEzY25MWldmcFRrUDQ2WVZscERiOVJRVWNIUDA3VGxZWmtnMWoxdzYySUtTYU5ZSzg0NE1RcTRjeEF6a0dQcWpfQVhCVUtxajd6OTZoY3pFTVdDRWdIdlNacTBmTjE3WA?oc=5",
+     "source": "Simply Wall St",
+     "published": "2026-12-04T05:16:56Z"
+    },
     {
      "title": "When will gold reach the $5,000 milestone? Bank of America: Challenges persist next year; await confirmation of an interest rate turning point!",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcjlfUWhIVXRSVG4wUTFqdF9JNHNDNWNwdml0OE0xNDhxTTFoeXFsZFZzeXotbVJTcFZYVDNXRTB4N2tUTUs3bzZXaEJsbDhPY09TeXNEdmw3WE1YUFBWUFBkZGdxNzRYYkJhb1o0dHJ3Y1ZOR2NjcUI3V29Ya2ZwR2xFYzlDUEZPaVRKZHQwZ2JMSmZvR0tLZmhReV9KREk?oc=5",
@@ -237,15 +243,9 @@
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV2Vja1FoV1JZcVdnRHN4aHJieGJNc2xVZ0VFN0ljME9BMGZ5bndzOHdZb25mbFhjd3VvVkNUNFBNOXk3dmo0UEtaVnN2Vm9ERG1yenp3V3FTT09idWt3T2tXVEQxc04zQUktNElhWUIzaUpoZ2Z2V3RZY0huVnR6RU9uYjY5bWpkMzlQNXp0MnotbHo5VldoMW90UmN1VUM4MlRxQUtNQ0lfWFNqWjdDRS1iUGNVaTM5bW9xblZ2M241N0dzcEZfbnNzdmJ6OVpxZmfSAeYBQVVfeXFMT0FxbVBZaGtMaXNZNEtmTzFrZkUwaEZJeFFGdnpZY3RCZF9ha2k1b3Rjc0Z3em5ZVDhHUGdsOHRFTDFfakw4VkZOS0p4bFRkbF85anl4dXJkQ05sQmVSVldqQzRqdnQyTEZJRGc4dFFZTzdWTUhhNjhmbHBhM1NDRUNWUW9Xc1pZdXU2VlJGV2U4eW1PTlhLaE1wRTRVenN0bXBwTFVKZWZ1bnVBbzJjX1pJNHBXSDhtbGN5UkpWYzJZYWFMSURTX0Roa1VqNHRsSDJxYk1yUVRXSmNlX0lwQXVTSXY3Q1E?oc=5",
      "source": "NewsChannel 10",
      "published": "2026-12-03T22:50:00Z"
-    },
-    {
-     "title": "November hiring accelerates as unemployment payments fall about 9%",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVBVNllrQlpyMnVVLW02WFRqRVBpa2lURUR2dEZrVk44eThlQURReC1YVE1yMThhWlczNXV5NVRjZ0FIZHlBVHVXYkhWZU1SV0NpbU1NSXR4b1N4WkQ5VlozVjhWQWhDb3RWOEx3VkpxVm9saVhPTnAtVW0tcVE1T0s2Vnd3SWpGOXFHbFV6Mk5FSHM5RXNKYjNrVzBQS2pjZ21KT0tn?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-03T21:59:00Z"
     }
    ],
-   "news_at": "2026-12-04T04:56:34Z"
+   "news_at": "2026-12-04T07:37:41Z"
   },
   "NYSE:SCHW": {
    "news": [
