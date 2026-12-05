@@ -4,6 +4,12 @@
   "NYSE:JPM": {
    "news": [
     {
+     "title": "JPMorgan Nabs Stay Of $20M Javice, Amar Fee Order",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNDZVVW82SkJrbUpUNjctc1lJN3kwNkFiNm9OWVFUcVJ1SnlJdk5DTEtxN0JHUS1GNm5qRW9TZ3ltcF9ia2dtaWlNTUtueXM4Y0pONVRFamtHWm1KQlpJSHFha21BRWhnTmM2aHhOUmFSaktlck1hbzZ2NGtQdlJiTGhiajJSeWk0ajNndW9la1d1cmtjdUhBQ1R3LWNGbUtrQWY2VdIBVkFVX3lxTE4waUtZS1ZGZnVpX055Tl82LWlBaGRKVXJpb3l2X3p1WVhoQVdqeXpkSncwbHUwcHVjTFlYVS1FaXlTdXdJN09MM0ZEZnR3SFgycTdERWVB?oc=5",
+     "source": "Law360",
+     "published": "2026-12-05T03:50:41Z"
+    },
+    {
      "title": "Form 424B2 JPMORGAN CHASE & CO",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1NyRXg5THdXemJUWjU0b25NcEcxaXJpdGVqTkNGYmN6R3k3UkR0bWNuMlBaLTNjclZGQ2FFN0R3OWhaOGVhUnFhSkMweG9HeDRqZzctbGhlczBjZERwZVdBaklyY1VZc1QtU0Q2SWowQUZpdHhMTkJ0d2lSR3N3UXZWOTdobnhJaktxalk1TC1aaTdOM2Z5Ujhn?oc=5",
      "source": "StreetInsider",
@@ -32,18 +38,24 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1Q2UmtGWE1FUk1qTTkzamphVUZfR1c2U0ZrNFB1WUtuN21TYWNuRlctWUpHSUlmeGNnTkpGalNSbkItTjFwU21wMHZLMndhZ2F5bk9pZjVHbjJENmZZSm1sWVVDdGVCcDFXV1pUZDBiYV8ySGJTQzJMa0VubHlUY3VhRVlkN2Iyb2NkNVpObkxPQ0hUaWctM3VuWGNDSlF1RlUwVzhieFVXSFNrRDZrbzlEMlBmN09Ec2E0M2Vsakg?oc=5",
      "source": "JPMorganChase",
      "published": "2026-12-04T22:19:03Z"
-    },
-    {
-     "title": "JP Morgan Chase & (JPM): Callable notes tied to S&P 500, EURO STOXX 50 and Nikkei 225",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWC0zcE1KS0E0dGdNNUF4Tldib0tiQXRiS2FYUFg0c0ZTWDYxek9HeG9KcFg2Qm82ZEY5eU9Nc0l0MFluNzh6MUVLNEVFM3NqQ2dMeGNjUUc0bjFIWTRaaU5nbXRlZnNNUEtNeFM5Q1kxX3g1N3hsdjlLS0ZELTFWdWZzdmFpZw?oc=5",
-     "source": "Quantisnow",
-     "published": "2026-12-04T21:34:53Z"
     }
    ],
-   "news_at": "2026-12-05T02:46:38Z"
+   "news_at": "2026-12-05T04:46:51Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "Goldman Sachs says data center construction has added 319,000 jobs against 208,000 AI layoffs",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYXg2MWc0YmdOWlp2T2pWUjFKdTNSNlhPY3otSEh2bW0yMWhhLXlMNkFzTFJKcl9BLXh4V3JpNklpZXVLeFJtcU5kcEl3T2YtM1RhX2JURXBna1U5N2FVdTlnNDZrMjV1MlcyQ3Z4ajNzelhva2tfRURJOHV3NTdFRTBzOTdMYXJ4bWZzUDJ0dTBJZXk0U0RSMmYzUVc5bUdheHJUV01FZm1qanM4SzlSQnN0dkFHWF83XzlV?oc=5",
+     "source": "Startup Fortune",
+     "published": "2026-12-05T03:53:04Z"
+    },
+    {
+     "title": "Atmos Energy adds Goldman Sachs veteran to its board By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnIySUMwUnZqSDA0T2h0ck1EU0NkN3dNQXdmY1pmYXNOeG1wd0F5dExmZ291a1dYTnlNZkdLMXctNjloa0JfMV91aUZIQTBINFF1TnVrUlFQdzBobmZxVHZPUzFWNUs2c284Qm5IZWw2TFFwa2tkdHFlZ0JEdjREejJlSHpTYXlNMUljbEQxU01pZ1RGUGRZRDhwUE5pd3hGcHNrVF9SOWZ1U2tZSjNqbFl4SQ?oc=5",
+     "source": "Investing.com India",
+     "published": "2026-12-05T03:19:38Z"
+    },
     {
      "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHZYdmZwc1EtR3VBS1dfMzhFWkliUGpxYlc2eXlILVpXSkhNX0N0TE1zVDd0QkhnQVZncEVxOThXVEZwNUppLV9LYjlTTnVTRXVjUVdoenhiRm5zcXpEZmM4NF9heGxwblY4aEpGTUhRZ0htX1ZSWDE4Y2kwNmxtMmY4OVhPaVFuWng5ekhiak10Sl9XRnN0TXprbkxmcHFX?oc=5",
@@ -67,21 +79,9 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IeVQzc2ZTRWQxTEJBOTA0TW4yR3NCSklqLUR1NDR6YUFCZEY5SzJmU0ZyV012c0V3V3U2Zjg1VVY4c25BTkdmWmhVeWRDOFk4LTNtZVlDOHgydWUtYXdCTTVkTGZTTVVPd0J4ZGpTNmtMd0pQa1E?oc=5",
      "source": "BigGo Finance",
      "published": "2026-12-04T23:05:00Z"
-    },
-    {
-     "title": "Atmos Energy adds Goldman Sachs veteran to its board By Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWVLdHZnNWZCSWY2OVZuRFRMc092cFFPc1RfM0taSzlfYzB2OUxuSzFMNVM4Ti1YbjBabXNRTVk2azRQTGZBS0U3TTZuUVlJSTEybWR4OC1hNE93WnhNQUJvUEwxYUUwOFdQTkQ3Tmw5d0JYa1hfODVhdzRYWGdrc2g4NDlTZEVGY3FOLWhiTjEzbFRvZjBlT2N4S0txZ2NtNGhvOE90d1g0NUp3UE9OUWVHWQ?oc=5",
-     "source": "Investing.com Nigeria",
-     "published": "2026-12-04T22:35:30Z"
-    },
-    {
-     "title": "Atmos Energy adds Goldman Sachs veteran to its board",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3FFeU1Scmdvc0JMNFBycTluT3FWQlpabHQ5eGtsbjJQUjl4ZFZFX25QcFhtTzRVOERQXzBlVFRrajMzMlhhZ3ZTUTJQRHBvcHNVYmYtdm1neW9iS3dnRkQtZGx5eUIxd1NhTVI1clIwOEprUmRGV3dydFdyb0JwTWhkYUVlNjVER1dseklDY3pxVkZDWEpONTBLRjNFS3ExTzB1THk0WWNPTWpNbkE?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-04T22:32:27Z"
     }
    ],
-   "news_at": "2026-12-05T02:46:38Z"
+   "news_at": "2026-12-05T04:46:51Z"
   },
   "NYSE:MS": {
    "news": [
@@ -122,7 +122,7 @@
      "published": "2026-12-04T21:24:35Z"
     }
    ],
-   "news_at": "2026-12-05T02:46:38Z"
+   "news_at": "2026-12-05T04:46:51Z"
   },
   "NYSE:RY": {
    "news": [
@@ -163,10 +163,16 @@
      "published": "2026-12-04T14:30:33Z"
     }
    ],
-   "news_at": "2026-12-05T02:46:38Z"
+   "news_at": "2026-12-05T04:46:51Z"
   },
   "NYSE:UBS": {
    "news": [
+    {
+     "title": "Alts moving beyond the headwinds",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSWExYzlMMGpMMXE5bTBfaklfM3JFdlczN2FsVGFPRVAzcWhWUXdPRG9hRHdneG1ZRUIwdFBYbGFDa00xZHMzMWVCQl9NelRSbXZwTEQ5dzhINFRUYnRzZ09hWTJpOWNZMVRGOTVqU2FmWXM0UnFhVFdRVG1ZX1M5Z3JUelR6Q3hWRllPUVJwemxiZzRaazY5T2xZTUttMFdfTzlGd1FJYkFoMm11aENtMzZ1aWF4LTZtLVNneXlhd2x6aUszalVqLTBOLWhyLU56UDROZUJtaXc4Zw?oc=5",
+     "source": "UBS",
+     "published": "2026-12-05T04:01:26Z"
+    },
     {
      "title": "UBS Declares Coupon Payments on 8 ETRACS Exchange Traded Notes",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWE3NGdwdThrbkhTc1BORTZidDFnZThhckNGSmNjeHlvYzRTcDlqWmVib1NYQU5HUjJSN2J6b2xwdHJWVU9sVHVuVFZ2aV90ZTdHLUxmcFgxamZGY0tZMVFsQ3B1b3JETzJUQ0F0MzMxcnRrM0FFMGJadEd2RUt1WkU5WUVsQ003d2RPRHF2VGJ6eHRqdVh5OWl0ajhNVEQ2YjdOdHQ3THdkSDhDSTYzbU9BYVgzdw?oc=5",
@@ -180,10 +186,10 @@
      "published": "2026-12-04T21:08:56Z"
     },
     {
-     "title": "UBS AG London Branch Autocallable Contingent Interest Barrier Note ACHTOXX (ACHTOXX) risk",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xSjFwN1dkUUk3TV9aNkxublpzWE5jLWtBdlNNSWNxMDFzbGluWDZvdHBuMGVDeWdxVkRGbk5HTDZoR1NSN0JPZG4yTmVubkhRQU45SDJPbDBkOXVF?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-04T20:26:29Z"
+     "title": "UBS LMTB EUR IA2C (10130453.SW) Seasonal returns chart",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Q2VHVkRubDFFLU9RRjNydGNRU2xtMVFNV2JKMFVPa2pzeS0tSUpLUW9TOFByeHBOZ1dtTGduNWJzZlhQOVJTUTY0RmtwRmZ4d3U2R0JpVk9icHdLcmEtUjRsYUxYOWd6eFJ3?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-04T19:34:27Z"
     },
     {
      "title": "UBS backs Victoria’s Secret after 28% plunge as Adore Me exit divides investors",
@@ -196,15 +202,9 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41WnAtblFyZTVVVW5aLWl0VUpUeVVsTVdBd2VWZThSVjBRdVU5WjhEckJLLVhOSml3MmxwS04taXdGMWVwTm91OWRrVEhRUGlrdjNjelhOT0lONGMyQlhDMGdIVEc1RWlzTWQ5S2JjdlpfV1pR?oc=5",
      "source": "Crypto Briefing",
      "published": "2026-12-04T18:35:16Z"
-    },
-    {
-     "title": "UiPath (NYSE:PATH) Price Target Cut to $13.00 by Analysts at UBS Group",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTRteGI5TjlWMXZjR1ozZjZ0OXIzbEZVNjl6MDJDNVpySjFOeVZWSzJKQXRDenNjbk9zTFVhdm40NkRkVHZQaXU4eEtNS0I1U1NiZmJCYWdMX0pKdndiakFIQVFVMXZCR3pmM1A3cWdtdFV0cURPTTR0NlZ3bmdKSDB0eERYMGtwMTVjMExIQmNMZ1ZpZm03dm8zNHBySktzc3o2NUFVX21aRkZLQ2NYTDJKNEp4N29QMGlZTW91NjU3QWQxRE13?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-04T18:34:11Z"
     }
    ],
-   "news_at": "2026-12-05T02:46:38Z"
+   "news_at": "2026-12-05T04:46:51Z"
   },
   "NYSE:BAC": {
    "news": [
