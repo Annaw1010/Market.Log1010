@@ -4,16 +4,16 @@
   "NYSE:JPM": {
    "news": [
     {
+     "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXBQZGFNY0NoaDVRWjhRek4wMjhGcUd0bWhwUVgzY2h6SVhjRG42S0Zta0tGWTVrcklzS2h1dmV0enJJM2RSTUhWOEU3VG4wVlNwV24yNWVwVjlkbXpDeWVMZmdjY0kydnlCdS1PNjFjNFZkMVJCbW5sZWJoUWlGSWZMSm9qRmNNamdWdV9NYU84S3p5X0psdHFHOUFidUwzdzJtWmpCdzRBRW96THc?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-05T10:30:28Z"
+    },
+    {
      "title": "JPMorgan Nabs Stay Of $20M Javice, Amar Fee Order",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUxXUEtBVFNCX2VqQkctT3ZvRVQwRzA4amFYVXBCWC1kX05YbmpTQ1hCd25aazFaUzI4bGpWODdBN1dBQXp6ck1QbS1WOU44V1lBYXlJZjIxaW5id2V1ZllpaUxKY3RvaGd1bXdCVDZCaVRvWFdwSDliVTRzZlpCWTBxamRPeFF0VWk3Sy00clZVYzdwaTVzWHJiX3BoRWIydnV1OThsRXVOc0Mx0gFeQVVfeXFMT2NjTkpwN2xiNnB1bWljcVdYeGREREFPX1dud1pZSDZ3OXdXeVRmenVCcEQwUl9vVW1EaE5zSXlJcjYzTVNzVWVLTkNrdzI4dkhFR1dqV0lFNlFWdDlQZw?oc=5",
      "source": "Law360",
      "published": "2026-12-05T03:50:41Z"
-    },
-    {
-     "title": "JPMorgan Chase Financial Company LLC Point to Point Worst Of Barrier Note AAJIYXX (AAJIYXX)",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53Tl9VcDk5WnBRRkExajdGbmJvNTEwTWw4enczdG1NRGxrQW42SG5PNExQSGlQby0wcDZoQ2dtQXVjY2ZBTHdwdFJsYkU4N3BNSWhCRWxIOTFfNHJQMG9xQ3B1Zw?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-05T00:12:14Z"
     },
     {
      "title": "JP Morgan Chase & (JPM): JPMorgan Financial sets 3-year Meta-linked contingent income notes",
@@ -40,21 +40,33 @@
      "published": "2026-12-04T22:19:03Z"
     }
    ],
-   "news_at": "2026-12-05T08:04:08Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "Employment Data Now Showing Signs of AI Taking Human Jobs, Goldman Sachs Says",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0RZamFLSzhrYjRoeEhLY184Q3RNUEFMdC0zWWlpcWVJU1NoYkxOOGhNZEtXR09ySFJQV2RXRTdOWENxOVpDWVhtbDhRWGVDYXhKa3dXQ0Noc2p4Q1k0YllwbEg3aHhnYWxBVW11OEQ4THlodUM4QlJFdnhZRjczV2xxQkdjbmtYTGZRLW5haw?oc=5",
+     "source": "Futurism",
+     "published": "2026-12-05T10:51:00Z"
+    },
+    {
+     "title": "Goldman Sachs sees Nifty 50 at 28,500 by end-2027",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnhMWGtEN19qYUNPM2Q3Wk5HMjYwd3BrVUthSFdVTXNjekFsbmdTaG9YYmxuZkJ4ZVo0aWdHa0RxUFFRWWxwLWdYanE1akNMZ1JCVTBVcTlLZ25VVUY0YWFYN042SHJvMllNdXlPS2l2UjFTcW5TZWw2eFo0aVJHWnZRQnAxT1A5V0VybUpvZ3hTMjdRSHU4?oc=5",
+     "source": "Inshorts",
+     "published": "2026-12-05T10:43:20Z"
+    },
+    {
+     "title": "FX Weekly: More Burn Before the Dollar Turns",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXJUN0wwazRDTFdZQ0dlVUZmUXFOREFIQ2xrdHEtdTh0cEdVRjFOUkY1ejZ6ZVFzOUN0UzNpMWJ4TU5oZzBYSU4zazViNm1kUXdjMzU2UWhIVHFpZzNWcHVMcV9CR1ZNZTdjZ204WWlJUU9SZWs5WWgxbFFJelp5LWNjMDFXY1px?oc=5",
+     "source": "The Dark Side Of The Boom",
+     "published": "2026-12-05T09:00:28Z"
+    },
     {
      "title": "Indian stocks set for strong 2027 rebound? Nifty could touch at 28,500, says Goldman Sachs",
      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2I3SE9NakVBUFRBbnpKSGE3UFJ4aDZyVnN3Y2UzU3RsM2sxSFlFbml4Z2FLX2dQazhiQkt5WUxINTBMSEloRXZmblhWaHpmYXIxLVhNM2lCa25lYjJ0b3VIaGt1NzhnTzRCb0xtTHNMNUF1M1lDZVFzWEtCVHhjQUdSaTZ5dWl2NHQzUDA0b3F4c3FLM1VJQ3VtQnFUbUhnd3VyMUR1djRNM1pPX1FjV1lBVjUxcHRmLVpOTDJRcWpPLU1NMTJtZlVfUkpYZkhUUWdhZTdiTmd3dVZFZ0VOWjFpdUtCbEo0c1VZcjVSNTNSUXUxY3JSNF9QYUkzOUliRnBz0gGIAkFVX3lxTE5fRUlLMHV0dzBIdnM3TlcxbzB2cUljWko1cXRsVm00ejhnVmVobk5YMjN1WU5ncnNyWncyNmRiWUtKNFEyRk5PbU5va0JNeWVFMlBMVGpSb014V2RxajF3RXZfNWktS1NJRTNuSl9MeHVsd3hWUDF5YTlvRmlSU2k2OTJsdXBDdDhjbUFFMHVOcUo0UXJzbkJlemo1WTBiRlVuU0RSTFNBY2thaWVBUFktZkludkY4Q2lDaXVTUGNkMFNpYmNUa05XWDcyeXJEZ0ZLX0NGVGIyQjZGaDEtVXBhVm1wNnpjQnFDV180NGJhZUVmT0NPWWp4UE5KQzRhcDNLWVpGa1pyRA?oc=5",
      "source": "The Times of India",
      "published": "2026-12-05T07:15:00Z"
-    },
-    {
-     "title": "Goldman Sachs Funds III - Goldman Sachs Eurozone Equity Income (XUMN.HM) Seasonal returns chart",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15NmJ1Yk5JQlBEM0lDSTRWM0ZGNk1BRE5VZ0cySWxOblFrTnBGcVBwdDhBNHBXSFhYNUZ6OUo3ZXN6dEhNQ1k4dk04SXBIbUFidTd5TGNBOElqbVZtajB1TE9mTkhydw?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-05T04:33:24Z"
     },
     {
      "title": "Goldman Sachs says data center construction has added 319,000 jobs against 208,000 AI layoffs",
@@ -67,24 +79,36 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlnY0RMRUwzM0t4cFNaWGdwVDV2T3JyYXRmSzFiTWxZOVlXLUVNbHBTV2N1Wk5KMXFVbzMzNEtOcXdSNXc2czhUUU84WksyQjd1YV9ZRkV2VnNwQW5wQXVGVjFfdzhoVHYyRFptN1pkRkl6V3paUVRBVEhNeW9faS1VWEkwcGJJdURLN2lJQ2x2RDFGaWN1b0ZLRzlFM3dMQ0VPTTE0TkJNQjFaOWFoSFJzNA?oc=5",
      "source": "Investing.com Australia",
      "published": "2026-12-05T03:51:34Z"
-    },
-    {
-     "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHZYdmZwc1EtR3VBS1dfMzhFWkliUGpxYlc2eXlILVpXSkhNX0N0TE1zVDd0QkhnQVZncEVxOThXVEZwNUppLV9LYjlTTnVTRXVjUVdoenhiRm5zcXpEZmM4NF9heGxwblY4aEpGTUhRZ0htX1ZSWDE4Y2kwNmxtMmY4OVhPaVFuWng5ekhiak10Sl9XRnN0TXprbkxmcHFX?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-05T01:47:00Z"
-    },
-    {
-     "title": "Form 424B2 GOLDMAN SACHS GROUP INC",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTdSeFE2dFl3QnQ0dTZYckpBRC1zOUdFeXp2VUpCalE4Qm9QUjlqVXhLUnBYU195a3hpUC1xZmNDRzFXN25LRDJneERpb0l5cDA5YlZNUXphWlJVWEotd2dUX0c4aFpiRXVVbHQ2VFJlUVh0eTFlb1BwdnNWUDUxQ3h6SmVGOXYxV2lFOEZveVZOZ3hn?oc=5",
-     "source": "StreetInsider",
-     "published": "2026-12-05T01:19:48Z"
     }
    ],
-   "news_at": "2026-12-05T08:04:08Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:MS": {
    "news": [
+    {
+     "title": "Robinhood Is Down 50% From Its 52-Week High. Morgan Stanley Still Sees $160",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX0xvT0c5eHJVTW9MSnNfeTExZW1KQU1pWUZCVWxWOGhDZlJHZEhuVUhyNktwZTVIc0VoaVBtcjAzTklPQkk2ZDFzdTlUYm9tNVI0SDBFOExmTk51MTNlV0RTd1E3NWJsR0tPei0zTWhSV085elV6QWlORG1hQi1qOHBQOHNQOEhCdFJCMkdCWnRPZ25iLU9XLUtyX3hENENZaXo0cS1SczFNNm1LalQ2RWtUOVBmeTg5czZkdHNoUkVJaEpvTmtvYTRtZUVKb0x5Nk8yUVln?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-05T09:31:49Z"
+    },
+    {
+     "title": "MORGAN STANLEY EUROPE SE (7JI1) Bond Price and Quote",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObExsNU9CMWFyY1p1UmR2b2dpbU5oQkY0a2pzMUN4WHloMWdPT1RseTlheHEtSk5yRDgyOERlYmhIekVOY01LbEtSRTUxQmRiRHdGOFhMaFFTZkFHNnE3dFFKZ2RvcUtFUllsQUg3VndOc3NNazd4TUVwdXhHeXZXdkNMV3dlQmM?oc=5",
+     "source": "London Stock Exchange",
+     "published": "2026-12-05T07:16:14Z"
+    },
+    {
+     "title": "Minister of Finance, at a roundtable of more than 60 investors at the invitation of Morgan Stanley on the sidelines of the meetings of the IMF and the World Bank in Washington: Egypt's economic situation has become better, and will improve in a balanced and t",
+     "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOVzNBRjFIX1FjVDk2UUt4WUJEUzRhOW9sSkFlZkhSZkpicks0SEtrWFFoT19CU2tBdVZ0ci1IeDUzemNCRTNGdDVncEVaWGhYSjVFZmphZGpsQ2VaU3ZCZVBIYU43T3h2M3c5b2FqNy1uWEZQRlV1LWtYZk0xUWZBTm91UnJyRDllYl9jOHFpeUp1bHhBLXZqa2tKT3hJS2xQQkpmMF9GMkkzUldPbXBOS0duVmxTLVJsR21ncmN1UkVCWHZ4c29Gd25ueURtcjRZM0xiekpFdThFTXhJeEl3a05yVTJ5dDFaekx0dm9USDlneThCdHBOWklDR0pPeTN3d09kQzQ2Y2FYX1lGTDZZYWJxU0N4dHBNOHhTVERseGxTYzIyM2tuRnlrd19CZ3h0elg3OEJwTkd6dDVTU2JhX1AxMllOOFEzdnhLNk5aWjczazJoX2VlMXUtaWg2WE53?oc=5",
+     "source": "mof.gov.eg",
+     "published": "2026-12-05T06:22:35Z"
+    },
+    {
+     "title": "Morgan Stanley Finance LLC Point to Point Fully Principally Protected Note ACHTNXX (ACHTNXX)",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xeEFiMWRsMkFtNjhYWlpreTBhUVJOX2JOdEdVUEphWk1lM0xsb0J3bXBEdW5EcFhpUjY1cTNHb3VjY1NSRHdvaERwamhlZDYxZ3RtX1BR?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "published": "2026-12-05T06:07:19Z"
+    },
     {
      "title": "Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Morgan Stanley",
      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPdWNwTm51VlZ0NWtlNTZnLVhNMFlLa2s0SnFKXzlDejFFR0ZwQnJCS3VsOGVXVEpvb1JIMkFCZjcyLUR0NmtEeHI4SkFsajNZNVNTdkEtZ2dHOWF1RmpqM0hmOFZJLTVnWUs3bEpzX196X3NYZ1dvaUI3LWF6anFKVnVHamszaUJYUzR6Z2xfVVBISEpYY3dpWHhqQkNOSWxQMUZOankzSksxdlRtcFgzZ08weHZnbWRwNXZHb00tMTVKQ2tuMkxhekpuZVB3ZXdBcklaNUZJSFhlN3JFLVBkam5XUHZhTFZlVk9UR21vT0pUTEZxdjJJSlEzNWoxQWN0QTVVT05LMkNhdlYtZktjOFB3ZDRfeHBDSldKcHRHVkFKRmxjbjk2RmxzMjhBVDg0THfSAf4BQVVfeXFMTzk2bmJXWWNIVXd5Z0JPaEFXT1lwb0k2Tmh6ajV5VTFlSWhfZWxGQUJxWUVEZkFkVU10THJhMUcwWDREaDVldHUxeDBVM2RGNXlTT1VYZW5wempzWWVIRTZ6X2NnY2M5RjBQU0F3RDZfNk5vVzI2S1FrOGhsOUE0NTVzTWxCZU1mNzMySVNqU2MtU2NnNUc4QmtIQTJSR0dKNG13bFBhRGswemdKMXRQYkkzcktWYjJhdUUtTnJVNVk0YUtCbndKMnpwVFZWSjZuUzNKNUhMV0hRN3k3YXItYmx3U1FwNkZBdzUxTUpSUWQ0NGdBMUhncmR5NmhVRVE?oc=5",
@@ -96,41 +120,17 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3pRaVFtRHkzeEJxeTBZZmJrNHNCakxGN3BZTWl4TFNhXzJWVVhfdG5zT3ZhZFNYVnlMUFMtbzlJQmpzaktPWVRYQkFMTVM3Ri1XLWcyMHBDVGRjVGpTMkYyOWwwd1pKc1NqNHU5ZWc0YWNJODJBWmU0bGNmMW9IRnJZUHViTnFGOVlxakNvamJRUjZrNG94UHpDNi1yOWo1?oc=5",
      "source": "Moomoo",
      "published": "2026-12-05T05:09:47Z"
-    },
-    {
-     "title": "Visteon stock rating upgraded by Morgan Stanley on growth outlook",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmRFSU43QlkyZThWOXp6aGRMTExOTlFRVlRlcEFmRjd2OXBCQ1BsbGFRMXktSWRvSldyZlJmOVpab1NhR3ZnUG93WUJHVklDbm5INlE4V2pBRkRrelhPODZVTVVTYWhPTWlJczFMWTV4MDhVTUlndDlCLTl3MHhLdHZCYVk2LTMzS252d2pUb29LakNEUDN3Y3BNU1M5cTVxU3YtWmMzRk0zaW9SWVpJbTdmdkd3T2NCQkJyUGRZM0taRW1u?oc=5",
-     "source": "Investing.com Nigeria",
-     "published": "2026-12-05T04:15:13Z"
-    },
-    {
-     "title": "Truist Financial shares downgraded to Underweight by Morgan Stanley on return concerns",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUjRYdlcyZ0N0YS13Vm1UbWFETHhaMk9WelhSam9iaFRQbjBLU0w1eFFkOGt6VTdDRzZpeXlPem4ydnZVbXJ5cmdDaFRiWWI4NW1IVFNuX29uRF9LRzJRNkNLdHlMbHFTVEJzeTBGeEdnRjZqOUJjYy1NYXk0LXc4aGVRZnN6bWszWDlEZncySkRRMzlMUnJ5c0g2TUxsZW5kWjdVZWdUeUVuUVdzaTlJc0J5aXEtVjE1djBsZ180cnlXTVJpb0Zfa2xMTF92eWp6a0tkaTBXNmdOZkdpbXoyNQ?oc=5",
-     "source": "Investing.com Nigeria",
-     "published": "2026-12-05T04:15:12Z"
-    },
-    {
-     "title": "Morgan Stanley Institutional Fund, Inc. - Global Concentrated Real Estate Portfolio (MCQCX) Seasonal returns chart",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rRE5HcF9ReExiN244ajdwUmtidVNpUm93YXhCNUxlZFNaN0FCN1V1SkJUY09BMU1zSjNYS0phaDFVc1VSeDlPWjd0RGJGakVYOVlzT0FJbnpqZWl4SE5NMW5lZw?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-05T02:30:12Z"
-    },
-    {
-     "title": "What Could Morgan Stanley (MS) Tokenized Stock Trading Mean For Clients?",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZWVZZ0t2SHZjRnNKclAwZGhiUzBkWjJzQWQ1YXR3ZDNKZWY4RnZSTHhTWkpTN0x6blJ3dTk4V1UtUTBWcGZoaTF1UktQa3lFMUxheU9nTW9ob2ZiTVpwZklPQVItX1hpd1g3ZkFHakMtbnl6bURxeXBxY1JRc2pnOHkyVHhVMEN4NkV1UFlac1E5NUUxX3hrRzdCN1NhakU?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-05T00:20:00Z"
     }
    ],
-   "news_at": "2026-12-05T08:04:08Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:RY": {
    "news": [
     {
-     "title": "RBC’s wealth management earnings rise 24 per cent in 2026",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVhWaWE1c09iN2ZIeUNCWUR2U1p0YTFvVU5rMGR5YUM3TkljNTd3NEFXMjFFUmdRZ3VLWlJtTTU3TEh6ZVB6WGRqMTBLNFcxQzdjYlEyMGE3dkl2bC04MUQ0ejVHbks1X3BKZTY4VzM2QWtzZEFHeW9UOXF3TnFMcy11YXJoRWtaUWowOGtmZ1p0dTBXUkR5OQ?oc=5",
-     "source": "insurance-portal.ca",
-     "published": "2026-12-04T21:26:27Z"
+     "title": "RBC Lands Canucks Jersey Patch Deal in Expansive New Partnership With CSE",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE84VndBNHE0bXRFUlg5dG5yWkRUcDR5MmpzeldHMkZZYXNqSG1val9Sc0lpeUlpN1VldTNvWHY1R2lhYVBUWWFRMjlSdXBZRXM2Y01CZjBINXNjclhGWmVfNFd4TzFlTW5mY21Fa2VZelFieVJHQWFIMTdpT1dnN01VUjZkRnVxUHVjLWdvXzA?oc=5",
+     "source": "TicketNews",
+     "published": "2026-12-04T20:52:33Z"
     },
     {
      "title": "Investment, Innovation and AI: A Changing Defence & Security Landscape for Businesses",
@@ -163,10 +163,16 @@
      "published": "2026-12-04T14:56:12Z"
     }
    ],
-   "news_at": "2026-12-05T08:04:08Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:UBS": {
    "news": [
+    {
+     "title": "US watchdog to review OCC charter approvals after UBS penalty",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMEJBQklTTzZHWGhxMTZlSHZZNHlJZ0g4a3p6U1FmbUlUOUhqX2cxb2w5UU9ESjBDV2QtOE9aRl9YTWkwN0JVZGU4VWlObjNEV1BocWFjUTZwUlpvZ3hERF9hVmFfNUNrdnZQM1o2NS1PVi1JZjVlWlZwTlc2c01naUlJVXRsUlk?oc=5",
+     "source": "Private Banker International",
+     "published": "2026-12-05T10:18:45Z"
+    },
     {
      "title": "Alts moving beyond the headwinds",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWnREWFE3Z2dIcmttaTlMdE9yQlRMck1jbW00ZWJsSGpQNWR4dlJlanNPZFhBMkhYM1BwZGNPcGF2dWVYOFJWa20zSk9pdmV5S05zRDIyNFZEa09UTGsyV3pmTGFSYUJVVlZIRS1sVHV5aVdwMngwcnp6WlJTRUYwS18xUTNVdDc2YS1fOVJEdUhPRHVPcjFOMHd4YldVOVlHYTU3d3UwWHhaMzlUMGlraGVBUENlNkEtTjEzZmc4NVVkY19iMFhBbVhUWTBqMnJmVnU2ajVHcndadw?oc=5",
@@ -174,10 +180,16 @@
      "published": "2026-12-05T07:58:28Z"
     },
     {
+     "title": "UBS Reaffirms Their Buy Rating on IQVIA Holdings (IQV)",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaWhBQmJibW5MMDZFNUhQZzVndUk0TDdsRDBrejhLZzdYYUVQR0pacG4wNWJoQjV4MWhYUjlWak1BSU1wWGZPclN1R053OF8xRzJWOVNlTUpPYlR1U1h3eVB4UmNEYXhyYS1EQ3I2M1l0b1hkSmRLM0wwUGR6TUI3ZDNiT2tKUUpVcVQyazloSXpJMDZyQTRud1VieF8wclBqcWluX2xfdHR5c2w1ZGVOemNrTk5OdkJ5Z0I5RXl2anhqcjQ3UjE0YjhEcTByMU1pSkE?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-05T00:22:30Z"
+    },
+    {
      "title": "UBS Declares Coupon Payments on 8 ETRACS Exchange Traded Notes",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWE3NGdwdThrbkhTc1BORTZidDFnZThhckNGSmNjeHlvYzRTcDlqWmVib1NYQU5HUjJSN2J6b2xwdHJWVU9sVHVuVFZ2aV90ZTdHLUxmcFgxamZGY0tZMVFsQ3B1b3JETzJUQ0F0MzMxcnRrM0FFMGJadEd2RUt1WkU5WUVsQ003d2RPRHF2VGJ6eHRqdVh5OWl0ajhNVEQ2YjdOdHQ3THdkSDhDSTYzbU9BYVgzdw?oc=5",
-     "source": "www.marketscreener.com",
-     "published": "2026-12-04T21:31:04Z"
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDRxMDNYZ0Y0SXJ0OVNmYVVKTER3ZDJVMUtYU2RNZkVkVmx4LVJqRVUyMXpySGVPOGUyd0ltZVJtYV9hTVJLN0ZPQ2tYaW5YSkhKdXkxWXZCLUIwVHQtbzYxazk3OGlnRmxGcWN6MlJvZGdia2ROR1c4T21Sa3JneE9FYVo2SEVIaEhEV0RoRkpUN1JrQ21zV3c3OXhrV2otTTlxNk4xeGhNbFMxbWhmYng4Zi1MYzVtMlE4?oc=5",
+     "source": "Business Wire",
+     "published": "2026-12-04T21:30:00Z"
     },
     {
      "title": "Sportradar Group (NASDAQ:SRAD) Stock Price Target Cut by UBS Group",
@@ -190,24 +202,24 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaZUFhRFQ4akFxV1VHdXpUX09PLWNTYTdfYnNMSlljaFdlQms5MUxsUTd4dmV0WlF6T2dqMTdLck1rM1VtTFJmcFliU0RwV2xMM01jVDdkem5zaXJmekZNcFJn?oc=5",
      "source": "Yahoo Finance UK",
      "published": "2026-12-04T21:03:09Z"
-    },
-    {
-     "title": "UBS AG London Branch Autocallable Contingent Interest Barrier Note ACHTOXX (ACHTOXX) risk",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xSjFwN1dkUUk3TV9aNkxublpzWE5jLWtBdlNNSWNxMDFzbGluWDZvdHBuMGVDeWdxVkRGbk5HTDZoR1NSN0JPZG4yTmVubkhRQU45SDJPbDBkOXVF?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-04T20:26:29Z"
-    },
-    {
-     "title": "UBS backs Victoria’s Secret after 28% plunge as Adore Me exit divides investors",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTTZZYWE5SS1wU3J4S3lEdjFnTmxSSGxCSTQ0REdFdmRhSjFpQy1FdGRqaEJYLWtaWnplWlZOeHVJbTBoMzQ5XzhuUkNFVkt4Tm5VSWpzZ2dyQTdzb1cza1BKa05KWjBKMGJtUG5fWk4tS3p3aF9rSTJsa01SSl9EUGw5bUd0cFBwTV9aNkpyNjRIYVBIOEVvN2QzUnB6dDlBMHFOaUJCbkZuR3NSenRHckJ0cWNBMFFHeFFCN2JibURIQllNbjAtZmx6ckpsQlc0bEF1eGk5V09kQ2lmUDAxdkNIVEdXOHZnLVE?oc=5",
-     "source": "finchannel",
-     "published": "2026-12-04T19:06:41Z"
     }
    ],
-   "news_at": "2026-12-05T08:04:08Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:BAC": {
    "news": [
+    {
+     "title": "Quarter Horse Museum Offers Free Weekend Admission to Eligible Cardholders",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFZGQTFpMFFudVVYVm5SaEJCMjlUZW1pQ2J2X2JVZWxCeURjUDc0dTZicmZ2WnZTd0V6VHJpVUVWalhKVVFkTl9JcTdxbzN6cXg2MzNkQlZUc2hpSlpkX3pnd3YzSzh4MUxEb1hONzJLempMcXNFT2NOdUJMNGpKSmFzR0E3Mktsc0g0Y3M2SnI2ZnI0bURoQ25NNTZTT2xhNURxcjZzN3pqdjM3N0JnYXRxcWhURlBWOXJFWg?oc=5",
+     "source": "StallioneSearch.com",
+     "published": "2026-12-05T09:32:35Z"
+    },
+    {
+     "title": "Bank of America Hosts Free Holiday Scam-Prevention Workshop at Gratiot Metro Financial Center",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZW5DckZodnF6VzZCSldEN2xxZUlFR3FxY0hiZm83NTNVVDJCSHJDRVdYWGZtbHE4RzVJd0tkcnFZdGl1eHUtUzBxRmcxOUZwdUkxcG1ndi10emd5cGdrb3ZCUHZXdnd0QWN5UEpYXzZOX3dCSldJRlJfYXVpWnZjTjd1NnlxV0M0V1Vxa2tDS2gtWmRvckNtWXptTXo2UHk2dllLemZHTTZEM051enA2VExiRzlHRWRhMTd3VnZ5NE43ODl4RVNaZEM0dHVPaVBfQ1luSU95cWt5amY2eXRxbjBIX25LenZ5STBzRzFWekYxczZVa3IwSF9seUc?oc=5",
+     "source": "Detroit Free Press",
+     "published": "2026-12-05T08:35:14Z"
+    },
     {
      "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNzA5S2J5czFWTFFDY281dVZHZWV1UFdHZzdIb3VleUxLd0ZvYnNkMXFkdkZxaUhoUC1LWDQ2UXFLVG1QX05NNVQ0S2U3OHF4bldCR1Y0eWk0aGdhcERPUUxvM2hEYk15cTBuYkZOOUloUHF3OXZ1SWV6RdIBgAFBVV95cUxPVVlhS1BwV3JjRWlXSHNaai1DdTVKWmZKSWlheTZqWG1FLXQ2ckFlSkNvRWFHRjhSVkJvWHFMRVZ4N2lHc19xdjVEZWJ1NExEQlpLWEdUaDd6UExHVEI5S0ltbVR1UHctMUMxeTZhSGw0VnN3S3R3RERZZ2N4dVZuTQ?oc=5",
@@ -231,21 +243,9 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWJadlBPYkZ4cXRNSEtoQUhKZDJhMmloaHBqZjNFbnFXS3V6bDBIbXBnTzJaYml1V0lOS2lDNzNoUU5FZlFtOUItLUU4SW5YNTBtS2F0VmQyaFV4LXV0T2pINURZWVJQTWs1UE9renpYS2hoX3k5ZzhjR1BIbklXaHFOTXg0dTZmQzdfbW5URGVJbklBQ2hOTjlLZjFHWE1icnpjYmo1bXNpR19nbTZrVjYtdlJJQQ?oc=5",
      "source": "Investing.com",
      "published": "2026-12-05T04:39:48Z"
-    },
-    {
-     "title": "Bank of America, N.A. Autocallable Step Up Point to Point CD ACHTLXX (ACHTLXX)",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xQWNPbG04VTkzSW9HUW1COGFTUTk4VkUyM0YwUFhSV0huLXJ4ZEgzZGF1X0hjdU5STkVBdkE1RVVpd3VkWFRHQkdIRW9VTzQweFk2QUp5ZFdWT2p6U2c?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-05T03:17:19Z"
-    },
-    {
-     "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZaX2plODNmQ0F1bk1lSkJtd0ROc1FYeFNiVnR1YVhpTkhkdktaR1ZkSFFCYS1kWkhrMWtZbnRfQmlNYm9MbF9vX2dxUWlRMC11Q2dXNVh5cFJBMlliVjRFTDdqNWx2cHZsVXUwSTFjRXFSY0k1TGpEX0NQazNDY2lVZjJoT0ZFNUhTWGVNeXRzajlPTjdaaS1odkIwMksyb1JzMmZTd2ttd09rU1VkcEdoVnU?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-05T03:15:00Z"
     }
    ],
-   "news_at": "2026-12-05T08:58:53Z"
+   "news_at": "2026-12-05T10:59:24Z"
   },
   "NYSE:SCHW": {
    "news": [
