@@ -209,52 +209,46 @@
   "NYSE:BAC": {
    "news": [
     {
+     "title": "Exclusive | Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlZWV0t5aFQweEotOXNULWNRMGRBdXRJakV6Q2toLWU3TmlMcnN3NW1SeHBLczhzdG01WTd4WTh3ZkdPZzJNWFZMNTIwOXdXbW1BRXN5LTVCb3psSWVhNjVzTWl2RzVPWVdDU2hzeEtieVJhY3Qtc3JCSXZYRnZhZjFrLTlrdw?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-06T12:31:32Z"
+    },
+    {
+     "title": "Bank of America's former India CEO Kaku Nakhate passes away at age of 59",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnl6Tkc2SldobmtaZHl3a3NhOW5xTzRHSER0SDlCT0g4OXBmNVJlYUV0a29sOXNaSG5jczlqdHF3U3FQNnYtQ2lpa0dvUWlON01iSFdfQlQ0RXRyMWJUUE4xRDUwcE9rZTVWZFVHbENyT0I4N1BoY1NTVGZySjNxUmpfVWVXVExCYlRnNXFUYlVzSW5MWVhNRFZNUkVEc3VCaWs2aTFGaXNZOUk3UWVKeE9vVnotSWRST0UxZkQxV0w5SW1tSEhieDM1bzBwdURTbEdZ0gHYAUFVX3lxTE1RRERvX2xkSUlmRFdraW5NZFI0Q0lLTmR5QkRwdW5GemdqTkhSakUyRFVNamZ5Z29Tb0ZqaVlhV0haRHJJSm84RXl4bEU5RmMybGJhOE5mWEpJVVRkN0JMYkRkQWxnNnV1RW9ZbDVmZWxVMm9mTk5iOXhXMXJsYy1oeS05ZUVOMHVnaFdNWXl2RkZvN3pJbVVoU2lCUTZnOS1UdWJpdkJlRHdsTDZrOWdzT08zN255UFFLUmlYTmg4dmZOZm9uLU4yaTJod2JhUnBLOFNWVE9keA?oc=5",
+     "source": "Business Standard",
+     "published": "2026-12-06T11:18:37Z"
+    },
+    {
+     "title": "Former Bank of America India CEO Kaku Nakhate passes away",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbERhT0duNXduZU52dTV0eGxUYUpBT3VzeFFjalgtUWJEc3BETHRoMUdFTmNibjNuTXZHVEZ3UnhhcHhNVGlhQ0hlR3dmaG9pWUlUWW1jNkw3SE5GcjNMUjdqdE43NjJ5eUZzdmVmUUJZcnFwd0NreC1OSGR3WTJSV3FqVE9HOU5YbFB5Rld5UnlONnN2TEFfc0NscHc1S3NjQ3c?oc=5",
+     "source": "Inshorts",
+     "published": "2026-12-06T10:49:45Z"
+    },
+    {
      "title": "Bank of America's former India CEO Kaku Nakhate dies",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1prS2VKSjlLZ2N0MUlGLTRjUnhPQ3pod1lib2ZNQVBuSXg5Y1ZYVFp0X29rZno3OGU2S0M3bU5leXRPSG9hUXpfamJ0bGJkd0ROOFdMUTBocEZ1N0hkQnNRYy00YmdhdWp0NERFTTl5dGRZT1pIYmhNeTRtbHhjUmZtdmRaUWdSNTE4S0pCd0pXU2lpeUl1QWdGcTh5VVRJYzlCdkNCa3BLNC13Y3BCanR30gG3AUFVX3lxTE4xbzE1QTFad1N2NnYwNlFaSlgwdWFIaDVucTlrRktvb2lfdk5wSVVSRFo5UWI5NUx5QzVTazdWaEhnNHpkWlFpWWtYRWNTOXk3ajgxaVF5cnNlNEd6bHNUVTJjRUNPWURROGx2bGxlRE5ma3JNY09XSzh4UmRNUXp4bjdsdERBczQ2OUZQbjlTWUh5bndwQkJIVVhNVl9wU21jWm96UkFSWThaVkV0TzY0MlUxSko3SQ?oc=5",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "published": "2026-12-06T10:19:58Z"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVhUZGVuV21leEJzcl8wempVREEtRUdRSnVObHBZSm81bHFxSDV4STZBQXlKVFByU3FWNkpEakhqeDdEd0lmeXVwNHhLaDFYWldMMjdobG5pVEpWZDdFdnRNZWh3S2ZpbXhMd045MTB0bmVZb0w0emd4Qno0bFNMTkZ2WEVEMVItOENzUzFVcUc0TGFhSzl3RzVobTMxYXhhX0N3NUh3cXTSAa8BQVVfeXFMUGwyTkg1MG11a2FaQmRIamw1S0g0TkNSbDd5aHVJdWUxbHR5N0t4eF9mUVNTdlBvdnlOamJNcENpaW1NZ2lwLVBOcXZTWUdjMjB4YkRFbVBWRjViY0lRdlVKdktob0Z6YUw3azNSbmFWbHNkY1ZhTEJKa2k4cUdMOElyWHIyRXB3b2hrWkhVR2lrVktpTWR0ZkR1OWE0OVZsenVVakU2V2tWVFI5bUwwSQ?oc=5",
+     "source": "The Hindu",
+     "published": "2026-12-06T09:55:20Z"
+    },
+    {
+     "title": "Kaku Nakhate (1967-2026): The banker who got foreign investors to bet on India",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19wRXY4eFlGODdDaVcwazhLTjZsQlBvekszeUpFaVBUR2k0T29YZHF6TlhNR3dnN2FzVm11RzB0ZmZGeTgxVzltNnBveU44dnRDcFdXNEkxUzBJMUJnRUZsaVYzQUFYc0pqVTRqZzh4a3MwTXQ2NHN3Ynh2bjU2azZtdC1JTlh3UjRiWFJyM0pncHdCLXVhS2hSZnBWbzN2M3N4MHQ3Mms1c2tzM3NhUFY1ZWdXeURxUGNzNngyTjlSNVnSAdABQVVfeXFMTUF6bFlTRGlLbU9MRWVzOThpUmVkRGI3bmRHWGxaUDBMcnN1SFV1MEhCZy14d0hyd2VpUDV5OHJPa2h4ZFVYSVBNTFo2NEtkVlVpUHBYSEozcWxhUnBaYVZUT2dPSEYxa1ZMRURGUE9rdmRtOEZyR2M4Y3hMTlQxcmR1LU5UVnhFa3JTUGt0b3VWQmxjRUJSS3hsVWQ5T0swSHEwbDJmc2RGOFVUT25kczczQ1pZMUFuSGFQajlkS2JNeFFVNnRZSTlZZ19lUFpzbw?oc=5",
+     "source": "Fortune India",
+     "published": "2026-12-06T09:46:27Z"
     },
     {
      "title": "Bank of America Includes XRP Ledger Directly in Identity Verification Patent : Global : JKN",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zWTExTHc4UU83RkNXTTQzU3dNeExwcmtDVXVncFN2WlZQY0c4eDlGVlJTMnFyamVyUlY2Zl9uMlM0WG5XdlN2WWtQcGkwQW1MZWtoWVlJSmozZUJ6ZU5pTkVn?oc=5",
      "source": "재경일보",
      "published": "2026-12-06T09:25:03Z"
-    },
-    {
-     "title": "Kaku Nakhate, Former Bank of America India CEO, Dies",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEtkU1F2U1VWdWJNUTdrUk9NY2VHMDkyS2N5QlZBU0xlNG93REMxVEZMTTJodnZKYTNaSmFkZE4zVzdtbDhqNTl3NEZWZkFKYnAzSGgwZDA5QnhRUTVQal9uUHZ1bGVzQkhaQVpPbGJmcEpUNXJ5dGgwaXJQRnVDRXAwVV9hX0dYRUJxREF2NTRuUVBSUzdjRVRXYzhRNEI2SEx4djE5aENuZ9IBqgFBVV95cUxQcEtkU1F2U1VWdWJNUTdrUk9NY2VHMDkyS2N5QlZBU0xlNG93REMxVEZMTTJodnZKYTNaSmFkZE4zVzdtbDhqNTl3NEZWZkFKYnAzSGgwZDA5QnhRUTVQal9uUHZ1bGVzQkhaQVpPbGJmcEpUNXJ5dGgwaXJQRnVDRXAwVV9hX0dYRUJxREF2NTRuUVBSUzdjRVRXYzhRNEI2SEx4djE5aENuZw?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-06T09:03:43Z"
-    },
-    {
-     "title": "Bank of America Customers Face New $15 Fee Starting in February 2027",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcEhRREl2cEk1dy1YXzZVZHBJek9HTUZQcTNxTlljSWlIOXY1MWxPaEViZFUzNWJEV0htbElkc0dnLW1kaloxeXgxS0wzMTU4N0c0cVVSMDhHODFDUnJXeFNXR2w4b01ET2liYkdmYl9URXltaUQ3bWhndGJZTmROZTZNWk0?oc=5",
-     "source": "Parade Magazine",
-     "published": "2026-12-06T07:47:42Z"
-    },
-    {
-     "title": "Form 4 Bank of America Corp: Johnbull Okpara (Chief Accounting Officer) For: 30 November",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT3J1T0Q0eWZUZkE2dEszMnBuZ2Y1MWtUWDVWc3A2NTdaclk0R3B1OW10elBteXN1Yy00MzNCbjVWRG1NSmVYa1R2M0QtRGc2aGk2VXZuQnROVUozMnNRN1NqRXRtd24zbW9MWDYyRExJTlFWc0lncllJT0lQSmdqcDR0SU5YZFViZFoxZmZmSjdORHVNSTlPQjdqcG92eUEya1ZHRVpnSkZMZkxIbHpUOGVsMnI3SHFDdmRGbW9oUVVjS3VpeDBYLTRQcUJZMXpPaGVoNWpybzhCSDRmMXc?oc=5",
-     "source": "Investing.com Canada",
-     "published": "2026-12-06T06:50:14Z"
-    },
-    {
-     "title": "Is Morgan Stanley Wrong to Give Up on Bank of America? Wall Street Still Sees $62",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNkdXOXFzc3gzRWhWRkR4ZnBwNndIUkJUeDdwSzVhRnJ0Ykl1cDY3dGxLRDF5UTdxR05BekR6UXhfdnFSUXRRMmNFNjJPZHFadjIwTlVadmVidGMtbmhnWFNuMnV3c09yOEdabEROLVJFejlubFotSkw1WVdPU0FqQVU0VFlKM2k2ejU4WDZSMmh0NmpOSWdTSEFEY09nNUVuaGk3UDhpNVA?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-06T05:37:30Z"
     }
    ],
-   "news_at": "2026-12-06T10:27:44Z"
+   "news_at": "2026-12-06T12:38:47Z"
   },
   "NYSE:SCHW": {
    "news": [
-    {
-     "title": "The Charles Schwab Corporation (SCHW) Latest Stock News & Headlines - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tVUFUMEhJWDhnYW1YNjBfblUxSW1FZUZlTUZTZGxrWG5YUTN4NzRoSmJWcGx4enNOZG5zbUtfM2c0VUhDOEdKOHNtTmRFc09LcWI2TXE3ZUo?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-06T08:48:44Z"
-    },
     {
      "title": "Berkshire’s insurance underwriting profit fell ...",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTNZTF9STHdJa0M4UDNFRjlDU1Y1Qzh2MWpkZWJOTnQzR1k1UXA4VThESF9lNDR1OGVTUF9xNE5LUHZ5NnJDSW9hRXNKdDlPOUc0cWstSE44dVE2X2lucVB5NkoxSlQ0dHBQN2lySjRxUlNuaENvbWV5SHd3ODVkeVl6RFdPT1hnRWc?oc=5",
@@ -268,25 +262,31 @@
      "published": "2026-12-06T06:43:41Z"
     },
     {
+     "title": "Schwab, Citadel Eye Prediction Markets, Excluding Sports",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFBhSjVVR1BYcWhqSzNuT0xNODEwVWhTNHZTSVUtN2plMUNtdzBjQV9EZVh0djV0Nms2QUozNzAxekF6cjBnUFExUDZkT09wckktWmgyVnlDSDZjN000UXAwNUdna01PQnc5WF8xQ2xrSjZyWEc5cUxRMkVuTW83UnNTbFBaaTZYSEdLRjlzTTZCamdxZGZ2RkZlRWk?oc=5",
+     "source": "CoinMarketCap",
+     "published": "2026-12-05T18:44:14Z"
+    },
+    {
      "title": "Charles Schwab (NYSE:SCHW) Updates Its Client Asset Metrics Ahead Of A Forum",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0pWUFF6Y0JkWGxJMndvT2taeVRSMk13cVd2VkdGQ1ItWmh0SVJSejAtb3VjLVF0ZWplV21MLW5ZbTdFMXhlVVgyMllBLVFpenZ0UFpUOEswRUhjLWpPYTNVNG5TNnNzY29wMERrOWI1b2F5SGFrTERUdzNBYnhHUWVHbTNwcG96T1UwQjVpZmtuYXNFY0RmSkRobnZRR0JOTDlEOG9Nam9RaWE2TEtVMkFDZlpFRzNGZWc?oc=5",
      "source": "Kalkine Media",
      "published": "2026-12-05T17:45:00Z"
     },
     {
+     "title": "Since 2004, a US foundation’s money skills program has reached 1.5M teens and",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkdObnd5WEY1QWtZU0hKMm1FQTdDekkyYTlrT3ZJZll5LWtpcWVtZ1FSRklEZnpncTNXUjZjMlhGMXJZYmFoZVZOa3FjTGx4blJBU1BqcWdzSEcxR3h1UHBUT2JSakNsWU54WHU5T3M2QlprS2s3WUJkR09EZXppSEhpTmFoWFZ0V1dYb1JRX1VHT0Jza25SLWVPUFQzY0lvNkE4?oc=5",
+     "source": "FlipItMoney",
+     "published": "2026-12-05T10:50:17Z"
+    },
+    {
      "title": "A US foundation began teaching teenagers how to manage money in 2004; 22 years later, the programme has r",
      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOQ3lUVGxHVGtfTGwtaEFhT0wtZWgwbEpMVEZWOHJDVVBwc1c1QTA2bms2cXdPOU9WbmY1STNjVXMyQUtJMzVqVGhzSVBqREVOT3VBdVFhNmQ4dEVBMFF6LUowQ1J6WU1rVmt4UThwWVhyZHR6a3hCOWJQUUhWSkYzRGZ6alRySllkNExaSFBfbVdzbnMzOV8tUXhKeVFyc29IMEtiWW9NN3N1RkVXTFN4M2YwX2Zrb2RjVkV5Y1VhSFlxbUdiRDdNTzFIMXk4WFVkNTVNZTExbm1JV1QwYkRSeDlKNlFMd3NlSTRLYVR3WmRYNUd5YTlYa01rejJZZEFXTkdrWkdEaVNYTnVOa1BQNzY2UXVJSk1SWWttNGpqOXVOS0XSAagCQVVfeXFMT0RnMUdHUHowMHJPR21tWEVHZ0lHa0w3QTRfc3lnN2k1cHRNTndqam5FdU5xOFBZWlFYUEx0Z0F6bXFaaHdkei0wTFZwY01rbFFDbVBxZTl3NEtPUDlhYzdra0s4TzEyUElaaXRkYjE1RWoxc1c3enhVa1ZKS3B6aHpURTdvcDRqM2tIN3ZhZUo0TVBxWm9QRDdNSHZCQUh0X3VGZFFhWDhEaDVXQTF1TlhQTDlTZVZNcVZ3U3BPRVk3a3UtUDB5MmlPZjAwRVdOUnAwRm5FVlZ0ektxUHdxU21BYXZFN0JPZ3BmcjF4WldVbGZzQzd2MDVvY2wwSTUweHoycVNFZmxtUC1POFlRWWVKMTVMZThzNWQ2bUp5SE4tYzFENFAwcnE?oc=5",
      "source": "The Times of India",
      "published": "2026-12-05T09:33:00Z"
-    },
-    {
-     "title": "Robert Clair Abbott Obituary",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk5uVFBzSjRxbVZMRXVkTXRYYjVySy1HUV8xSWowVm16QW1aajhqc2NMXzhxdG1pcEpRcEh4RnYzaDFCRGVEVVRUNk8zVk9iRldVT0VqM2k4ZnJfbE9tZkxhVjB6cTBRbmhqdlgzUTNGRFEzbC1XSmFOM2IzbUtMQ3B3S3YyZw?oc=5",
-     "source": "The Press Democrat",
-     "published": "2026-12-05T07:23:18Z"
     }
    ],
-   "news_at": "2026-12-06T10:27:44Z"
+   "news_at": "2026-12-06T12:38:47Z"
   }
  }
 }
