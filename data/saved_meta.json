@@ -250,6 +250,30 @@
   "NYSE:SCHW": {
    "news": [
     {
+     "title": "Schwab Plans Trump Account Rollover Support",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejhQeFQzOUZINDNYempQTE9DYWN4ZHJTX0xfSVJMYlY0T21qeWZyOU02NGtxWTNoY1NtRkZRYXdQTnB0cmc4OHlJZ3lxeTRmNjNVOHdrbEtWaE9sS1FhbTkyMF9YTGRJMjE1Ymd1WU9LV0djOERCNS0tdHg0S2lfREJ1azF3dw?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-12-08T17:28:00Z"
+    },
+    {
+     "title": "Schwab to Introduce Trump (530A) Account Rollovers for Families Saving for the Next Generation",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWxtZDVTN2FZRlhTak1IUDB2MVc1bkt3RFUtdURLV0ZLZkN3SWxYMXBwTmpPcThZb2JEamdHbWJZMUlXSXYwVWRXcVo4ZThxYXZOejhPUi15dEFSNHZvZDVUb0t1SEttQ2RySlNWVFVGT2tWWUVKeXJhQ2lSaDlKYXlrRUZhdk85NjRzSzRTRXhaeUQxeFo0M25KOTUzZDd0WEw3My1leWNtTF94Rm9UeA?oc=5",
+     "source": "Quantisnow",
+     "published": "2026-12-08T17:10:28Z"
+    },
+    {
+     "title": "TX-CHARLES-SCHWAB-CORP",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcURJMHNGNWZMQzB5TlFFMmREUmF4aHF4MS12WThVNjZfODFSUmFUTGZWNFFHbllGUkpLbGNKMnQzNDA1ZWoxREUzcHJHTW9aZ21RVDBmT0lqcmsySWtjanF0ME82UVlXMERKWE5sSUtmUlBmVTl5eU5EaVlJY01WbFhCZzZsMW02MVpVQ2dDLUtPVWYwVk9tVmg4S0lyUk50NlMxMTd2bHN4MTkzSHpv?oc=5",
+     "source": "Black Hills Pioneer",
+     "published": "2026-12-08T17:03:04Z"
+    },
+    {
+     "title": "More details released on Westlake's $500M data center",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM3JYSWhGVk5nM3RsUHVKNzlHcTl2b192SV83MTgzWkxkMzAzVXNQeFBfaWZod2hJTXZRSVRjWWd2Q3hBRi1TQllmWmZIT05fbWwyYzFJcllWSEdiNmRYYWpOSnl3RTFhZUJqUWwwZllhalFtMkxjc0laYkgtMFp0OEhqeWtKMkN3WVo0WXl6NThvOTVKY3pvSS11bDhWenJKUWp0c0tveEdScF9fbUUteUZEWng0Q2s?oc=5",
+     "source": "Dallas News",
+     "published": "2026-12-08T15:57:42Z"
+    },
+    {
      "title": "Charles Schwab at Goldman Sachs conference: growth, advice and ai By Investing.com",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSEVLSi04VFpPc25TdHVvajdSaFpYYkwySHM5VHRwUzRPWVRxTENTYXdqTktkX3JBQUZSUEFWandhakI0T1lsczRxQlZfSXRJWG40eXgtRjNManQ5dDFZenJ0eFI2bnJEOFpkQXBkNG1jaV9aQUNGRkNqX3l1UEJIbnBrOEFtT3RSU2pMWVRaVjJDYkRuN1VwbERwbUF5TWd1blVQem9yd1BpVzdjWktPeERKbHpkNFB6bTNCNFVXVmV5UQ?oc=5",
      "source": "Investing.com Canada",
@@ -260,33 +284,9 @@
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUzJVcmZ5cnA5QXJ5dkZPV1NZSTdaQlJrcVpra0xQLVloVnZ2XzZTZmpNNDl3c2FwWEJiMnJYcEEtTGRSMGtWVkFBMVNQQVU1MjV1RjFxWTNmeDkxZWlZemxfWWMwR19oeDAxNkJPaTZWZDdiLW9qZFhWUDUyLVJubXNnNWtTZkxhSFE2OGZVNFE2MTY1RVE4SUo4dDV3N1V2Y1F4NlJMb2g5OTAwcm1MWjRkOFBiOG03VWFz?oc=5",
      "source": "MarketBeat",
      "published": "2026-12-08T15:00:27Z"
-    },
-    {
-     "title": "BofA Securities Adjusts Charles Schwab Price Target to $79 From $82",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFl4Sk80eUFfOUZnT2I5RkFEZ0NJOEM0dFBEek1ueVlrOTZxVEN0QmRRalNJdzFLZm1ZZ3BqQmFlZ0xOaTI4QlhtWU1kUjhNaTNpRExaQVZoUUs5alE2MlMtQ05fSmNfbXByYTRaX2hlQ0xLNl9oYjIzWFhaMFE2dDFjZUIyVmRDN3UtclB0dlhBRElzbk8zVDBiYkFwejRwNF94alM1dUxfMTY5a0xZQU9fYk9MLXBNNWc?oc=5",
-     "source": "marketscreener.com",
-     "published": "2026-12-08T13:37:44Z"
-    },
-    {
-     "title": "$500M Westlake data center campus coming soon",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM3JYSWhGVk5nM3RsUHVKNzlHcTl2b192SV83MTgzWkxkMzAzVXNQeFBfaWZod2hJTXZRSVRjWWd2Q3hBRi1TQllmWmZIT05fbWwyYzFJcllWSEdiNmRYYWpOSnl3RTFhZUJqUWwwZllhalFtMkxjc0laYkgtMFp0OEhqeWtKMkN3WVo0WXl6NThvOTVKY3pvSS11bDhWenJKUWp0c0tveEdScF9fbUUteUZEWng0Q2s?oc=5",
-     "source": "Dallas News",
-     "published": "2026-12-08T13:07:16Z"
-    },
-    {
-     "title": "Schwab Dividend ETF Raises Payouts Just 2 Percent",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyZ2pSeEZIWlQ5b0RXVktHQkNTNG1DRlZxcmlzNjJUMHBJMUptVkx2Q1JfNmwwdFRyeXc4eS1nb3ZjSC1NTmxlMGUyMGt5WWpDVGVzTk1NLUdOb3RlSzhvQkFpU1lSUQ?oc=5",
-     "source": "bsinews.id",
-     "published": "2026-12-08T09:33:55Z"
-    },
-    {
-     "title": "Charles Schwab (SCHW) Faces A New 23 Hour Trading Era For Client Behavior",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaHhtZHpwWnZHdHFlMWhibGxmV2V5LXdrRElzeXEwYTJ4SllGT2J5QVAxVTUwUVZ5X1NEUnZxNURUMVBacGRvSmFSdldEb29USlE5bnZOeG10V0o5WlREWmZzNG5pbldXQmdiV3JxYUg4ZlNMMER2WkNPenVjS0JzaDRGSGJ0alR5Tkc5NjY2SXk2MWN6Y2tRMXdrLWo0Ym11RkFsLXVXN3d4T1hmOTRMRklaZWJSbDJEcG1tUUhVcUc2MnNXWUM3dnpTb3VuUkRqSWd1d3BSaUhUdUhfbnfSAeMBQVVfeXFMUC1QNWlZNEhXNEV4T1FYUHEtRVJVU2VpUGdhUGRxR3JjTVBxZ1hHTFFnY0p4NXhOSXdYRmNnb0VTNGc1S1pJVFN1YWxld3BFRjF5U3dCVnRCcFNhTkRHc0lveEFQc3FZTmwyRkZPbDROZDR5U09CRzlhN1IweEZzU01NbHFiZElYbTBjRHkxSk5vbXF0V19KbnNFcy13Vnh1bnBSYzNvMWY4bnFyd3V1ekVMVXg2LUZmMlM0MmNlSEJkcnFzVXZjenpDMEQ0Z2JCdUV4cGpSaFgzZXUyekM0d3ZWNUE?oc=5",
-     "source": "Simply Wall St",
-     "published": "2026-12-08T02:10:09Z"
     }
    ],
-   "news_at": "2026-12-08T15:36:22Z"
+   "news_at": "2026-12-08T17:59:26Z"
   }
  }
 }
