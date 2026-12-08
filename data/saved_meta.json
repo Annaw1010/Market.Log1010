@@ -250,28 +250,28 @@
   "NYSE:SCHW": {
    "news": [
     {
+     "title": "Charles Schwab valuation discount highlights client asset growth",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2hPVGN2aEpQV25QOEh6WXdYVW9ZQ3ljUWVHUi0yZDhONnpkckFpajVmS2FidVB5aG5HWXlLYWp1c0ZFTFhaSGhVRFBYX1luaEJIMjMxd0RabWRlU0xkcERGQThTTFhMZEpuV0Z2dkRsRDhYZ0FTQXcwNHVORjZXWENrelRpa1F0VU1vWTRmb2NXTXNCcTk3RkdoRQ?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-07T22:40:44Z"
+    },
+    {
+     "title": "Schwab Trading Activity Index™: STAX Score Declines Sharply in November Amid Investor Caution",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOakhiRms0dG9IcTY2a0hhQ3hwc29ZdzBzdVRnV3ltQnVEVzNDcHJaNy1HYjJzZUExNXJURjZPNUF3WlVKUEVLQ284SGFTaEFRTTBLR2dwZWtuc0J3VUdscDBFeG1McVEtZ2xVYWdHbXB6TXJ2STRhLS03WEZqY1FrOVUzcmNJTE10U2p3cXhPUHBpUXY1bkExdjdFZWpYYnZTOXRCMjhvNkhFVGhEZ3lNRmxpZDJHbmdoaWN5Z0xzRDZ4bjl0MzhrSGZSOXQ2UlFRb1MzN1ZvSThjWGItZFJXM09zWHFaZEJvQjlOSA?oc=5",
+     "source": "About Schwab",
+     "published": "2026-12-07T21:59:26Z"
+    },
+    {
      "title": "5 Best Platforms for Dividend Investing in 2027: Cash vs. DRIP",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uYWdici1zLWdtZ042Y2FSRE03U01tMlVZS1pEQ1FFbEtGZGFJbWNOV2lBOW9ROGU5VzBab0xiZGYxTnVUM3J4QmxjU2pPclpZMUNZS0JqWV9jaEVlV1lFSU8wVERMeWwzbEJJc0dmbl9nTU8tTUF3?oc=5",
      "source": "BeInCrypto",
      "published": "2026-12-07T20:56:00Z"
     },
     {
-     "title": "5 Best Brokers for Fractional Shares in 2027: Start With $10 or Less",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zanhfcXhPeFQ1SkJjUGNIODR5emt1MEtPWjJPRWdSUWZQbWV0UlhhUDg4NW1MM0k5WndfcmRFejJ3ZWFwU2RUblFsaUpDemtDM3FMT3hkdnFSYVdzRWZpdFJTXy05Y2JtTmRSN1pXVF9qR3M?oc=5",
-     "source": "BeInCrypto",
-     "published": "2026-12-07T20:47:00Z"
-    },
-    {
      "title": "Form N-MFP3 CHARLES SCHWAB FAMILY For: Nov 30",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmRGRkgyS0ZVT1JxdEpaTVc4YzR5YkFuWHh3eERiaFh4ZVl5WThJLXJ6MjI5b2ZKWDhmUE1hX2JmMkhCQTdPVUVBM0Vyd0NuMTlNU1JOUzE5STRPTXZHNjFFbXRBcEJTSW0yQ1M4X3RLOTBuelBGcTEwcHNOakh4YWZMQkgwV2RlYmpYTDg5UGRMRVAwX1Bhb0dJSTc4OU5OcklwV1VB?oc=5",
      "source": "StreetInsider",
      "published": "2026-12-07T20:16:44Z"
-    },
-    {
-     "title": "5 Best Multi-Asset Investing Platforms in 2027: Stocks to Crypto",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtelQ0TW5WWjFrTUVmaGRDS20tVm9FaEVFTy1ZSXVqQ2xFdDUzdGpiWHJ3NG9hMlNpOV92b0o0VW9qUFMzc0pBd1Z2X1BiTV9xT1lKZ1IzemtTZl9OcEtISGtvb2VTM2ZBSDBzWXlOSkdQR2hzQ1E?oc=5",
-     "source": "BeInCrypto",
-     "published": "2026-12-07T19:57:00Z"
     },
     {
      "title": "Fed Rate Hike: Interactive Brokers and Schwab Face Mixed Net Interest Income Impact",
@@ -286,7 +286,7 @@
      "published": "2026-12-07T18:12:07Z"
     }
    ],
-   "news_at": "2026-12-07T21:43:22Z"
+   "news_at": "2026-12-08T00:00:35Z"
   }
  }
 }
