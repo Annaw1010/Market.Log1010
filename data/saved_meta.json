@@ -4,10 +4,16 @@
   "NYSE:JPM": {
    "news": [
     {
-     "title": "JPMorgan Chase Denies Dark Web Data Leak Claim as Shares Briefly Fall 3%",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rUkpuR2tVVElDaHZIREdyZVljNmVzOUU3X3l3cGJyWE95MWt6NWp0S3R3dUo2NnRYNHBVeWN4VWtwY052SUV1LThISkpobl9WQXU0LXFvSkxoZw?oc=5",
-     "source": "Cryptonews.net",
-     "published": "2026-12-09T00:22:52Z"
+     "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1hSMi1fSmJTS2xDUU8wLXdteFFYdS1MT1pZSTJxTTlvOHU2N080TkN3VVJNcWFCMHFQaGdzelJnd1RORmszbmNYdEo2a2EwYTY4SVlfRzN1eS1xSDRmZ1JiWXpsMC1WWU9HZzdLbkMyaHNLMTN0ZXlzUHV3c2pob2ZkZ2NueU9Wbk4yRC1wandlQ3ZNQndVWnQtd0JMb2RpVGpyOG0wc0ZTWkU?oc=5",
+     "source": "Banking Dive",
+     "published": "2026-12-09T05:03:45Z"
+    },
+    {
+     "title": "JPMorgan Investigates Alleged Dark Web Data Leak, Finds No Evidence of Breach",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WMkxsOHA0aWMwLTFuZzBGUDJZdUd4NTUxWG5DaTZOVE9kVHRGOFhKclphNlRyQkV4M1NTVGdtX243bU40N19yUlU5X20tWE9NTmo1eWlTNktSbC1pT0JSbkEtOV9aLWZqa3dxQXljUGRBYkI3c0E?oc=5",
+     "source": "The 420.in",
+     "published": "2026-12-09T03:58:23Z"
     },
     {
      "title": "Hackers on Dark Web claim access to 2.7 billion records of JP Morgan, including 38 million customer profi",
@@ -32,97 +38,91 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0tMMGRsaFZDSkt2OERuYmdsUGNZcWFSaTByc2hZZ0tzYk9ybGVPdDdjN0NkSF9NMHlSaW1pQ2Z4S3pKY1VBNGZVTWp0ZHNacUtDYjZQWU1YZDgwWGZDQ0VCQ1g0ZEtzRG4xWVpKbl9ScmxwZmRDbDUxQ2lnZzQ2RWxYOTdNMDhVQ3cwWWxSYnJOVUcwMDJ4ZDVyWXJsS1B5dVFkMDlIRlVJUG05R3BmMWd3eDJlUk81RHpEYW5LYmRjV00?oc=5",
      "source": "Kalkine",
      "published": "2026-12-08T23:15:02Z"
-    },
-    {
-     "title": "JPMorgan Chase & Co. Cuts Telix Pharmaceuticals Stake to 8.16% in December 2026",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnhBS21jVlhGUlVBVnF5bGxiZWIxNUkxN2xJU1NFYjdtN2N3bTh3MkNFeVZrT0EwT2xYMmduX2JYNVBmNThiXzdtenppa2U3LUZ5YW04MEdEeEMwQkxMSnoxbl9vbG93MS1EZTRrWnZrMW5aS1RWRGxWNHpfZUNuYTdtdlB3VUJxaGh6T21KS1BRZkI2WFctUWx6UTFxRlB0UzI3eHd5ZHhPRzVGS1JaYWFST09NWTg?oc=5",
-     "source": "Kalkine",
-     "published": "2026-12-08T23:15:02Z"
     }
    ],
-   "news_at": "2026-12-09T02:10:51Z"
+   "news_at": "2026-12-09T05:40:05Z"
   },
   "NYSE:GS": {
    "news": [
+    {
+     "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-09T04:44:50Z"
+    },
+    {
+     "title": "Kimora Lee Says Goldman Can't Seize Celsius Stock",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVdEdVczd19yZEtZNGtqZV9qaHRHNWhaXzFvUkNNT3pyci0xQ1JwT0RNRzRJVU9RSTNvQ01NX2M0XzBaSGN0a3hJTzBIdndaWDNIRUdoQUpCMXhaRE1Ud2N4SlJUZ3A5WC1NMER3RmZ5MEFnLXZsWU1HREdadXk0R3pRQmZkazJsUUJIc2JpVFlSak3SAVZBVV95cUxPTGNIYUU1bzBUZVlRQk9HV3R5WjlKeURfNXVrRGxCMTB6dHRZaldqYmFXWGNrLUsyY3BqS0Q1X0VlekJMTkhYZV9YY1Vwam9xOFBvMXJyZw?oc=5",
+     "source": "Law360",
+     "published": "2026-12-09T04:38:32Z"
+    },
+    {
+     "title": "Goldman Sachs: Tesla (TSLA.US) Business Momentum Remains Strong; Maintains \"Neutral\" Rating",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDdydEl2WnR3eUsteFN2Rm1pWWdSanRXRmt6WE9TSGFpQjBLUnZpT01JNDNrZjBKdGUxT3hGWkFZUEJVMFVma3pUMWIyR3NWa09aVDRQU2pJcEF0U3Ywc3BHMjRXaklZM253WEREd0dvb2M2TTdxWW9uMWs0eTZjdjVVMGNrQXlPTXIyTGhPU3I4MnhMbm5aa2VKbWxEeUdrOGZKTzlBMkRGV2g4SW9PWVBCRWw?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-09T04:29:08Z"
+    },
+    {
+     "title": "Goldman Sachs Adjusts Rio Tinto Group's Price Target to AU$170.30",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUE3ZHctR2gtUThLU1pGazlxX25DMmJ6aUdyT0N0Vjc3T2g2SGVTMzRGa3B2akZKLUs4dUVFVV96VE5ieU5PMzV5bC1semppcVZhMmtzZVNSeDNRV2FvdHdwQWhINlBIbjdsR2pON3BqTUZHQmtVTlk5dUVtd2F4RHBrV0lDUnV5a09XVHNDQkRBcTlhUmd4ZlNiQlFiTXZvUVhEUlVsZUxUdTZBdFFVdlM5eUJZRDI2NlE?oc=5",
+     "source": "marketscreener.com",
+     "published": "2026-12-09T02:36:17Z"
+    },
+    {
+     "title": "Will November CPI Turn Negative? Goldman Sachs: Declining Used Car Prices and Plunging Oil Prices Are Dragging It Down",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWdvdHZRY0pxck9ZVUVScUxOb1hwVkw2cUxEQmdGMWxqRVNjRVNybTBZNzVkLVQwa1hJRklRVmVKVEd4YzhIUjlsdEIwS2szT3BEY2FjWDNVaGFSekJPNFVBb2YxLWhnbTQxZXZ4MC00aUNfUmR4OVlqSkVpUHJybVN6SlRTM0IzckdLYjVkVzZnRUFJakJmQmNyTlZpTG13aTc2TXRvbGZCWFk2?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-09T01:16:01Z"
+    },
     {
      "title": "Goldman Sachs Warns: Strategy's Bitcoin Premium Nears Zero as Corporate Treasury Buying May Flip to Procyclical Selling Pressure",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdUVKYTlZLTg3SG9KSC1SVVpnREZnNlBJOHU4aEFLVGZXbEdqQVhEVTN4RjRuM1BQd1ZfWlhqV1JqQ28xc2x2Vy1KaDJJT0hVeXBEQ2p2YW5rNUV5Z3d6aFkwTFRZaV9wWmJ3V05qYnZsQVp2Z2c?oc=5",
      "source": "BigGo Finance",
      "published": "2026-12-09T00:25:00Z"
-    },
-    {
-     "title": "Goldman CFO \"Quite Positive\" on 2027 as Deal Pipeline Holds Firm",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yd1NtZW9zRVVVd19ydDRCd3NiUFBKdG9oNEtkZURnTmhYMEdHY1FEMUdtS3dBRGFjbFdUTHYxTnQzMkhFUWY3Qkp4U0h3d1ZrWkZNVFdZWi1EcVgwS3dwX3BuODlJRm1KcWs5ZjZwUzRoU1NoV2c?oc=5",
-     "source": "finance.biggo.com",
-     "published": "2026-12-09T00:25:00Z"
-    },
-    {
-     "title": "Microsoft's Amy Hood on Making AI Spending Count",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ja2NZdXVrTzhpcFlNYi0xVEFvZkdoWWEzcVFkSGFrUWkxQkw5LVZHTGpKYXVzRWhzZGYwenVCS3BpRVZJenlpYThzNmlIMC1Fcnh6ZEpQNTUyX0JPczFlcTN3Ri10TjdtNXc?oc=5",
-     "source": "Goldman Sachs",
-     "published": "2026-12-08T23:40:43Z"
-    },
-    {
-     "title": "Lincoln International at Goldman Sachs 2026 Financial Services Conference: growth push",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWhwS0tGcy1Id1JrYVRrMm9aT21NaWNEWG94WEx0TmhuWUtiOHE2QTJDVk1KOTE0VldMOTZ0bExGX3l5STVBbGQzZGtpeU5RNlZ2bjFmMkVLODJVME1kbFdveTZ4S0ZsOGJ5NVFWdGdIbXhuVVg0anUxc3dOb2VCQXNTV3JONzY3MEpSOWdsM1B4RWRkQUt1aFdNQlZMQ1VMTUI0dDlBQV9RSEZiUTZmekUxRUFZbzdlb2ZGdS13UndYcVU0bERDeGl1RnFQYUs5czV1ZEhLVTBuSjY4bkdJ?oc=5",
-     "source": "Investing.com Australia",
-     "published": "2026-12-08T23:09:54Z"
-    },
-    {
-     "title": "S&P Global at Goldman Sachs conference: weighs capiq split, AI growth",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN18xMC1tNnBESVFkcENSU0MxRUNIbEw2RzVaS1hOdUE5MkpwX3RPQzdDSmRjWXhneG5PMW1ET3haYzl5ZWlKWU1YcXFId0pDbmhIbC1CRFhxbno4QnFDNHh3aFFWSV9WTldycFVTWlptMHFobXJfV1pGQ0hudkxsMldaYUF3cXk3NWpSYWR5bmZxWUVUelg0WXUzM0tlYXJMSi1tcHVLUTFrNXMyNGlqX3h1Vk5CeTM0NnAxeW93SkNlWTlFbkE?oc=5",
-     "source": "Investing.com Australia",
-     "published": "2026-12-08T23:03:50Z"
-    },
-    {
-     "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU1hVUVrX2hzZnhWY2FoVFE1c01jQ2JTbnp6MFd3SEdXZXdvcFBrV0FnQWV4VjlVcmw5NGFlcU56b2Y2ZDRsVUJCc0diRDlMSzBmS0J1SzJ4cDR4blNwYThNLTRpTXphWktRd1REbVhvWUtCa0RRVXF4TTNDbnpiSnBsNEoycWpoQ09IVVAxZkY1Y1F1aWVMaVJHYWZLSC03ZHRzSEs2bGJkVGUt?oc=5",
-     "source": "Politico",
-     "published": "2026-12-08T22:27:00Z"
     }
    ],
-   "news_at": "2026-12-09T02:10:51Z"
+   "news_at": "2026-12-09T05:40:05Z"
   },
   "NYSE:MS": {
    "news": [
     {
-     "title": "Elanco upgraded, Zoetis downgraded at Morgan Stanley",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjU3RFdna3A1eG52b0ZWcFQyMmR4a05QcWo0blc3bTBReEU0eTRqOXo3WXZiMWtTUEFsYlBwaUR6SlRVQ3hmLWN4NkttakpVelVzSlJaYmt5YnJDRTZzOV9jaUltX0Zya0gtVkJhck1pOFlGazRfMnV3eF9Fc2tqRHIxdWVOR1hoNWhaVHRGTQ?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-08T23:17:22Z"
+     "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblYtcXZwRlRsUDBILXRzVC1DcUZIU0pqRUxadl9wYTZMTXJRTVV0eWJ6MElldDFPNXV2aFJJME9YTFMyWUZlWGp0ajJmVGdfN0xGZlZORm04UXRVZVk5WTc4cXdSWk1uLW5tWVBrYTEwckppa3FtNHlYUkIxYmZDRDk2enIxdUE3LUdFbHlXRlh5NXVSRnEwV3FOcXdJdms?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-09T04:51:00Z"
     },
     {
-     "title": "SpaceX Soars 6% as Morgan Stanley Stands by $300 Target After Tesla Merger Talks Collapse",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWFuYk5RSFJVRHZpLWFXd0VHQm5lZUs3UjhOYkFvNjF1aFQyT2JhdHJteFVXZ0o4b2hlMXV0Y1FyQWNjc212SGZBSkdnNTI4bWlZX3dSMHNjYXlPZlRick1tUzh5VDJ0SGs5d1NxSkhqMG1aRkg5dGpQNndIdUFUR1NGcG1CU2NOM0N1TVdaZm1tVkZYamhKV0tiNmZLMHJra1lRaWdvb1ctWGpfLW1mUjRJSQ?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-08T22:20:06Z"
+     "title": "Morgan Stanley Turns Bearish on 2027 Oil Market, Cuts First-Quarter Brent Crude Target to $95",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZGFQcTJxNnA4MXZIelozdXRVUzlmTDVfZmdXcnNkOUFyUzAtNUFMN2YweU1ocmtpampNWjlQUmJ1VVpNNzMyZHd3eHpDSzIwRk5oVHo2Sk5VVnU3cGRxanltWGttR3VRWFQ1Rm9VN2dNMm9abEE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-09T04:36:00Z"
     },
     {
-     "title": "Kinder Morgan forecasts higher 2027 capital spending on gas infrastructure demand",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0xrMWU3Z1Ntb2kxQ2FBQmdNN2FUak5JNHRpQllFOVV6WjdvUWNZTHA1UW1SaTI5UlpuSFl0a0VtZEZrUmV5T2VQNDdNQklnbWxvT3l4cG9jX2tWTUd6Qy1kaktjYmEyQlRQOEFOYmMtRzBqMDdSUlhteEJrV1JRd25USm0zeVotZ1ljeA?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "published": "2026-12-08T21:56:09Z"
+     "title": "IBM Stock Dips 0.31% in Overnight Trading - Morgan Stanley (NYSE:MS), IBM (NYSE:IBM)",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU9IMGd1WlA4WTladVVQbm5ReVFHSjBmR1RRRkV2bnpQQmtxNDBxaUtvU0hRZ0p6TVVZcEYtUy0wMUlLNlA1UW94MzFzcEpVZHJwZVdFNzNrTkFPNGdTWmR0U0dvRERCck9nTFFyaXB6UVUwdnA1WnUxREZ3X3pRRmpqU19xMVM2OGM1Rkw2Sno3MnozUWNJMUd4SFNyczg?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-09T04:04:08Z"
     },
     {
-     "title": "Morgan Stanley's China fund will pay $0.073243 per share on Dec. 29.",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1RXLXlidjJaMXVpSWRuNERfcmxFcHJsS1dITy1hWk9UODFHUEhfSnlpTzdLLS0xWlFENTNidG1RbXVUVjRYU2JQNndsYjRIdnZTYXBPTDJXZllOUzJ1aDNsYnphQTdrdk42emR0emkwTWloekotX21pTDQzTjVvWnYzVEZPSnZFWE1zYkJWN2lSZ0Q0TnhNSGFZNGhPVU9BamUyaA?oc=5",
-     "source": "Stock Titan",
-     "published": "2026-12-08T21:35:00Z"
+     "title": "Morgan Stanley: Humanoid robots to reach an inflection point in deployment by 2027, with the market potentially reaching $7.5 trillion by 2050.",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODBVbDBLVDltczFsaGVMZE1nUlVBRHBHdjg2WV9yRDJXTzlKcVlLTDZGMTZNbnoyT2RLa3BOS00wS1Z0bWxsSV9TUmhpa1plc3V5YmhLcjZnUXhMZmF5aUFCUDA3WTNzeG1XanAzZGtsbl9QTUFST25KTmRPWjRZQ2xtaVNCem5ZZ1dSZUJXZGlWNGx1YmhFMkxyLVVETXY2bGVXdUFYdHo?oc=5",
+     "source": "富途牛牛",
+     "published": "2026-12-09T03:40:35Z"
     },
     {
-     "title": "Certain Morgan Stanley Closed-End Funds Declare Year-End Dividends",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNajFSVmNjWEJobjZnUGxTN2VUUEY4OXhDaTg5VTFhX3RNMThraUZ6bHdwV0E1VTRGR2FiUzJPZXRxTGxVQkpuV01OUVh4T3EwOU11cjFMYU5XMVd0N1JyX3hXQ0ZBZkdzYkxQVXVHdlh1UUZhaldpWEVHbU8ybEpkNGV4ZDNCdFo3Z2ZRS0ZyVkZfM1U4VUt2aFNsRDBYOTRQd1pBa253M3VuLWtuRHlxNFE1aWl6c20tc1I4?oc=5",
-     "source": "www.marketscreener.com",
-     "published": "2026-12-08T21:31:04Z"
+     "title": "Morgan Stanley cuts Brent crude forecast as 2027 surplus looms",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5RkpaaGllTGhhMVctZGsxOFFiMUluRjVqcXhnQS1hbU1na3ZQOEJaY21kQ1NRSnFmV1BQWm1STzA0SGtHVkFLY2tCbzdaa0Q1?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-09T03:34:00Z"
     },
     {
-     "title": "Form 424H Morgan Stanley Capital",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0l1Vnp3cS1DSF9nSGQwOGp0WE9MNllEU21Cdlo4UU5EVnBUOXpvYWFNeE9xMFZCN2htTXBKc1lIX1VjMlBIc1E3dkE1VTlkSWwyS0tORjNGcEsyTjVnMEdTNS1jQURFUHhSYWoxeFR5eU1IbmJpUW5UOXNLcGJvSGxqYlR3Y1Q5clhhbWtEVDdRdw?oc=5",
-     "source": "StreetInsider",
-     "published": "2026-12-08T21:08:39Z"
+     "title": "Morgan Stanley cuts Brent crude forecast citing 2027 surplus",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVNkaWZ5Q0Z1MDNtRG54a0xkMGtKWHpreWFmOE9lUW9pcGJ3MVlIcnJMYUpId2RZbUtCZ1lvT1N6ZFAzM081aUJRZ2JGbzUtVDhxTkJDdlpnRVBkVm1ScTFKY0RDSEs3dTV0NkJtTzJaX2RHLXpSQVVvNGVPdWdXVVBabEx2SWI1a21rS2I1TTZZUQ?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-12-09T03:03:13Z"
     }
    ],
-   "news_at": "2026-12-09T02:10:51Z"
+   "news_at": "2026-12-09T05:40:05Z"
   },
   "NYSE:RY": {
    "news": [
@@ -168,10 +168,10 @@
   "NYSE:UBS": {
    "news": [
     {
-     "title": "Galaxy, UBS Offer Program to Convert US Clients’ Crypto Assets Into Spot ETPs",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BeDYxMFZ4T0tKLS1TUzFqZ25TRmt6NDU4WFQxU0tRa2E4MWFqaE1GZFRQeXFhWjBnSlBncFJKVXZ2c3kzeDNUOUVvamxYWmdjRGE2cw?oc=5",
-     "source": "bloomingbit",
-     "published": "2026-12-08T21:56:58Z"
+     "title": "UBS Group (UBS) Stock Chart & Technical Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sQ2pLOHVaa2pXZ3hRM2tBUi1mTjgtbjVzWEpGSnV3LVQxTWFSSElZLUpDckpvUGVQLUFnLUFab1g2X2VaNlJ5QTZCaWV6NTQ?oc=5",
+     "source": "Stock Titan",
+     "published": "2026-12-09T02:19:04Z"
     },
     {
      "title": "Galaxy Digital to accept crypto loan referrals from UBS clients in the United States",
@@ -204,10 +204,28 @@
      "published": "2026-12-08T19:24:00Z"
     }
    ],
-   "news_at": "2026-12-09T02:10:51Z"
+   "news_at": "2026-12-09T05:40:05Z"
   },
   "NYSE:BAC": {
    "news": [
+    {
+     "title": "Students celebrated Christmas at Bank of America Stadium with their favorite Panthers",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMlFkYXJMRTc1d0wxLWZRTGhJZjNob2VOLUZoVzNUMW9SU3NHaXo2R19Nd09LRlUxYmt6WmlYVWxmUGtUVTFyWVhBQUEwamk0Z3ZxNU0yVHZMb3VXWTJwRGhBekVUNmE5V084bXN3OHBPM0dUREk0WS1PdDVBTHYxNkwtOFpEZVRGaGM4Y1Y5ZHJmdTdmQVF6ZzhJRWFQOGNGbS1yZ0k4TExLSmNfUWZDRGxUWEdJY3NFdTIwcWZSeF9IRXFPTE1DSVJpdmRhVGFPRTZPLUhpTWdWTnNSNkJCVF9rV1JQUXV2QlZOdE5MTXBlZjhUTTZHbnZLSQ?oc=5",
+     "source": "WCNC",
+     "published": "2026-12-09T05:01:00Z"
+    },
+    {
+     "title": "GNU tensions are unlikely to derail fiscal discipline: Bank of America",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcE4yNEsxNnJyNDRqM1NZMHlHRzVka0ZZT0Y2Ty0wSUJleWY2YlBmYm9kMEwzMnVsbWstTG5PZjhMQ05OZUlqTEF6Qjk1ZFZGMlpZMWhha2cyNTlTSWJwOGtqNUdJaGxpakRaVllyeVNqNzlYU3VkcjRCbjhtaXBEZ1BMYzdNcDlqT1I0d0JNWGJQSVdaejZnczI0NHhnQ3FpNUNZdA?oc=5",
+     "source": "Business Day",
+     "published": "2026-12-09T03:00:00Z"
+    },
+    {
+     "title": "Bank of America taps Memphis nonprofit for $100K grant",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd29IR0pOYWVVeFEzU05qZ3pWc29jWXF2bHU0cG05Ym1BRUpIRFpkSGlnXzlhcXc1Zmt5U1h6TTFzWUJhd1BWVHdEVE0yWUpWU0ExSHg0RkJsN3ZoZHFnVnhjS3Z6UW15MXI0WG16amJhN0R4SlZ3dnhwbENHUkc4cEZOSUhoa3NRQkZGdHJfeFZWei14VnRuRm9ITEJxZ3BoZlI5WG9uWQ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-09T02:54:00Z"
+    },
     {
      "title": "INVESTOR ACTION NOTICE: Moore Law PLLC Encourages Investors in Bank of America (NYSE: BAC) to Contact Law Firm",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY2FBVnkza1hLblNwaXA3SHdVbTBacFB5bU02NkVvLUNJRnRfV2U2YkVWaTFHZ0dCdFhiUW9LRlZ2VGhaLU54bFprR0xfTnpTWVlrdXdKM2dmSy1EdGpMZ0w1OVphOE1keWZaNjBvbEpaM3FGLWd1cjVuQ1YxUFE5SzNVYVJLOHRMYVV3MUpBbHdmNlNBSzZ2SzM2cFB5MDVxSmJMY20xNXZVM2VnQlYyOXVWS3B0cF9lM2RVc2Q4WkNmcDJON0h2b3Q2QmVpV2QyN2lTbExJZlc3b2xQMWp5NWxSOVJ1ODI5QkNnaXRjQk1uOVlY?oc=5",
@@ -225,27 +243,9 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzROVUFJelNKWmNnekhvMDVrTjhLT3d2UkxOQmI1eGhZa1NsanJxR19WdEtYVFNJcF80UVlqZkpSNXhjX01wR1lUUy05VUZzYnZ1VEtUWUE2SGtYVGo1RkU0MWlRd2EyMDBjdFFjNS1KMDF0Nzd2alpqV3VidUJTU3Jvamk0TkZIX0lsTGluSC04QWRWOEZyN0VNcFNSUVlIdm51Q3dn?oc=5",
      "source": "TIKR.com",
      "published": "2026-12-09T00:03:25Z"
-    },
-    {
-     "title": "Aveanna at BofA home care conference: growth, rates and leverage",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWJSYWpDUm5uVl9VZldPN0J0WTJqRGFkdDVEVk9JRXpWcktLUnNKZUltSjRRQWVBbFhyS2hwNjJCU2pnTE1lcDhIXzVqYzF2LVl2SklaLXFTbGR1bjJ3X3M0Tm5vM2VSZUxDbUlwMHN5ZlpJMlBUaE84eG04bE93cmF3N3RhV29aLTZscDczTEphXzZ6SFhyTmZvNU5FWllNYmhscGEyWHNIanIzNmV5S1kybkNZYVFSTWc?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-08T23:05:06Z"
-    },
-    {
-     "title": "Volunteers pack \"bountiful boxes\" for Metro Detroit families in need",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1h4OElsSnNiNS02dHZveVItRzh3UkhkcjJScHFiRC1uWWJZU0wzRlY5eHF2VlhwdWRkZUg4a1hrd0Z2aVB4RTlfcXhwUG1DZ1lFRTZsV2J1NTMySHY1QkdUUHdFaWh3NXpWVTljdkhmb2FUX00zS2RyRVRCakpaQ1M0MHd0b0J6NU9ib2sxVGpudXpGSk9DRDFRcjFIQnVsekE?oc=5",
-     "source": "CBS News",
-     "published": "2026-12-08T21:58:54Z"
-    },
-    {
-     "title": "Bank of America awards Agape Child & Family Services with $100K grant",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGV4R0dpMmZwd3JsdHJ6WnZDcEVGMzBjeDJqcHdLUGk4SVpTam9iUmllZUREcjFBSHV0blYzdnk5RDItejV0Q2RPTkgtOUFRb1N1Q0NHM0Z5RDV3Wk0yNTdKeUdwbm1VSGhHQVZjQnFjQm1Hb01mSDJEcEdCcTRvTjR3SkpVWVloczFrU2ZiVjdSQk9CcEFyRDJDOTdDUXoyRGNtQXQ3bmJHdzNiLVE?oc=5",
-     "source": "Action News 5",
-     "published": "2026-12-08T21:50:55Z"
     }
    ],
-   "news_at": "2026-12-09T02:10:51Z"
+   "news_at": "2026-12-09T05:40:05Z"
   },
   "NYSE:SCHW": {
    "news": [
